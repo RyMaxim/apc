@@ -20,3 +20,5 @@ imgui.ini
 .DS_Store
 .working
 _sandbox
+apc/config/reserve_*.bin
+apc/config/*.stringlookup

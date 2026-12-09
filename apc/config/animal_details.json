@@ -195,6 +195,73 @@
       }
     }
   },
+  "ankole_watusi": {
+    "ammo_class": 8,
+    "gender": {
+      "male": {
+        "fur_total_probability": 93700,
+        "furs": {
+          "speckled_black": 6250,
+          "brindle": 100,
+          "speckled_brown": 6250,
+          "albino": 50,
+          "dark_brown": 6250,
+          "mahogany": 37350,
+          "speckled_mahogany": 37350,
+          "melanistic": 100
+        },
+        "score_low": 287.73,
+        "score_high": 491.343,
+        "weight_low": 450.0,
+        "weight_high": 730.0
+      },
+      "female": {
+        "fur_total_probability": 93650,
+        "furs": {
+          "black_and_white": 6250,
+          "speckled_brown": 6250,
+          "albino": 50,
+          "brindle_piebald": 50,
+          "dark_brown": 6250,
+          "mahogany": 37350,
+          "speckled_mahogany": 37350,
+          "melanistic": 100
+        },
+        "score_low": 255.942,
+        "score_high": 411.264,
+        "weight_low": 410.0,
+        "weight_high": 550.0
+      }
+    },
+    "species_id": 135,
+    "trophy": {
+      "bronze": {
+        "score_low": 255.942,
+        "score_high": 303.021,
+        "weight_low": 410.0,
+        "weight_high": 473.999
+      },
+      "silver": {
+        "score_low": 303.022,
+        "score_high": 397.182,
+        "weight_low": 474.0,
+        "weight_high": 601.999
+      },
+      "gold": {
+        "score_low": 397.183,
+        "score_high": 467.802,
+        "weight_low": 602.0,
+        "weight_high": 697.999
+      },
+      "diamond": {
+        "score_low": 467.803,
+        "score_high": 491.343,
+        "weight_low": 698.0,
+        "weight_high": 730.0
+      }
+    },
+    "truracs": true
+  },
   "antelope_jackrabbit": {
     "ammo_class": 1,
     "gender": {
@@ -620,6 +687,7 @@
         "furs": {
           "orange": 98799,
           "albino": 100,
+          "king_marked_tiger": 0,
           "gold": 143,
           "white_stripeless": 143,
           "pseudo_melanistic_white": 143,
@@ -3641,11 +3709,12 @@
       "male": {
         "fur_total_probability": 99999,
         "furs": {
+          "fiery_feral_goat": 0,
           "mixed": 100,
-          "dark_brown": 18675,
+          "white_brown": 18675,
           "albino": 50,
           "blonde": 18675,
-          "white_brown": 8333,
+          "white_brown_2": 8333,
           "black_brown": 8333,
           "black_white": 8333,
           "black": 50,
@@ -6892,6 +6961,73 @@
       }
     }
   },
+  "pere_davids_deer": {
+    "ammo_class": 6,
+    "gender": {
+      "male": {
+        "fur_total_probability": 100000,
+        "furs": {
+          "brown": 37300,
+          "melanistic": 100,
+          "albino": 50,
+          "pale": 25000,
+          "piebald": 100,
+          "leucistic": 100,
+          "grey": 37300,
+          "mosaic": 50
+        },
+        "score_low": 96.065,
+        "score_high": 461.787,
+        "weight_low": 150.0,
+        "weight_high": 214.0
+      },
+      "female": {
+        "fur_total_probability": 100000,
+        "furs": {
+          "brown": 37300,
+          "melanistic": 100,
+          "albino": 50,
+          "pale": 25000,
+          "piebald": 100,
+          "leucistic": 100,
+          "grey": 37300,
+          "mosaic": 50
+        },
+        "score_low": 0.0,
+        "score_high": 0.0,
+        "weight_low": 100.0,
+        "weight_high": 159.0
+      }
+    },
+    "species_id": 136,
+    "trophy": {
+      "bronze": {
+        "score_low": 96.065,
+        "score_high": 169.208,
+        "weight_low": 150.0,
+        "weight_high": 162.799
+      },
+      "silver": {
+        "score_low": 169.209,
+        "score_high": 315.497,
+        "weight_low": 162.8,
+        "weight_high": 188.399
+      },
+      "gold": {
+        "score_low": 315.498,
+        "score_high": 425.214,
+        "weight_low": 188.4,
+        "weight_high": 207.599
+      },
+      "diamond": {
+        "score_low": 425.215,
+        "score_high": 461.787,
+        "weight_low": 207.6,
+        "weight_high": 214.0
+      }
+    },
+    "truracs": true
+  },
   "pheasant": {
     "ammo_class": 1,
     "gender": {
@@ -7457,6 +7593,7 @@
           "albino": 25,
           "piebald": 100,
           "light_brown": 16617,
+          "sweetheart_red_deer": 0,
           "leucistic": 25,
           "erythristic": 25,
           "dark_brown": 16617,
@@ -7849,6 +7986,7 @@
           "melanistic": 50,
           "albino": 50,
           "brown": 37350,
+          "eldiabloblanco": 0,
           "leucistic": 200,
           "lightbuff": 12500,
           "light_brown": 12500
@@ -7994,14 +8132,17 @@
     "ammo_class": 7,
     "gender": {
       "male": {
-        "fur_total_probability": 100000,
+        "fur_total_probability": 100114,
         "furs": {
           "albino": 100,
+          "leucistic": 38,
           "light_grey": 25000,
+          "melanistic": 38,
           "brown": 37350,
           "light_brown": 37350,
           "piebald": 100,
-          "piebald_2": 100
+          "piebald_2": 100,
+          "erythristic": 38
         },
         "score_low": 91.137,
         "score_high": 524.777,
@@ -8009,14 +8150,17 @@
         "weight_high": 480.0
       },
       "female": {
-        "fur_total_probability": 100000,
+        "fur_total_probability": 100114,
         "furs": {
           "albino": 100,
+          "leucistic": 38,
           "light_grey": 25000,
+          "melanistic": 38,
           "brown": 37350,
           "light_brown": 37350,
           "piebald": 100,
-          "piebald_2": 100
+          "piebald_2": 100,
+          "erythristic": 38
         },
         "score_low": 0.0,
         "score_high": 0.0,
@@ -8258,14 +8402,17 @@
     "ammo_class": 7,
     "gender": {
       "male": {
-        "fur_total_probability": 74926,
+        "fur_total_probability": 75226,
         "furs": {
           "brown": 24900,
           "piebald": 150,
           "orange": 24900,
+          "piebald_2": 150,
           "albino": 38,
+          "leucistic": 75,
           "melanistic": 38,
-          "tan": 24900
+          "tan": 24900,
+          "erythristic": 75
         },
         "score_low": 56.666,
         "score_high": 416.861,
@@ -8273,14 +8420,17 @@
         "weight_high": 500.0
       },
       "female": {
-        "fur_total_probability": 74926,
+        "fur_total_probability": 75226,
         "furs": {
           "orange": 24900,
           "brown": 24900,
           "piebald": 150,
           "tan": 24900,
+          "piebald_2": 150,
           "albino": 38,
-          "melanistic": 38
+          "leucistic": 75,
+          "melanistic": 38,
+          "erythristic": 75
         },
         "score_low": 0.0,
         "score_high": 0.0,
@@ -8530,6 +8680,89 @@
         "score_high": 180.507,
         "weight_low": 295.0,
         "weight_high": 300.0
+      }
+    },
+    "truracs": true
+  },
+  "scimitar_horned_oryx": {
+    "ammo_class": 6,
+    "gender": {
+      "male": {
+        "fur_total_probability": 100000,
+        "furs": {
+          "piebald_2": 100,
+          "light_red": 33200,
+          "piebald": 100,
+          "red": 33200,
+          "dark_red": 33200,
+          "albino": 50,
+          "melanistic": 50,
+          "leucistic": 100,
+          "golden": 0
+        },
+        "score_low": 95.164,
+        "score_high": 161.184,
+        "weight_low": 140.0,
+        "weight_high": 210.0
+      },
+      "female": {
+        "fur_total_probability": 100000,
+        "furs": {
+          "piebald_2": 100,
+          "light_red": 33200,
+          "piebald": 100,
+          "red": 33200,
+          "dark_red": 33200,
+          "albino": 50,
+          "melanistic": 50,
+          "leucistic": 100
+        },
+        "score_low": 84.307,
+        "score_high": 151.532,
+        "weight_low": 91.0,
+        "weight_high": 140.0
+      },
+      "great_one_male": {
+        "fur_total_probability": 150,
+        "furs": {
+          "great_one_scimitar_haboob": 25,
+          "great_one_scimitar_sirocco": 25,
+          "great_one_scimitar_thunderstone": 25,
+          "great_one_scimitar_wadi": 25,
+          "great_one_scimitar_caliche": 25,
+          "great_one_scimitar_sandweaver": 25
+        },
+        "score_low": 200.733,
+        "score_high": 265.515,
+        "weight_low": 211.0,
+        "weight_high": 231.0
+      }
+    },
+    "species_id": 134,
+    "trophy": {
+      "bronze": {
+        "score_low": 84.307,
+        "score_high": 99.681,
+        "weight_low": 91.0,
+        "weight_high": 114.799
+      },
+      "silver": {
+        "score_low": 99.682,
+        "score_high": 130.432,
+        "weight_low": 114.8,
+        "weight_high": 162.399
+      },
+      "gold": {
+        "score_low": 130.433,
+        "score_high": 153.495,
+        "weight_low": 162.4,
+        "weight_high": 198.099
+      },
+      "diamond": {
+        "score_low": 153.496,
+        "score_high": 161.184,
+        "weight_low": 198.1,
+        "weight_high": 210.0
       }
     },
     "truracs": true
@@ -9511,6 +9744,7 @@
           "dark_red": 100,
           "albino": 50,
           "black": 100,
+          "fiery_tahr": 0,
           "dark_brown": 100,
           "white": 100,
           "red_brown": 74450,
@@ -10400,6 +10634,7 @@
         "furs": {
           "piebald": 150,
           "tan": 25000,
+          "sweetheart_whitetail_deer": 0,
           "brown": 25000,
           "melanistic": 38,
           "albino": 38,
@@ -10662,6 +10897,79 @@
         "weight_high": 6.0
       }
     }
+  },
+  "wild_hog": {
+    "ammo_class": 5,
+    "gender": {
+      "male": {
+        "fur_total_probability": 100000,
+        "furs": {
+          "calico": 100,
+          "black_and_white": 898,
+          "spotted_white": 8034,
+          "albino": 50,
+          "spotted_gold": 8034,
+          "brown": 24900,
+          "dark_brown": 24900,
+          "spotted_tawny": 8034,
+          "black": 24900,
+          "acromelanistic": 50,
+          "belted_brown": 100
+        },
+        "score_low": 7.0,
+        "score_high": 159.5,
+        "weight_low": 45.0,
+        "weight_high": 205.0
+      },
+      "female": {
+        "fur_total_probability": 100000,
+        "furs": {
+          "calico": 100,
+          "black_and_white": 898,
+          "spotted_white": 8034,
+          "albino": 50,
+          "spotted_gold": 8034,
+          "brown": 24900,
+          "dark_brown": 24900,
+          "spotted_tawny": 8034,
+          "black": 24900,
+          "acromelanistic": 50,
+          "belted_brown": 100
+        },
+        "score_low": 7.0,
+        "score_high": 81.5,
+        "weight_low": 32.0,
+        "weight_high": 114.0
+      }
+    },
+    "species_id": 133,
+    "trophy": {
+      "bronze": {
+        "score_low": 7.0,
+        "score_high": 37.499,
+        "weight_low": 32.0,
+        "weight_high": 66.599
+      },
+      "silver": {
+        "score_low": 37.5,
+        "score_high": 98.499,
+        "weight_low": 66.6,
+        "weight_high": 135.799
+      },
+      "gold": {
+        "score_low": 98.5,
+        "score_high": 144.249,
+        "weight_low": 135.8,
+        "weight_high": 187.699
+      },
+      "diamond": {
+        "score_low": 144.25,
+        "score_high": 159.5,
+        "weight_low": 187.7,
+        "weight_high": 205.0
+      }
+    },
+    "truracs": true
   },
   "wild_turkey": {
     "ammo_class": 1,

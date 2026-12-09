@@ -222,7 +222,7 @@
     ]
   },
   "emerald": {
-    "reserve_name": "Emerald Coast",
+    "reserve_name": "Emerald Coast Australia",
     "index": 16,
     "species": [
       "hog_deer",
@@ -242,7 +242,7 @@
     ]
   },
   "sundarpatan": {
-    "reserve_name": "Sundarpatan Nepal Hunting Reserve",
+    "reserve_name": "Sundarpatan Hunting Reserve",
     "index": 17,
     "species": [
       "blue_sheep",
@@ -307,7 +307,7 @@
     ]
   },
   "scotland": {
-    "reserve_name": "Tórr nan Sìthean Hunting Reserve",
+    "reserve_name": "Tòrr nan Sìthean Hunting Estate",
     "index": 20,
     "species": [
       "eurasian_wigeon",
@@ -331,7 +331,7 @@
     ]
   },
   "peru": {
-    "reserve_name": "Intisuyu Peru Hunting Reserve",
+    "reserve_name": "Intisuyu Hunting Reserve",
     "index": 21,
     "species": [
       "taruca",
@@ -348,6 +348,28 @@
       "whitetail_deer",
       "capybara",
       "greater_grison"
+    ]
+  },
+  "texas": {
+    "reserve_name": "Goodnight Ranch",
+    "index": 22,
+    "species": [
+      "fallow_deer",
+      "rio_grande_turkey",
+      "prong_horn",
+      "pere_davids_deer",
+      "feral_pig",
+      "blackbuck",
+      "nilgai",
+      "sambar",
+      "barasingha",
+      "ankole_watusi",
+      "rockymountain_elk",
+      "scimitar_horned_oryx",
+      "desert_bighorn_sheep",
+      "axis_deer",
+      "plains_bison",
+      "whitetail_deer"
     ]
   }
 }

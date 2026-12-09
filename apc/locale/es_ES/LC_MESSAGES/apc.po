@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-09-17 17:14-0400\n"
+"POT-Creation-Date: 2026-12-09 15:18-0500\n"
 "PO-Revision-Date: 2023-04-02 23:55-0500\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: es_MX\n"
 "Language-Team: es_MX <LL@li.org>\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es_MX\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: apc/config.py:43
 msgid "Animal Population Changer"
@@ -78,7 +78,7 @@ msgstr "Semilla Visual"
 msgid "Fur"
 msgstr "El Pelaje"
 
-#: apc/config.py:73 apc/config.py:458 apc/config/fur_names.json:672
+#: apc/config.py:73 apc/config.py:458 apc/config/fur_names.json:750
 msgid "Unknown"
 msgstr "Desconocido"
 
@@ -86,15 +86,15 @@ msgstr "Desconocido"
 msgid "None"
 msgstr "Ninguno"
 
-#: apc/config.py:77 apc/config/fur_names.json:75
+#: apc/config.py:77 apc/config/fur_names.json:87
 msgid "Bronze"
 msgstr "Bronce"
 
-#: apc/config.py:79 apc/config/fur_names.json:612
+#: apc/config.py:79 apc/config/fur_names.json:666
 msgid "Silver"
 msgstr "Plata"
 
-#: apc/config.py:81 apc/config/fur_names.json:225
+#: apc/config.py:81 apc/config/fur_names.json:249
 msgid "Gold"
 msgstr "Oro"
 
@@ -252,8 +252,8 @@ msgstr "Fiesta"
 
 #: apc/config.py:159
 msgid ""
-"The sliders set the percentage of eligible animals to modify. Changes "
-"affect all species on the reserve."
+"The sliders set the percentage of eligible animals to modify. Changes affect"
+" all species on the reserve."
 msgstr ""
 "Los controles deslizantes establecen el porcentaje de animales elegibles "
 "para modificar. Los cambios afectan a todas las especies en la reserva."
@@ -332,11 +332,11 @@ msgstr "Datos del mapa no encontrados"
 
 #: apc/config.py:199
 msgid ""
-"Open the game, load the map once, then save and quit. After that, reopen "
-"the mod tool and try again."
+"Open the game, load the map once, then save and quit. After that, reopen the"
+" mod tool and try again."
 msgstr ""
-"Abre el juego, carga el mapa una vez, luego guarda y sal. Después de eso,"
-" vuelve a abrir la herramienta de modificación e inténtalo de nuevo."
+"Abre el juego, carga el mapa una vez, luego guarda y sal. Después de eso, "
+"vuelve a abrir la herramienta de modificación e inténtalo de nuevo."
 
 #: apc/config.py:201
 msgid "Configure Game Path"
@@ -373,8 +373,8 @@ msgstr "Ruta del juego guardada"
 #: apc/config.py:217
 msgid "Are you sure you want to overwrite your game file with the modded one?"
 msgstr ""
-"Estas seguro que quieres sobrescribir tu archivo de juego con el que esta"
-" modificado?"
+"Estas seguro que quieres sobrescribir tu archivo de juego con el que esta "
+"modificado?"
 
 #: apc/config.py:219
 msgid "Don't worry, a backup copy will be made."
@@ -590,8 +590,8 @@ msgstr "Animales cargados"
 
 #: apc/config.py:327
 msgid ""
-"Selected animals from multiple reserves. Modifications will overwrite the"
-" following files:"
+"Selected animals from multiple reserves. Modifications will overwrite the "
+"following files:"
 msgstr ""
 "Animales seleccionados de múltiples reservas. Las modificaciones "
 "sobrescribirán los siguientes archivos:"
@@ -658,1494 +658,1594 @@ msgstr "Mitico"
 msgid "Legendary"
 msgstr "Legendario"
 
-#: apc/config.py:529
-msgid "animal_name"
-msgstr "nombre_animal"
-
-#: apc/config.py:533
-msgid "fur_name"
-msgstr "nombre_de_pelaje"
-
-#: apc/config.py:598 apc/config.py:721
-msgid "reserve_name"
-msgstr "nombre_de_la_reserva"
-
 #: apc/config/animal_names.json:3
 msgid "American Alligator"
-msgstr "Cocodrilo Americano"
+msgstr "Aligátor Americano"
 
 #: apc/config/animal_names.json:6
 msgid "American Mink"
-msgstr "visón americano"
+msgstr "Visón Americano"
 
 #: apc/config/animal_names.json:9
-msgid "Antelope Jackrabbit"
-msgstr "Liebre Antilope"
+msgid "Ankole-Watusi"
+msgstr "Ankole-Watusi"
 
 #: apc/config/animal_names.json:12
-msgid "Axis Deer"
-msgstr "Ciervo Eje"
+msgid "Antelope Jackrabbit"
+msgstr "Liebre Antílope"
 
 #: apc/config/animal_names.json:15
+msgid "Axis Deer"
+msgstr "Ciervo Axis"
+
+#: apc/config/animal_names.json:18
 msgid "Banteng"
 msgstr "Banteng"
 
-#: apc/config/animal_names.json:18
-msgid "Barasingha"
-msgstr "Barasingha"
-
 #: apc/config/animal_names.json:21
-msgid "Beceite Ibex"
-msgstr "Cabra Montes De Beceita"
+msgid "Barasingha"
+msgstr "Ciervo Del Pantano"
 
 #: apc/config/animal_names.json:24
-msgid "Bengal Tiger"
-msgstr "Tigre de Bengala"
+msgid "Beceite Ibex"
+msgstr "Íbice De Beceite"
 
 #: apc/config/animal_names.json:27
-msgid "Bighorn Sheep"
-msgstr "Borrego Cimarron"
+msgid "Bengal Tiger"
+msgstr "Tigre De Bengala"
 
 #: apc/config/animal_names.json:30
+msgid "Rocky Mountain Bighorn Sheep"
+msgstr "Borrego Cimarrón De Montaña"
+
+#: apc/config/animal_names.json:33
 msgid "Black Bear"
 msgstr "Oso Negro"
 
-#: apc/config/animal_names.json:33
-msgid "Black Caiman"
-msgstr "Caimán negro"
-
 #: apc/config/animal_names.json:36
-msgid "Black Grouse"
-msgstr "Urugallo Negro"
+msgid "Black Caiman"
+msgstr "Caimán Negro"
 
 #: apc/config/animal_names.json:39
-msgid "Blackbuck"
-msgstr "Antilope Negro"
+msgid "Black Grouse"
+msgstr "Gallo Lira Común"
 
 #: apc/config/animal_names.json:42
+msgid "Blackbuck"
+msgstr "Antílope Cervicapra"
+
+#: apc/config/animal_names.json:45
 msgid "Blacktail Deer"
 msgstr "Ciervo De Cola Negra"
 
-#: apc/config/animal_names.json:45
-msgid "Blue Sheep"
-msgstr "Oveja azul"
-
 #: apc/config/animal_names.json:48
-msgid "Blue Wildebeest"
-msgstr "Nu Azu"
+msgid "Blue Sheep"
+msgstr "Baral"
 
 #: apc/config/animal_names.json:51
-msgid "Bobcat"
-msgstr "Gato Montes"
+msgid "Blue Wildebeest"
+msgstr "Ñu Azul"
 
 #: apc/config/animal_names.json:54
-msgid "Canada Goose"
-msgstr "Ganso Canadiense"
+msgid "Bobcat"
+msgstr "Lince Rojo"
 
 #: apc/config/animal_names.json:57
-msgid "Cape Buffalo"
-msgstr "Bufalo Del Cabo"
+msgid "Canada Goose"
+msgstr "Ganso De Canadá"
 
 #: apc/config/animal_names.json:60
-msgid "Capybara"
-msgstr "carpincho"
+msgid "Cape Buffalo"
+msgstr "Búfalo Africano"
 
 #: apc/config/animal_names.json:63
-msgid "Grant Caribou"
-msgstr "Grant Caribou"
+msgid "Capybara"
+msgstr "Capibara"
 
 #: apc/config/animal_names.json:66
-msgid "Chamois"
-msgstr "Cabra De Gamuza"
+msgid "Grant Caribou"
+msgstr "Caribú De Grant"
 
 #: apc/config/animal_names.json:69
-msgid "Cinnamon Teal"
-msgstr "Pato De Canela"
+msgid "Chamois"
+msgstr "Rebeco"
 
 #: apc/config/animal_names.json:72
-msgid "Collared Peccary"
-msgstr "Pecari De Collar"
+msgid "Cinnamon Teal"
+msgstr "Cerceta Colorada"
 
 #: apc/config/animal_names.json:75
+msgid "Collared Peccary"
+msgstr "Pecarí De Collar"
+
+#: apc/config/animal_names.json:78
 msgid "Coyote"
 msgstr "Coyote"
 
-#: apc/config/animal_names.json:78
-msgid "Desert Bighorn Sheep"
-msgstr "Oveja cimarrón del desierto"
-
 #: apc/config/animal_names.json:81
-msgid "Dusky Grouse"
-msgstr "Urogallo"
+msgid "Desert Bighorn Sheep"
+msgstr "Borrego Cimarrón Del Desierto"
 
 #: apc/config/animal_names.json:84
-msgid "Eastern Cottontail Rabbit"
-msgstr "Conejo De Cola De Algodon"
+msgid "Dusky Grouse"
+msgstr "Gallo De Las Rocosas"
 
 #: apc/config/animal_names.json:87
-msgid "Eastern Gray Kangaroo"
-msgstr "Canguro gris este"
+msgid "Eastern Cottontail Rabbit"
+msgstr "Conejo Castellano"
 
 #: apc/config/animal_names.json:90
-msgid "Eastern Wild Turkey"
-msgstr "Pavo Salvaje Oriental"
+msgid "Eastern Gray Kangaroo"
+msgstr "Canguro Gris Oriental"
 
 #: apc/config/animal_names.json:93
-msgid "European Bison"
-msgstr "Bisonte europeo"
+msgid "Eastern Wild Turkey"
+msgstr "Pavo Salvaje Del Este"
 
 #: apc/config/animal_names.json:96
-msgid "European Hare"
-msgstr "Liebre europea"
+msgid "European Bison"
+msgstr "Bisonte Europeo"
 
 #: apc/config/animal_names.json:99
-msgid "European Rabbit"
-msgstr "Conejo europeo"
+msgid "European Hare"
+msgstr "Liebre Europea"
 
 #: apc/config/animal_names.json:102
-msgid "Eurasian Brown Bear"
-msgstr "Oso Marron Euraciatico"
+msgid "European Rabbit"
+msgstr "Conejo Europeo"
 
 #: apc/config/animal_names.json:105
-msgid "Eurasian Lynx"
-msgstr "Lince Euraciatico"
+msgid "Brown Bear"
+msgstr "Oso Pardo"
 
 #: apc/config/animal_names.json:108
-msgid "Eurasian Pine Marten"
-msgstr "Marta de pino euroasiática"
+msgid "Eurasian Lynx"
+msgstr "Lince Europeo"
 
 #: apc/config/animal_names.json:111
-msgid "Eurasian Teal"
-msgstr "Pavo Euraciatico"
+msgid "Eurasian Pine Marten"
+msgstr "Marta Europea"
 
 #: apc/config/animal_names.json:114
-msgid "Eurasian Wigeon"
-msgstr "Silbon Euraciatico"
+msgid "Eurasian Teal"
+msgstr "Cerceta Común"
 
 #: apc/config/animal_names.json:117
-msgid "Eurasian Woodcock"
-msgstr "Becada euroasiática"
+msgid "Eurasian Wigeon"
+msgstr "Silbón Europeo"
 
 #: apc/config/animal_names.json:120
-msgid "European Badger"
-msgstr "Tejón europeo"
+msgid "Eurasian Woodcock"
+msgstr "Becada Común"
 
 #: apc/config/animal_names.json:123
+msgid "European Badger"
+msgstr "Tejón Europeo"
+
+#: apc/config/animal_names.json:126
 msgid "Fallow Deer"
 msgstr "Gamo"
 
-#: apc/config/animal_names.json:126
+#: apc/config/animal_names.json:129
 msgid "Feral Goat"
 msgstr "Cabra Salvaje"
 
-#: apc/config/animal_names.json:129
-msgid "Feral Pig"
-msgstr "Jabali"
-
 #: apc/config/animal_names.json:132
-msgid "Ferruginous Duck"
-msgstr "Pato ferruginoso"
+msgid "Feral Pig"
+msgstr "Cerdo Salvaje"
 
 #: apc/config/animal_names.json:135
-msgid "Gadwall"
-msgstr "Pato friso"
+msgid "Ferruginous Duck"
+msgstr "Porrón Pardo"
 
 #: apc/config/animal_names.json:138
-msgid "Gemsbok"
-msgstr "Gemsbok"
+msgid "Gadwall"
+msgstr "Ánade Friso"
 
 #: apc/config/animal_names.json:141
-msgid "Goldeneye"
-msgstr "Ojodorado"
+msgid "Gemsbok"
+msgstr "Órice Del Cabo"
 
 #: apc/config/animal_names.json:144
-msgid "Gray Fox"
-msgstr "Zorro gris"
+msgid "Goldeneye"
+msgstr "Porrón Osculado"
 
 #: apc/config/animal_names.json:147
-msgid "Gray Wolf"
+msgid "Gray Fox"
 msgstr "Zorro Gris"
 
 #: apc/config/animal_names.json:150
-msgid "Greater Grison"
-msgstr "Gran Grisón"
+msgid "Gray Wolf"
+msgstr "Lobo Gris"
 
 #: apc/config/animal_names.json:153
-msgid "Gredos Ibex"
-msgstr "Cabra De Gredos"
+msgid "Greater Grison"
+msgstr "Grisón Mayor"
 
 #: apc/config/animal_names.json:156
-msgid "Green Winged Teal"
-msgstr "Verde azulado alado"
+msgid "Gredos Ibex"
+msgstr "Íbice De Gredos"
 
 #: apc/config/animal_names.json:159
-msgid "Greylag Goose"
-msgstr "Ganso Silvestre"
+msgid "Green-Winged Teal"
+msgstr "Cerceta Americana"
 
 #: apc/config/animal_names.json:162
+msgid "Greylag Goose"
+msgstr "Ganso Común"
+
+#: apc/config/animal_names.json:165
 msgid "Grizzly Bear"
 msgstr "Oso Grizzly"
 
-#: apc/config/animal_names.json:165
-msgid "Harlequin Duck"
-msgstr "Pato Alerquin"
-
 #: apc/config/animal_names.json:168
-msgid "Hazel Grouse"
-msgstr "Urugano Avellano"
+msgid "Harlequin Duck"
+msgstr "Pato Arlequín"
 
 #: apc/config/animal_names.json:171
-msgid "Hog Deer"
-msgstr "Ciervo porcino"
+msgid "Hazel Grouse"
+msgstr "Grévol Común"
 
 #: apc/config/animal_names.json:174
-msgid "Iberian Mouflon"
-msgstr "Muflon Iberico"
+msgid "Hog Deer"
+msgstr "Ciervo Porcino"
 
 #: apc/config/animal_names.json:177
-msgid "Iberian Wolf"
-msgstr "Lobo Iberico"
+msgid "Iberian Mouflon"
+msgstr "Muflón Ibérico"
 
 #: apc/config/animal_names.json:180
-msgid "White-tailed Jackrabbit"
-msgstr "Jackrabbit de cola blanca"
+msgid "Iberian Wolf"
+msgstr "Lobo Ibérico"
 
 #: apc/config/animal_names.json:183
+msgid "White-Tailed Jackrabbit"
+msgstr "Liebre De Cola Blanca"
+
+#: apc/config/animal_names.json:186
 msgid "Jaguar"
 msgstr "Jaguar"
 
-#: apc/config/animal_names.json:186
-msgid "Javan Rusa"
-msgstr "Rusa de Java"
-
 #: apc/config/animal_names.json:189
-msgid "Lesser Kudu"
-msgstr "Kudu Menor"
+msgid "Javan Rusa"
+msgstr "Ciervo De Timor"
 
 #: apc/config/animal_names.json:192
-msgid "Lion"
-msgstr "Leon"
+msgid "Lesser Kudu"
+msgstr "Kudú Menor"
 
 #: apc/config/animal_names.json:195
-msgid "Magpie Goose"
-msgstr "Ganso Urraca"
+msgid "Lion"
+msgstr "León"
 
 #: apc/config/animal_names.json:198
-msgid "Mallard"
-msgstr "Pato Real"
+msgid "Magpie Goose"
+msgstr "Ganso Urraco"
 
 #: apc/config/animal_names.json:201
-msgid "Manitoban Elk"
-msgstr "Alco de Manitoban"
+msgid "Mallard"
+msgstr "Ánade Real"
 
 #: apc/config/animal_names.json:204
-msgid "Mexican Bobcat"
-msgstr "Gato Montes Mexicano"
+msgid "Manitoban Elk"
+msgstr "Wapití De Manitoba"
 
 #: apc/config/animal_names.json:207
+msgid "Mexican Bobcat"
+msgstr "Lince Rojo Mexicano"
+
+#: apc/config/animal_names.json:210
 msgid "Moose"
 msgstr "Alce"
 
-#: apc/config/animal_names.json:210
-msgid "Mountain Goat"
-msgstr "Cabra De Montana"
-
 #: apc/config/animal_names.json:213
-msgid "Mountain Hare"
-msgstr "Liebre De Montana"
+msgid "Mountain Goat"
+msgstr "Cabra De Las Rocosas"
 
 #: apc/config/animal_names.json:216
+msgid "Mountain Hare"
+msgstr "Liebre De Montaña"
+
+#: apc/config/animal_names.json:219
 msgid "Mountain Lion"
 msgstr "Leon De Montana"
 
-#: apc/config/animal_names.json:219
-msgid "Mule Deer"
-msgstr "Ciervo Bura"
-
 #: apc/config/animal_names.json:222
+msgid "Mule Deer"
+msgstr "Ciervo Mulo"
+
+#: apc/config/animal_names.json:225
 msgid "Nilgai"
 msgstr "Nilgó"
 
-#: apc/config/animal_names.json:225
-msgid "North American Beaver"
-msgstr "Castador de América del Norte"
-
 #: apc/config/animal_names.json:228
-msgid "Bobwhite Quail"
-msgstr "Codorniz de bobwhite"
+msgid "North American Beaver"
+msgstr "Castor De Norteamérica"
 
 #: apc/config/animal_names.json:231
-msgid "Northern Pintail"
-msgstr "Pintail del Norte"
+msgid "Bobwhite Quail"
+msgstr "Codorniz Cotuí"
 
 #: apc/config/animal_names.json:234
-msgid "Northern Red Muntjac"
-msgstr "Muntjac rojo del norte"
+msgid "Northern Pintail"
+msgstr "Ánade Rabudo"
 
 #: apc/config/animal_names.json:237
+msgid "Northern Red Muntjac"
+msgstr "Muntiacus Vaginalis"
+
+#: apc/config/animal_names.json:240
 msgid "Ocelot"
 msgstr "Ocelote"
 
-#: apc/config/animal_names.json:240
-msgid "Ring-Necked Pheasant"
-msgstr "Faisán con cuello anillo"
-
 #: apc/config/animal_names.json:243
-msgid "Plains Bison"
-msgstr "Bisonte De Las Llanuras"
+msgid "Père David's Deer"
+msgstr "Ciervo Del Padre David"
 
 #: apc/config/animal_names.json:246
-msgid "Pronghorn"
-msgstr "Berrendo"
+msgid "Ring-Necked Pheasant"
+msgstr "Faisán De Cuello Anillado"
 
 #: apc/config/animal_names.json:249
+msgid "Plains Bison"
+msgstr "Bisonte De Llanura"
+
+#: apc/config/animal_names.json:252
+msgid "Pronghorn"
+msgstr "Antílope Americano"
+
+#: apc/config/animal_names.json:255
 msgid "Puma"
 msgstr "Puma"
 
-#: apc/config/animal_names.json:252
-msgid "Common Raccoon"
-msgstr "Mapache común"
-
-#: apc/config/animal_names.json:255
-msgid "Raccoon Dog"
-msgstr "Perro Mapache"
-
 #: apc/config/animal_names.json:258
-msgid "Red Deer"
-msgstr "Ciervo Rojo"
+msgid "Common Raccoon"
+msgstr "Mapache Común"
 
 #: apc/config/animal_names.json:261
+msgid "Raccoon Dog"
+msgstr "Mapache Japonés"
+
+#: apc/config/animal_names.json:264
+msgid "Red Deer"
+msgstr "Ciervo Común"
+
+#: apc/config/animal_names.json:267
 msgid "Red Fox"
 msgstr "Zorro Rojo"
 
-#: apc/config/animal_names.json:264
-msgid "Red Grouse"
-msgstr "urogallo rojo"
-
-#: apc/config/animal_names.json:267
-msgid "Reindeer"
-msgstr "Reno"
-
 #: apc/config/animal_names.json:270
-msgid "Rio Grande Turkey"
-msgstr "Pavo Del Rio Grande"
+msgid "Red Grouse"
+msgstr "Perdiz Nival Escocesa"
 
 #: apc/config/animal_names.json:273
-msgid "Rock Ptarmigan"
-msgstr " Perdiz Nival"
+msgid "Mountain Reindeer"
+msgstr "Reno De Las Rocosas"
 
 #: apc/config/animal_names.json:276
-msgid "Rocky Mountain Elk"
-msgstr "Alce de montaña rocosa"
+msgid "Rio Grande Turkey"
+msgstr "Pavo Salvaje De Río Grande"
 
 #: apc/config/animal_names.json:279
+msgid "Rock Ptarmigan"
+msgstr "Perdiz Nival"
+
+#: apc/config/animal_names.json:282
+msgid "Rocky Mountain Elk"
+msgstr "Alce De Las Montañas Rocosas"
+
+#: apc/config/animal_names.json:285
 msgid "Roe Deer"
 msgstr "Corzo"
 
-#: apc/config/animal_names.json:282
-msgid "Ronda Ibex"
-msgstr "Cabra Montes Ronda"
-
-#: apc/config/animal_names.json:285
-msgid "Roosevelt Elk"
-msgstr "Alce De Roosevelt"
-
 #: apc/config/animal_names.json:288
-msgid "Saltwater Crocodile"
-msgstr "Cocodrilo de agua salada"
+msgid "Ronda Ibex"
+msgstr "Íbice De Ronda"
 
 #: apc/config/animal_names.json:291
+msgid "Roosevelt Elk"
+msgstr "Wapití De Roosevelt"
+
+#: apc/config/animal_names.json:294
+msgid "Saltwater Crocodile"
+msgstr "Cocodrilo De Agua Salada"
+
+#: apc/config/animal_names.json:297
 msgid "Sambar"
 msgstr "Sambar"
 
-#: apc/config/animal_names.json:294
-msgid "Scrub Hare"
-msgstr "Libre De Matorral"
-
-#: apc/config/animal_names.json:297
-msgid "Siberian Musk Deer"
-msgstr "Ciervo Almizclero Siberiano"
-
 #: apc/config/animal_names.json:300
-msgid "Side-Striped Jackal"
-msgstr "Chacal"
+msgid "Scimitar-Horned Oryx"
+msgstr "Órix De Cuernos De Cimitarra"
 
 #: apc/config/animal_names.json:303
-msgid "Sika Deer"
-msgstr "Venado Sika"
+msgid "Scrub Hare"
+msgstr "Liebre De Los Matorrales"
 
 #: apc/config/animal_names.json:306
-msgid "Snow Goose"
-msgstr "Ganso de nieve"
+msgid "Siberian Musk Deer"
+msgstr "Ciervo Almizclero"
 
 #: apc/config/animal_names.json:309
-msgid "Snow Leopard"
-msgstr "Onza"
+msgid "Side-Striped Jackal"
+msgstr "Chacal Rayado"
 
 #: apc/config/animal_names.json:312
-msgid "South American Tapir"
-msgstr "Tapir sudamericano"
+msgid "Sika Deer"
+msgstr "Ciervo Sika"
 
 #: apc/config/animal_names.json:315
-msgid "Southeastern Spanish Ibex"
-msgstr "Sudeste español ibex"
+msgid "Snow Goose"
+msgstr "Ánsar Nival"
 
 #: apc/config/animal_names.json:318
-msgid "Spectacled Bear"
-msgstr "oso de anteojos"
+msgid "Snow Leopard"
+msgstr "Leopardo De Las Nieves"
 
 #: apc/config/animal_names.json:321
-msgid "Springbok"
-msgstr "Gacela"
+msgid "South American Tapir"
+msgstr "Tapir Amazónico"
 
 #: apc/config/animal_names.json:324
-msgid "Stubble Quail"
-msgstr "Codorniz de rastrojo"
+msgid "Southeastern Spanish Ibex"
+msgstr "Íbice Sudoriental Hispánico"
 
 #: apc/config/animal_names.json:327
-msgid "Tahr"
-msgstr "Tarro"
+msgid "Spectacled Bear"
+msgstr "Oso De Anteojos"
 
 #: apc/config/animal_names.json:330
+msgid "Springbok"
+msgstr "Gacela Saltarina"
+
+#: apc/config/animal_names.json:333
+msgid "Stubble Quail"
+msgstr "Codorniz Pectoral"
+
+#: apc/config/animal_names.json:336
+msgid "Himalayan Tahr"
+msgstr "Tar Del Himalaya"
+
+#: apc/config/animal_names.json:339
 msgid "Taruca"
 msgstr "Taruca"
 
-#: apc/config/animal_names.json:333
-msgid "Tibetan Fox"
-msgstr "Zorro tibetano"
-
-#: apc/config/animal_names.json:336
-msgid "Tufted Duck"
-msgstr "Pato Moñudo"
-
-#: apc/config/animal_names.json:339
-msgid "Tundra Bean Goose"
-msgstr "Ganso De Tundra De Frijol"
-
 #: apc/config/animal_names.json:342
-msgid "Vicuna"
-msgstr "Vicuña"
+msgid "Tibetan Fox"
+msgstr "Zorro Tibetano"
 
 #: apc/config/animal_names.json:345
-msgid "Warthog"
-msgstr "Jabali"
+msgid "Tufted Duck"
+msgstr "Porrón Moñudo"
 
 #: apc/config/animal_names.json:348
-msgid "Water Buffalo"
-msgstr "Bufalo De Agua"
+msgid "Tundra Bean Goose"
+msgstr "Ganso Campestre De La Tundra"
 
 #: apc/config/animal_names.json:351
-msgid "Western Capercaillie"
-msgstr "Urugallo Occidental"
+msgid "Vicuña"
+msgstr "Vicuña"
 
 #: apc/config/animal_names.json:354
-msgid "Western Mountain Coati"
-msgstr "Coatí de montaña occidental"
+msgid "Warthog"
+msgstr "Facóquero"
 
 #: apc/config/animal_names.json:357
+msgid "Water Buffalo"
+msgstr "Búfalo De Agua"
+
+#: apc/config/animal_names.json:360
+msgid "Western Capercaillie"
+msgstr "Urogallo Común"
+
+#: apc/config/animal_names.json:363
+msgid "Western Mountain Coati"
+msgstr "Coatí Andino"
+
+#: apc/config/animal_names.json:366
 msgid "Whitetail Deer"
 msgstr "Ciervo De Cola Blanca"
 
-#: apc/config/animal_names.json:360
-msgid "Wild Boar"
-msgstr "Jabali Salvaje"
-
-#: apc/config/animal_names.json:363
-msgid "Wild Haggis"
-msgstr "Haggis salvajes"
-
-#: apc/config/animal_names.json:366
-msgid "Wild Hog"
-msgstr "Cerdo Salvaje"
-
 #: apc/config/animal_names.json:369
-msgid "Merriam Turkey"
-msgstr "Merriam Turquía"
+msgid "Wild Boar"
+msgstr "Jabalí"
 
 #: apc/config/animal_names.json:372
-msgid "Wild Yak"
-msgstr "Yak salvaje"
+msgid "Wild Haggis"
+msgstr "Haggis Salvaje"
 
 #: apc/config/animal_names.json:375
-msgid "Willow Ptarmigan"
-msgstr "Perdiz Blanca De Sauce"
+msgid "Wild Hog"
+msgstr "Jabalí Salvaje"
 
 #: apc/config/animal_names.json:378
-msgid "Wood Bison"
-msgstr "Bisonte de madera"
+msgid "Merriam Turkey"
+msgstr "Pavo Salvaje Merriam"
 
 #: apc/config/animal_names.json:381
-msgid "Wood Duck"
-msgstr "Pato de madera"
+msgid "Wild Yak"
+msgstr "Yak"
 
 #: apc/config/animal_names.json:384
-msgid "Woodland Caribou"
-msgstr "Caribú de bosque"
+msgid "Willow Ptarmigan"
+msgstr "Lagópodo Común"
 
 #: apc/config/animal_names.json:387
+msgid "Wood Bison"
+msgstr "Bisonte Americano De Bosque"
+
+#: apc/config/animal_names.json:390
+msgid "Wood Duck"
+msgstr "Pato Joyuyo"
+
+#: apc/config/animal_names.json:393
+msgid "Woodland Caribou"
+msgstr "Caribú De Los Bosques"
+
+#: apc/config/animal_names.json:396
 msgid "Woolly Hare"
-msgstr "Liebre lanuda"
+msgstr "Liebre Lanuda"
 
 #: apc/config/fur_names.json:3
 msgid "Abundant Markings"
-msgstr "Abundantes marcas"
+msgstr "Marcas Abundantes"
 
 #: apc/config/fur_names.json:6
 msgid "Acromelanistic"
-msgstr "Acromelanista"
+msgstr "Acromelanítico"
 
 #: apc/config/fur_names.json:9
 msgid "Albino"
 msgstr "Albino"
 
-#: apc/config/fur_names.json:12
+#: apc/config/fur_names.json:12 apc/config/fur_names.json:15
+#: apc/config/fur_names.json:195
 msgid "Albino 2"
 msgstr "Albino 2"
 
-#: apc/config/fur_names.json:15
-msgid "Albino - Boss"
-msgstr "Albino - Jefe"
-
-#: apc/config/fur_names.json:18 apc/config/fur_names.json:681
+#: apc/config/fur_names.json:18 apc/config/fur_names.json:759
 msgid "Bald Calico"
-msgstr "Calicó calvo"
+msgstr "Calicó Ralo"
 
-#: apc/config/fur_names.json:21 apc/config/fur_names.json:678
+#: apc/config/fur_names.json:21 apc/config/fur_names.json:756
 msgid "Bald Spotted"
-msgstr "calvo manchado"
+msgstr "Moteado Ralo"
 
 #: apc/config/fur_names.json:24
 msgid "Fabled Battlethorn"
-msgstr "Espino de batalla legendario"
+msgstr "Espina Legendaria"
 
 #: apc/config/fur_names.json:27
 msgid "Beige"
 msgstr "Beige"
 
 #: apc/config/fur_names.json:30
+msgid "Belted Brown"
+msgstr "Marrón Con Cinturón"
+
+#: apc/config/fur_names.json:33
 msgid "Bicolor"
 msgstr "Bicolor"
 
-#: apc/config/fur_names.json:33
+#: apc/config/fur_names.json:36
 msgid "Black"
 msgstr "Negro"
 
-#: apc/config/fur_names.json:36
-msgid "Black Brown"
-msgstr "Negro Marrón"
-
 #: apc/config/fur_names.json:39
-msgid "Black Brown 2"
-msgstr "Marrón negro 2"
+msgid "Black And White"
+msgstr "Blanco Y Negro"
 
 #: apc/config/fur_names.json:42
-msgid "Black Spots"
-msgstr "Manchas negras"
+msgid "Black Brown"
+msgstr "Marrón Negruzco"
 
 #: apc/config/fur_names.json:45
-msgid "Black Spots 2"
-msgstr "Manchas negras 2"
+msgid "Black Brown 2"
+msgstr "Marrón Negruzco 2"
 
 #: apc/config/fur_names.json:48
-msgid "Black White"
-msgstr "Blanco y negro"
+msgid "Black Spots"
+msgstr "Manchas Negras"
 
 #: apc/config/fur_names.json:51
-msgid "Blackgold"
-msgstr "Oro negro"
+msgid "Black Spots 2"
+msgstr "Manchas Negras 2"
 
 #: apc/config/fur_names.json:54
+msgid "Black White"
+msgstr "Negro Y Blanco"
+
+#: apc/config/fur_names.json:57
+msgid "Black Gold"
+msgstr "Oro Negro"
+
+#: apc/config/fur_names.json:60
 msgid "Blonde"
 msgstr "Rubio"
 
-#: apc/config/fur_names.json:57
-msgid "Blondfaced"
-msgstr "cara rubia"
+#: apc/config/fur_names.json:63
+msgid "Blond Faced"
+msgstr "De Rostro Rubio"
 
-#: apc/config/fur_names.json:60
+#: apc/config/fur_names.json:66
 msgid "Blue"
 msgstr "Azul"
 
-#: apc/config/fur_names.json:63
-msgid "Blue Grey"
-msgstr "Azul grisáceo"
-
-#: apc/config/fur_names.json:66
-msgid "Blue Morph"
-msgstr "Morfo azul"
-
 #: apc/config/fur_names.json:69
-msgid "Bold"
-msgstr "Atrevido"
+msgid "Blue Gray"
+msgstr "Gris Azulado"
 
 #: apc/config/fur_names.json:72
-msgid "Bright"
-msgstr "Brillante"
+msgid "Blue Morph"
+msgstr "Morfo Azul"
+
+#: apc/config/fur_names.json:75
+msgid "Bold"
+msgstr "Valiente"
 
 #: apc/config/fur_names.json:78
-msgid "Brown"
-msgstr "Marrón"
+msgid "Bright"
+msgstr "Claro"
 
 #: apc/config/fur_names.json:81
-msgid "Brown 2"
-msgstr "Brown 2"
+msgid "Brindle"
+msgstr "Atigrado"
 
 #: apc/config/fur_names.json:84
-msgid "Brown 3"
-msgstr "Marrón 3"
-
-#: apc/config/fur_names.json:87
-msgid "Brown Grey"
-msgstr "Marrón Gris"
+msgid "Brindle Piebald"
+msgstr "Atigrado Pío"
 
 #: apc/config/fur_names.json:90
-msgid "Brown Hybrid"
-msgstr "Híbrido marrón"
+msgid "Brown"
+msgstr "Pardo"
 
 #: apc/config/fur_names.json:93
-msgid "Brown Hybrid 2"
-msgstr "Brown Hybrid 2"
+msgid "Brown 2"
+msgstr "Pardo 2"
 
 #: apc/config/fur_names.json:96
-msgid "Brown Maned"
-msgstr "Maned marrón"
+msgid "Brown 3"
+msgstr "Pardo 3"
 
 #: apc/config/fur_names.json:99
-msgid "Buff"
-msgstr "Pulir"
+msgid "Brown Grey"
+msgstr "Marrón Grisáceo"
 
 #: apc/config/fur_names.json:102
+msgid "Brown Hybrid"
+msgstr "Híbrido Pardo"
+
+#: apc/config/fur_names.json:105
+msgid "Brown Hybrid 2"
+msgstr "Híbrido Pardo 2"
+
+#: apc/config/fur_names.json:108
+msgid "Brown Maned"
+msgstr "Melena Marrón"
+
+#: apc/config/fur_names.json:111
+msgid "Buff"
+msgstr "Beis"
+
+#: apc/config/fur_names.json:114
+msgid "Calico"
+msgstr "Calicó"
+
+#: apc/config/fur_names.json:117
 msgid "Caramel"
 msgstr "Caramelo"
 
-#: apc/config/fur_names.json:105
+#: apc/config/fur_names.json:120
 msgid "Chestnut"
-msgstr "castaña"
+msgstr "Castaño"
 
-#: apc/config/fur_names.json:108
+#: apc/config/fur_names.json:123
 msgid "Chocolate"
 msgstr "Chocolate"
 
-#: apc/config/fur_names.json:111
+#: apc/config/fur_names.json:126
 msgid "Cinnamon"
 msgstr "Canela"
 
-#: apc/config/fur_names.json:114
+#: apc/config/fur_names.json:129
 msgid "Fabled Cirrus"
-msgstr "Cirro legendario"
+msgstr "Cirro Legendario"
 
-#: apc/config/fur_names.json:117
+#: apc/config/fur_names.json:132
 msgid "Cream"
 msgstr "Crema"
 
-#: apc/config/fur_names.json:120 apc/config/fur_names.json:684
+#: apc/config/fur_names.json:135 apc/config/fur_names.json:762
 msgid "Crested Blond"
-msgstr "Rubio crestado"
+msgstr "Rubio Crestado"
 
-#: apc/config/fur_names.json:123 apc/config/fur_names.json:687
+#: apc/config/fur_names.json:138 apc/config/fur_names.json:765
 msgid "Crested Brown"
-msgstr "Marrón crestado"
+msgstr "Marrón Crestado"
 
-#: apc/config/fur_names.json:126
+#: apc/config/fur_names.json:141
 msgid "Crowned"
 msgstr "Coronado"
 
-#: apc/config/fur_names.json:129
+#: apc/config/fur_names.json:144
 msgid "Dark"
 msgstr "Oscuro"
 
-#: apc/config/fur_names.json:132
+#: apc/config/fur_names.json:147
 msgid "Dark 2"
 msgstr "Oscuro 2"
 
-#: apc/config/fur_names.json:135
-msgid "Dark Brown"
-msgstr "Marrón oscuro"
-
-#: apc/config/fur_names.json:138
-msgid "Dark Brown 2"
-msgstr "Marrón oscuro 2"
-
-#: apc/config/fur_names.json:141
-msgid "Dark Green"
-msgstr "Verde oscuro"
-
-#: apc/config/fur_names.json:144
-msgid "Dark Green 2"
-msgstr "Verde oscuro 2"
-
-#: apc/config/fur_names.json:147
-msgid "Dark Grey"
-msgstr "Gris oscuro"
-
 #: apc/config/fur_names.json:150
-msgid "Dark Red"
-msgstr "Rojo oscuro"
+msgid "Dark Brown"
+msgstr "Marrón Oscuro"
 
 #: apc/config/fur_names.json:153
-msgid "Dark Red Brown"
-msgstr "Marrón rojizo oscuro"
+msgid "Dark Brown 2"
+msgstr "Marrón Oscuro 2"
 
 #: apc/config/fur_names.json:156
-msgid "Fabled Dawnbreak"
-msgstr "Amanecer legendario"
+msgid "Dark Green"
+msgstr "Verde Oscuro"
 
 #: apc/config/fur_names.json:159
-msgid "Dilute"
-msgstr "Diluido"
+msgid "Dark Green 2"
+msgstr "Verde Oscuro 2"
 
 #: apc/config/fur_names.json:162
-msgid "Dilute Silver"
-msgstr "Plateado diluido"
+msgid "Dark Grey"
+msgstr "Gris Oscuro"
 
 #: apc/config/fur_names.json:165
-msgid "Dusky"
-msgstr "Oscuro"
+msgid "Dark Red"
+msgstr "Rojo Oscuro"
 
 #: apc/config/fur_names.json:168
-msgid "Dusky Gradient"
-msgstr "Degradado oscuro"
+msgid "Dark Red Brown"
+msgstr "Marrón Rojizo"
 
 #: apc/config/fur_names.json:171
+msgid "Fabled Dawnbreak"
+msgstr "Amanecer Legendario"
+
+#: apc/config/fur_names.json:174
+msgid "Dilute"
+msgstr "Atenuado"
+
+#: apc/config/fur_names.json:177
+msgid "Dilute Silver"
+msgstr "Plata Tenue"
+
+#: apc/config/fur_names.json:180
+msgid "Dusky"
+msgstr "Negruzco"
+
+#: apc/config/fur_names.json:183
+msgid "Dusky Gradient"
+msgstr "Oscuro Degradado"
+
+#: apc/config/fur_names.json:186
 msgid "Eclipse"
 msgstr "Eclipse"
 
-#: apc/config/fur_names.json:174
-msgid "Fabled Eclipse"
-msgstr "Eclipse legendario"
-
-#: apc/config/fur_names.json:177
-msgid "Eggwhite"
-msgstr "Clara de huevo"
-
-#: apc/config/fur_names.json:180
-msgid "Erythristic"
-msgstr "Eritrista"
-
-#: apc/config/fur_names.json:183
-msgid "Erythristic Chocolate"
-msgstr "Chocolate eritrístico"
-
-#: apc/config/fur_names.json:186
-msgid "Erythristic Golden"
-msgstr "Dorado eritrista"
-
 #: apc/config/fur_names.json:189
-msgid "Erythristic Isabelline"
-msgstr "Isabelina eritrística"
+msgid "Fabled Eclipse"
+msgstr "Eclipse Legendario"
 
 #: apc/config/fur_names.json:192
-msgid "Erythristic Red"
-msgstr "Rojo eritrístico"
+msgid "Egg White"
+msgstr "Clara De Huevo"
 
-#: apc/config/fur_names.json:195
+#: apc/config/fur_names.json:198
+msgid "Erythristic"
+msgstr "Eritrístico"
+
+#: apc/config/fur_names.json:201
+msgid "Erythristic Chocolate"
+msgstr "Chocolate Eritrístico"
+
+#: apc/config/fur_names.json:204
+msgid "Erythristic Golden"
+msgstr "Dorado Eritrístico"
+
+#: apc/config/fur_names.json:207
+msgid "Erythristic Isabelline"
+msgstr "Cuello Eristrítico"
+
+#: apc/config/fur_names.json:210
+msgid "Erythristic Red"
+msgstr "Rojo Eritrístico"
+
+#: apc/config/fur_names.json:213
 msgid "Fantasma"
 msgstr "Fantasma"
 
-#: apc/config/fur_names.json:198
+#: apc/config/fur_names.json:216
+msgid "Fiery Feral Goat"
+msgstr "Cabra Salvaje Ardiente"
+
+#: apc/config/fur_names.json:219
+msgid "Fiery Tahr"
+msgstr "Tar Del Himalaya Ardiente"
+
+#: apc/config/fur_names.json:222
 msgid "Fine"
-msgstr "Bien"
+msgstr "Claro"
 
-#: apc/config/fur_names.json:201
+#: apc/config/fur_names.json:225
 msgid "Fabled Frostbite"
-msgstr "Congelación legendaria"
+msgstr "Escarcha Legendaria"
 
-#: apc/config/fur_names.json:204 apc/config/fur_names.json:690
+#: apc/config/fur_names.json:228 apc/config/fur_names.json:768
 msgid "Furry Charred Cinnamon"
-msgstr "Canela carbonizada peluda"
+msgstr "Canela Oscuro Peludo"
 
-#: apc/config/fur_names.json:207 apc/config/fur_names.json:693
+#: apc/config/fur_names.json:231 apc/config/fur_names.json:771
 msgid "Furry Tawny"
-msgstr "leonado peludo"
+msgstr "Leonado Peludo"
 
-#: apc/config/fur_names.json:210
+#: apc/config/fur_names.json:234
 msgid "Ghost"
 msgstr "Fantasma"
 
-#: apc/config/fur_names.json:213
+#: apc/config/fur_names.json:237
 msgid "Fabled Giltdusk"
-msgstr "Anochecer dorado legendario"
+msgstr "Crepúsculo Áureo Legendario"
 
-#: apc/config/fur_names.json:216
+#: apc/config/fur_names.json:240
 msgid "Ginger"
 msgstr "Jengibre"
 
-#: apc/config/fur_names.json:219
-msgid "Gingersplit"
-msgstr "Placa de gingers"
-
-#: apc/config/fur_names.json:222
-msgid "Glasses Markings"
-msgstr "Marcas de gafas"
-
-#: apc/config/fur_names.json:228
-msgid "Fabled Gravehide"
-msgstr "Piel de tumba legendaria"
-
-#: apc/config/fur_names.json:231
-msgid "Grey Brown"
-msgstr "Gris marrón"
-
-#: apc/config/fur_names.json:234
-msgid "Fabled Chestnut"
-msgstr "Castaño legendario"
-
-#: apc/config/fur_names.json:237
-msgid "Fabled Cream"
-msgstr "Crema legendaria"
-
-#: apc/config/fur_names.json:240
-msgid "Fabled Glacier"
-msgstr "Glaciar legendario"
-
 #: apc/config/fur_names.json:243
-msgid "Fabled Glacier 2"
-msgstr "Glaciar legendario 2"
+msgid "Ginger Split"
+msgstr "Mitad Jengibre"
 
 #: apc/config/fur_names.json:246
-msgid "Fabled Spirit"
-msgstr "Espíritu legendario"
-
-#: apc/config/fur_names.json:249 apc/config/fur_names.json:279
-#: apc/config/fur_names.json:327
-msgid "Fabled Spotted"
-msgstr "Manchado legendario"
+msgid "Glasses Markings"
+msgstr "Marcas De Gafas"
 
 #: apc/config/fur_names.json:252
-msgid "Fabled Silver"
-msgstr "Plata legendaria"
+msgid "Golden"
+msgstr "Dorado"
 
-#: apc/config/fur_names.json:255 apc/config/fur_names.json:378
-msgid "Fabled Piebald"
-msgstr "Legendario"
+#: apc/config/fur_names.json:255
+msgid "Fabled Gravehide"
+msgstr "Sepulcral Legendario"
 
 #: apc/config/fur_names.json:258
-msgid "Fabled Hooded"
-msgstr "Encapuchado legendario"
+msgid "Grey Brown"
+msgstr "Pardo Grisáceo"
 
 #: apc/config/fur_names.json:261
-msgid "Fabled Golden"
-msgstr "El legendario dorado"
+msgid "Fabled Chestnut"
+msgstr "Castaño Legendario"
 
 #: apc/config/fur_names.json:264
-msgid "Fabled Mocha"
-msgstr "Moca legendario"
+msgid "Fabled Cream"
+msgstr "Crema Legendario"
 
 #: apc/config/fur_names.json:267
-msgid "Fabled Spruce"
-msgstr "Picea legendaria"
+msgid "Fabled Glacier"
+msgstr "Glacial Legendario"
 
 #: apc/config/fur_names.json:270
-msgid "Fabled Two Tone"
-msgstr "Dos tonos legendarios"
+msgid "Fabled Glacier 2"
+msgstr "Glacial Legendario 2"
 
 #: apc/config/fur_names.json:273
-msgid "Fabled Birch"
-msgstr "Abedul legendario"
+msgid "Fabled Spirit"
+msgstr "Espíritu Legendario"
 
-#: apc/config/fur_names.json:276
-msgid "Fabled Ashen"
-msgstr "Ceniza legendaria"
+#: apc/config/fur_names.json:276 apc/config/fur_names.json:354
+msgid "Fabled Spotted"
+msgstr "Moteado Legendario"
+
+#: apc/config/fur_names.json:279
+msgid "Fabled Silver"
+msgstr "Plateado Legendario"
 
 #: apc/config/fur_names.json:282
-msgid "Fabled Oak"
-msgstr "Roble legendario"
+msgid "Fabled Painted"
+msgstr "Moteado Legendario"
 
 #: apc/config/fur_names.json:285
-msgid "Fabled Dripple Drizzle"
-msgstr "Llovizna de llaglipse legal"
+msgid "Fabled Hooded"
+msgstr "Capucha Legendario"
 
 #: apc/config/fur_names.json:288
-msgid "Fabled Cobweb Enigma"
-msgstr "Enigma de telaraña legendaria"
+msgid "Fabled Golden"
+msgstr "Dorado Legendario"
 
 #: apc/config/fur_names.json:291
-msgid "Fabled Dusky Drift"
-msgstr "Legendaria deriva oscura"
+msgid "Fabled Mocha"
+msgstr "Moca Legendario"
 
 #: apc/config/fur_names.json:294
-msgid "Fabled Milky Way"
-msgstr "Vía Láctea legendaria"
+msgid "Fabled Spruce"
+msgstr "Abeto Legendario"
 
 #: apc/config/fur_names.json:297
-msgid "Fabled Petal Puff"
-msgstr "Folleto de pétalo legendario"
+msgid "Fabled Two-Tone"
+msgstr "Dos Tonos Legendario"
 
 #: apc/config/fur_names.json:300
-msgid "Fabled Cinnamon Stripes"
-msgstr "Fabiladas rayas de canela"
+msgid "Fabled Birch"
+msgstr "Abedul Legendario"
 
 #: apc/config/fur_names.json:303
-msgid "Fabled Citrine"
-msgstr "Citrina legendaria"
+msgid "Fabled Ashen"
+msgstr "Ceniciento Legendario"
 
 #: apc/config/fur_names.json:306
-msgid "Fabled Emerald"
-msgstr "Esmeralda legendaria"
+msgid "Fabled Speckled"
+msgstr "Manchado Legendario"
 
 #: apc/config/fur_names.json:309
-msgid "Fabled Garnet"
-msgstr "Granate legal"
+msgid "Fabled Oak"
+msgstr "Roble Legendario"
 
 #: apc/config/fur_names.json:312
-msgid "Fabled Morganite"
-msgstr "Morganita legendaria"
+msgid "Fabled Dripple Drizzle"
+msgstr "Llovizna Legendaria"
 
 #: apc/config/fur_names.json:315
-msgid "Fabled Obsidian"
-msgstr "Obsidiana legendaria"
+msgid "Fabled Cobweb Enigma"
+msgstr "Telaraña Enigmática Legendaria"
 
 #: apc/config/fur_names.json:318
-msgid "Fabled Pearl"
-msgstr "Perla legendaria"
+msgid "Fabled Dusky Drift"
+msgstr "Manto Oscuro Legendario"
 
 #: apc/config/fur_names.json:321
-msgid "Fabled Ruby"
-msgstr "Carácter legendario"
+msgid "Fabled Milky Way"
+msgstr "Vía Láctea Legendaria"
 
 #: apc/config/fur_names.json:324
-msgid "Fabled Sapphire"
-msgstr "Zafiro legendario"
+msgid "Fabled Petal Puff"
+msgstr "Pétalo Suave Legendario"
+
+#: apc/config/fur_names.json:327
+msgid "Fabled Cinnamon Stripes"
+msgstr "Rayas Canela Legendarias"
 
 #: apc/config/fur_names.json:330
-msgid "Fabled Blood Moon"
-msgstr "Luna de sangre legendaria"
+msgid "Fabled Citrine"
+msgstr "Citrino Legendario"
 
 #: apc/config/fur_names.json:333
-msgid "Fabled Candycane"
-msgstr "Candycane legal"
+msgid "Fabled Emerald"
+msgstr "Esmeralda Legendario"
 
 #: apc/config/fur_names.json:336
-msgid "Fabled Cherry Blossom"
-msgstr "Flosa de cereza legendaria"
+msgid "Fabled Garnet"
+msgstr "Granate Legendario"
 
 #: apc/config/fur_names.json:339
-msgid "Fabled Licorice"
-msgstr "Regaliz legal"
+msgid "Fabled Morganite"
+msgstr "Morganita Legendario"
 
 #: apc/config/fur_names.json:342
-msgid "Fabled Midnight Poppy"
-msgstr "Poppy de medianoche legendaria"
+msgid "Fabled Obsidian"
+msgstr "Obsidiana Legendario"
 
 #: apc/config/fur_names.json:345
-msgid "Fabled Mystic Snowdrop"
-msgstr "Fabricado de nieve mística"
+msgid "Fabled Pearl"
+msgstr "Perla Legendario"
 
 #: apc/config/fur_names.json:348
-msgid "Fabled Peppermint"
-msgstr "Menta legendaria"
+msgid "Fabled Ruby"
+msgstr "Rubí Legendario"
 
 #: apc/config/fur_names.json:351
-msgid "Fabled Rosebud Frost"
-msgstr "Rosebla de rosa legendaria Frost"
-
-#: apc/config/fur_names.json:354
-msgid "Fabled Scarlet Nightshade"
-msgstr "Scarly Scarlet Fatly"
+msgid "Fabled Sapphire"
+msgstr "Zafiro Legendario"
 
 #: apc/config/fur_names.json:357
-msgid "Fabled Gold"
-msgstr "Oro legendario"
+msgid "Fabled Blood Moon"
+msgstr "Luna Sangrienta Legendaria"
 
 #: apc/config/fur_names.json:360
-msgid "Fabled Grey"
-msgstr "Gris legendario"
+msgid "Fabled Candy Cane"
+msgstr "Caramelo Legendario"
 
 #: apc/config/fur_names.json:363
-msgid "Fabled Half"
-msgstr "La mitad legendaria"
+msgid "Fabled Cherry Blossom"
+msgstr "Cerezo Legendario"
 
 #: apc/config/fur_names.json:366
-msgid "Fabled Latte"
-msgstr "Café con leche legendario"
+msgid "Fabled Licorice"
+msgstr "Regaliz Legendario"
 
 #: apc/config/fur_names.json:369
-msgid "Fabled Scars"
-msgstr "Cicatrices legendas"
+msgid "Fabled Midnight Poppy"
+msgstr "Adormidera Real Legendaria"
 
 #: apc/config/fur_names.json:372
-msgid "Fabled Skull"
-msgstr "Cráneo legendario"
+msgid "Fabled Mystic Snowdrop"
+msgstr "Campanilla De Invierno Legendaria"
 
 #: apc/config/fur_names.json:375
-msgid "Fabled Snow"
-msgstr "Nieve legendaria"
+msgid "Fabled Peppermint"
+msgstr "Piperita Legendaria"
+
+#: apc/config/fur_names.json:378
+msgid "Fabled Rosebud Frost"
+msgstr "Flor Nevada Legendaria"
 
 #: apc/config/fur_names.json:381
+msgid "Fabled Scarlet Nightshade"
+msgstr "Solanácea Legendaria"
+
+#: apc/config/fur_names.json:384
+msgid "Fabled Caliche"
+msgstr "Caliche Legendario"
+
+#: apc/config/fur_names.json:387
+msgid "Fabled Haboob"
+msgstr "Haboob Legendario"
+
+#: apc/config/fur_names.json:390
+msgid "Fabled Sandweaver"
+msgstr "Tejearenas Legendario"
+
+#: apc/config/fur_names.json:393
+msgid "Fabled Sirocco"
+msgstr "Siroco Legendario"
+
+#: apc/config/fur_names.json:396
+msgid "Fabled Thunderstone"
+msgstr "Centella Legendaria"
+
+#: apc/config/fur_names.json:399
+msgid "Fabled Wadi"
+msgstr "Uadi Legendario"
+
+#: apc/config/fur_names.json:402
+msgid "Fabled Gold"
+msgstr "Dorado Legendario"
+
+#: apc/config/fur_names.json:405
+msgid "Fabled Gray"
+msgstr "Gris Legendario"
+
+#: apc/config/fur_names.json:408
+msgid "Fabled Half"
+msgstr "Mixto Legendario"
+
+#: apc/config/fur_names.json:411
+msgid "Fabled Latte"
+msgstr "Latte Legendario"
+
+#: apc/config/fur_names.json:414
+msgid "Fabled Scars"
+msgstr "Cicatrices Legendarias"
+
+#: apc/config/fur_names.json:417
+msgid "Fabled Skull"
+msgstr "Calavera Legendaria"
+
+#: apc/config/fur_names.json:420
+msgid "Fabled Snow"
+msgstr "Nevado Legendario"
+
+#: apc/config/fur_names.json:423
+msgid "Fabled Piebald"
+msgstr "Harinoso Legendario"
+
+#: apc/config/fur_names.json:426
 msgid "Grey"
 msgstr "Gris"
 
-#: apc/config/fur_names.json:384
+#: apc/config/fur_names.json:429
 msgid "Grey 2"
 msgstr "Gris 2"
 
-#: apc/config/fur_names.json:387
+#: apc/config/fur_names.json:432
 msgid "Fabled Hollow"
-msgstr "Hueco legendario"
+msgstr "Sombrío Legendario"
 
-#: apc/config/fur_names.json:390
+#: apc/config/fur_names.json:435
 msgid "Honeytones"
-msgstr "Tonos de miel"
+msgstr "Tonos Miel"
 
-#: apc/config/fur_names.json:393
+#: apc/config/fur_names.json:438 apc/config/fur_names.json:441
 msgid "Hybrid"
 msgstr "Híbrido"
 
-#: apc/config/fur_names.json:396
-msgid "Hybrid 1"
-msgstr "Híbrido 1"
-
-#: apc/config/fur_names.json:399
+#: apc/config/fur_names.json:444
 msgid "Hybrid 2"
 msgstr "Híbrido 2"
 
-#: apc/config/fur_names.json:402
+#: apc/config/fur_names.json:447
 msgid "Hybrid Blue"
-msgstr "Azul híbrido"
+msgstr "Azul Híbrido"
 
-#: apc/config/fur_names.json:405
+#: apc/config/fur_names.json:450
 msgid "Hybrid Green"
-msgstr "Verde híbrido"
+msgstr "Verde Híbrido"
 
-#: apc/config/fur_names.json:408
+#: apc/config/fur_names.json:453
 msgid "Intermediate Morph"
-msgstr "Morfo intermedio"
+msgstr "Morfo Intermedio"
 
-#: apc/config/fur_names.json:411
+#: apc/config/fur_names.json:456
 msgid "Fabled Ivorybark"
-msgstr "Corteza de marfil legendaria"
+msgstr "Corteza De Marfil Legendaria"
 
-#: apc/config/fur_names.json:414
+#: apc/config/fur_names.json:459
 msgid "Jet Black"
-msgstr "Negro azabache"
+msgstr "Negro Intenso"
 
-#: apc/config/fur_names.json:417
+#: apc/config/fur_names.json:462
 msgid "Jet Brown"
-msgstr "Marrón azabache"
+msgstr "Marrón Intenso"
 
-#: apc/config/fur_names.json:420
+#: apc/config/fur_names.json:465
+msgid "King-Marked Tiger"
+msgstr "Tigre De Marca Real"
+
+#: apc/config/fur_names.json:468
 msgid "Leucistic"
 msgstr "Leucístico"
 
-#: apc/config/fur_names.json:423
+#: apc/config/fur_names.json:471
 msgid "Leucistic 2"
 msgstr "Leucístico 2"
 
-#: apc/config/fur_names.json:426
+#: apc/config/fur_names.json:474
 msgid "Leucistic 3"
-msgstr "Leucista 3"
+msgstr "Leucístico 3"
 
-#: apc/config/fur_names.json:429
+#: apc/config/fur_names.json:477
 msgid "Leucistic 4"
-msgstr "Leucista 4"
+msgstr "Leucístico 4"
 
-#: apc/config/fur_names.json:432
+#: apc/config/fur_names.json:480
 msgid "Leucistic 5"
-msgstr "Leucista 5"
+msgstr "Leucístico 5"
 
-#: apc/config/fur_names.json:435
+#: apc/config/fur_names.json:483
 msgid "Light Bronze"
-msgstr "Bronce claro"
+msgstr "Bronce Claro"
 
-#: apc/config/fur_names.json:438
+#: apc/config/fur_names.json:486
 msgid "Light Brown"
-msgstr "Marrón claro"
+msgstr "Marrón Claro"
 
-#: apc/config/fur_names.json:441
+#: apc/config/fur_names.json:489
 msgid "Light Brown 2"
 msgstr "Marrón claro 2"
 
-#: apc/config/fur_names.json:444
+#: apc/config/fur_names.json:492
 msgid "Light Green"
-msgstr "Verde claro"
+msgstr "Verde Claro"
 
-#: apc/config/fur_names.json:447
+#: apc/config/fur_names.json:495
 msgid "Light Grey"
-msgstr "Gris claro"
+msgstr "Gris Claro"
 
-#: apc/config/fur_names.json:450
-msgid "Lightbuff"
-msgstr "Mejora de luz"
+#: apc/config/fur_names.json:498
+msgid "Light Red"
+msgstr "Rojizo Claro"
 
-#: apc/config/fur_names.json:453
+#: apc/config/fur_names.json:501
+msgid "Light Buff"
+msgstr "Beis Claro"
+
+#: apc/config/fur_names.json:504
 msgid "Light Grey Leucistic"
-msgstr "Leucístico gris claro"
+msgstr "Leucístico Gris Claro"
 
-#: apc/config/fur_names.json:456
+#: apc/config/fur_names.json:507
+msgid "Mahogany"
+msgstr "Caoba"
+
+#: apc/config/fur_names.json:510
 msgid "Maroon"
 msgstr "Granate"
 
-#: apc/config/fur_names.json:459
+#: apc/config/fur_names.json:513
 msgid "Melanistic"
-msgstr "Melanístico"
+msgstr "Melanítico"
 
-#: apc/config/fur_names.json:462
+#: apc/config/fur_names.json:516
 msgid "Melanistic 2"
-msgstr "Melanista 2"
+msgstr "Melanítico 2"
 
-#: apc/config/fur_names.json:465
+#: apc/config/fur_names.json:519
 msgid "Melanistic Charcoal"
-msgstr "Carbón melanístico"
+msgstr "Carbón Melanítico"
 
-#: apc/config/fur_names.json:468
+#: apc/config/fur_names.json:522
 msgid "Messy Markings"
-msgstr "Marcas desordenadas"
+msgstr "Marcas Desordenadas"
 
-#: apc/config/fur_names.json:471
+#: apc/config/fur_names.json:525
 msgid "Minimalistic Markings"
-msgstr "Marcas minimalistas"
+msgstr "Marcas Minimalistas"
 
-#: apc/config/fur_names.json:474
+#: apc/config/fur_names.json:528
 msgid "Mixed"
-msgstr "Mezclado"
+msgstr "Mixto"
 
-#: apc/config/fur_names.json:477
+#: apc/config/fur_names.json:531
 msgid "Mixed 2"
 msgstr "Mixto 2"
 
-#: apc/config/fur_names.json:480
+#: apc/config/fur_names.json:534
 msgid "Molting"
 msgstr "Muda"
 
-#: apc/config/fur_names.json:483
+#: apc/config/fur_names.json:537
 msgid "Molting 2"
-msgstr "Moldia 2"
+msgstr "Muda 2"
 
-#: apc/config/fur_names.json:486
+#: apc/config/fur_names.json:540
 msgid "Mosaic"
 msgstr "Mosaico"
 
-#: apc/config/fur_names.json:489
+#: apc/config/fur_names.json:543
 msgid "Mottled"
-msgstr "Abigarrado"
+msgstr "Moteada"
 
-#: apc/config/fur_names.json:492
+#: apc/config/fur_names.json:546
 msgid "Mottled 2"
-msgstr "Moteado 2"
+msgstr "Moteada 2"
 
-#: apc/config/fur_names.json:495
+#: apc/config/fur_names.json:549
 msgid "No Markings"
-msgstr "Sin marcas"
+msgstr "Sin Marcas"
 
-#: apc/config/fur_names.json:498
+#: apc/config/fur_names.json:552
 msgid "Mocha"
 msgstr "Moca"
 
-#: apc/config/fur_names.json:501
+#: apc/config/fur_names.json:555
 msgid "Ochre"
 msgstr "Ocre"
 
-#: apc/config/fur_names.json:504
+#: apc/config/fur_names.json:558
 msgid "Ogro"
 msgstr "Ogro"
 
-#: apc/config/fur_names.json:507
-msgid "Old Scar"
-msgstr "vieja cicatriz"
+#: apc/config/fur_names.json:561 apc/config/fur_names.json:606
+msgid "Pseudo-Melanistic 2"
+msgstr "Pseudomelanístico 2"
 
-#: apc/config/fur_names.json:510
+#: apc/config/fur_names.json:564
 msgid "Olive"
-msgstr "Aceituna"
+msgstr "Verde Oliva"
 
-#: apc/config/fur_names.json:513
+#: apc/config/fur_names.json:567
 msgid "Orange"
 msgstr "Naranja"
 
-#: apc/config/fur_names.json:516
+#: apc/config/fur_names.json:570
 msgid "Pale"
 msgstr "Pálido"
 
-#: apc/config/fur_names.json:519
+#: apc/config/fur_names.json:573
 msgid "Piebald"
-msgstr "Caballo pío"
+msgstr "Harinoso"
 
-#: apc/config/fur_names.json:522
+#: apc/config/fur_names.json:576
 msgid "Piebald 2"
-msgstr "Caballo pinto 2"
+msgstr "Harinoso 2"
 
-#: apc/config/fur_names.json:525
+#: apc/config/fur_names.json:579
 msgid "Piebald 3"
-msgstr "Pelebald 3"
+msgstr "Harinoso 3"
 
-#: apc/config/fur_names.json:528
+#: apc/config/fur_names.json:582
 msgid "Piebald 4"
-msgstr "Pelebald 4"
+msgstr "Harinoso 4"
 
-#: apc/config/fur_names.json:531
+#: apc/config/fur_names.json:585
 msgid "Piebald 5"
-msgstr "Pelebald 5"
+msgstr "Harinoso 5"
 
-#: apc/config/fur_names.json:534
-msgid "Piebald Blonde"
-msgstr "Rubia pastelina"
+#: apc/config/fur_names.json:588
+msgid "Blonde Piebald"
+msgstr "Rubio Harinoso"
 
-#: apc/config/fur_names.json:537
-msgid "Piebald Grey"
-msgstr "Gris pío"
+#: apc/config/fur_names.json:591
+msgid "Grey Piedbald"
+msgstr "Gris Harinoso"
 
-#: apc/config/fur_names.json:540
+#: apc/config/fur_names.json:594
 msgid "Pink"
 msgstr "Rosa"
 
-#: apc/config/fur_names.json:543
+#: apc/config/fur_names.json:597
 msgid "Fabled Porcelain"
-msgstr "Porcelana legendaria"
+msgstr "Porcelana Legendaria"
 
-#: apc/config/fur_names.json:546
+#: apc/config/fur_names.json:600
 msgid "Pristine"
 msgstr "Prístino"
 
-#: apc/config/fur_names.json:549
+#: apc/config/fur_names.json:603
 msgid "Pseudo-Melanistic"
-msgstr "Pseudo-melanístico"
+msgstr "Pseudomelanístico"
 
-#: apc/config/fur_names.json:552
-msgid "Pseudo-Melanistic 2"
-msgstr "Pseudo-melanístico 2"
-
-#: apc/config/fur_names.json:555
+#: apc/config/fur_names.json:609
 msgid "Pseudo-Melanistic White"
-msgstr "Blanco pseudo-melanístico"
+msgstr "Blanco Pseudomelanístico"
 
-#: apc/config/fur_names.json:558
+#: apc/config/fur_names.json:612
 msgid "Pseudo-Melanistic White 2"
-msgstr "Pseudo-Melanista White 2"
+msgstr "Blanco Pseudomelanístico 2"
 
-#: apc/config/fur_names.json:561
+#: apc/config/fur_names.json:615
 msgid "Purple Grey"
-msgstr "Gris Morado"
+msgstr "Gris Violáceo"
 
-#: apc/config/fur_names.json:564
+#: apc/config/fur_names.json:618
 msgid "Fabled Razorwind"
-msgstr "Viento afilado legendario"
+msgstr "Viento Afilado Legendario"
 
-#: apc/config/fur_names.json:567
+#: apc/config/fur_names.json:621
 msgid "Red"
 msgstr "Rojo"
 
-#: apc/config/fur_names.json:570
+#: apc/config/fur_names.json:624
 msgid "Red 2"
 msgstr "Rojo 2"
 
-#: apc/config/fur_names.json:573
+#: apc/config/fur_names.json:627
 msgid "Red Brown"
-msgstr "Marrón rojizo"
+msgstr "Marrón Rojizo"
 
-#: apc/config/fur_names.json:576
+#: apc/config/fur_names.json:630
 msgid "Reddish Brown"
-msgstr "Marrón rojizo"
+msgstr "Marrón Rojizo"
 
-#: apc/config/fur_names.json:579
+#: apc/config/fur_names.json:633
 msgid "Fabled Ghostveil"
-msgstr "Velo fantasmal legendario"
+msgstr "Velo Espectral Legendario"
 
-#: apc/config/fur_names.json:582
+#: apc/config/fur_names.json:636
 msgid "Fabled Moonmarked"
-msgstr "Marcado por la luna legendario"
+msgstr "Marca Lunar Legendaria"
 
-#: apc/config/fur_names.json:585
+#: apc/config/fur_names.json:639
 msgid "Fabled Rustveil"
-msgstr "Veloóxido legendario"
+msgstr "Velo Oxidado Legendario"
 
-#: apc/config/fur_names.json:588
+#: apc/config/fur_names.json:642
 msgid "Fabled Wildfire"
-msgstr "Incendio forestal legendario"
+msgstr "Fuego Arrasador Legendario"
 
-#: apc/config/fur_names.json:591
+#: apc/config/fur_names.json:645
 msgid "Fabled Kindledawn"
-msgstr "El legendario Kindledawn"
+msgstr "Amanecer Legendario"
 
-#: apc/config/fur_names.json:594
+#: apc/config/fur_names.json:648
 msgid "Fabled Mistbound"
-msgstr "Encadenado a la niebla legendario"
+msgstr "Neblina Legendaria"
 
-#: apc/config/fur_names.json:597
+#: apc/config/fur_names.json:651
 msgid "Rosetted"
-msgstr "rosetado"
+msgstr "Con Rosetas"
 
-#: apc/config/fur_names.json:600
+#: apc/config/fur_names.json:654
 msgid "Fabled Rosewash"
-msgstr "Lavado de rosas legendario"
+msgstr "Agua De Rosas Legendaria"
 
-#: apc/config/fur_names.json:603
+#: apc/config/fur_names.json:657
 msgid "Fabled Saffronglow"
-msgstr "Resplandor de azafrán legendario"
+msgstr "Fulgor Azafrán Legendario"
 
-#: apc/config/fur_names.json:606
+#: apc/config/fur_names.json:660
 msgid "Sand"
 msgstr "Arena"
 
-#: apc/config/fur_names.json:609
+#: apc/config/fur_names.json:663
 msgid "Fabled Scarborne"
-msgstr "Scarborne legendario"
+msgstr "Cicatriz Legendaria"
 
-#: apc/config/fur_names.json:615
-msgid "Slate Grey"
-msgstr "Gris pizarra"
+#: apc/config/fur_names.json:669
+msgid "Slate Gray"
+msgstr "Pizarra"
 
-#: apc/config/fur_names.json:618
+#: apc/config/fur_names.json:672
 msgid "Smoke"
-msgstr "Fumar"
+msgstr "Humo"
 
-#: apc/config/fur_names.json:621
+#: apc/config/fur_names.json:675
 msgid "Snow"
-msgstr "Nieve"
+msgstr "Nevado"
 
-#: apc/config/fur_names.json:624
+#: apc/config/fur_names.json:678
 msgid "Sombra"
-msgstr "Sombría"
+msgstr "Sombra"
 
-#: apc/config/fur_names.json:627
+#: apc/config/fur_names.json:681
+msgid "Speckled Black"
+msgstr "Negro Moteado"
+
+#: apc/config/fur_names.json:684
+msgid "Speckled Brown"
+msgstr "Marrón Moteado"
+
+#: apc/config/fur_names.json:687
+msgid "Speckled Mahogany"
+msgstr "Caoba Moteado"
+
+#: apc/config/fur_names.json:690
 msgid "Spirit"
 msgstr "Espíritu"
 
-#: apc/config/fur_names.json:630
+#: apc/config/fur_names.json:693
 msgid "Spotted"
-msgstr "Manchado"
+msgstr "Moteado"
 
-#: apc/config/fur_names.json:633
+#: apc/config/fur_names.json:696
 msgid "Spotted 2"
-msgstr "Manchado 2"
+msgstr "Moteado 2"
 
-#: apc/config/fur_names.json:636
-msgid "Spotted Dark"
-msgstr "Manchado oscuro"
+#: apc/config/fur_names.json:699
+msgid "Dark Spotted"
+msgstr "Moteado Oscuro"
 
-#: apc/config/fur_names.json:639
-msgid "Spotted Red"
-msgstr "Manchado rojo"
+#: apc/config/fur_names.json:702
+msgid "Spotted Gold"
+msgstr "Dorado Moteado"
 
-#: apc/config/fur_names.json:642
+#: apc/config/fur_names.json:705
+msgid "Red Spotted"
+msgstr "Moteado Rojizo"
+
+#: apc/config/fur_names.json:708
+msgid "Spotted Tawny"
+msgstr "Leonado Moteado"
+
+#: apc/config/fur_names.json:711
+msgid "Spotted White"
+msgstr "Blanco Moteado"
+
+#: apc/config/fur_names.json:714
 msgid "Standard"
 msgstr "Estándar"
 
-#: apc/config/fur_names.json:645
+#: apc/config/fur_names.json:717
 msgid "Fabled Starthistle"
-msgstr "Cardo estelar legendario"
+msgstr "Cardo Estelar Legendario"
 
-#: apc/config/fur_names.json:648
+#: apc/config/fur_names.json:720
 msgid "Fabled Stormcloak"
-msgstr "Capa de tormenta legendaria"
+msgstr "Manto Tempestuoso Legendario"
 
-#: apc/config/fur_names.json:651
+#: apc/config/fur_names.json:723
 msgid "Straw"
 msgstr "Paja"
 
-#: apc/config/fur_names.json:654
+#: apc/config/fur_names.json:726
+msgid "Sweetheart Red Deer"
+msgstr "Ciervo Común De Corazón"
+
+#: apc/config/fur_names.json:729
+msgid "Sweetheart Whitetail Deer"
+msgstr "Ciervo De Cola Blanca De Corazón"
+
+#: apc/config/fur_names.json:732
 msgid "Tan"
-msgstr "Broncearse"
+msgstr "Pardo"
 
-#: apc/config/fur_names.json:657
+#: apc/config/fur_names.json:735
 msgid "Fabled Tapestry"
-msgstr "Tapiz legendario"
+msgstr "Tapiz Legendario"
 
-#: apc/config/fur_names.json:660
+#: apc/config/fur_names.json:738
 msgid "Tawny"
 msgstr "Leonado"
 
-#: apc/config/fur_names.json:663
-msgid "Two Tone"
-msgstr "Dos tonos"
+#: apc/config/fur_names.json:741
+msgid "Two Tones"
+msgstr "Bicolor"
 
-#: apc/config/fur_names.json:666
+#: apc/config/fur_names.json:744
 msgid "Fabled Twinsoul"
-msgstr "Alma gemela legendaria"
+msgstr "Alma Gemela Legendaria"
 
-#: apc/config/fur_names.json:669
+#: apc/config/fur_names.json:747
 msgid "Fabled Umbrafade"
-msgstr "Umbría legendaria"
+msgstr "Degradado Sombrío Legendario"
 
-#: apc/config/fur_names.json:675
+#: apc/config/fur_names.json:753
 msgid "Fabled Vanguard"
-msgstr "Vanguardia legendaria"
+msgstr "Vanguardia Legendaria"
 
-#: apc/config/fur_names.json:696
+#: apc/config/fur_names.json:774
 msgid "Fabled Vellum"
-msgstr "Pergamino legendario"
+msgstr "Vitela Legendaria"
 
-#: apc/config/fur_names.json:699
+#: apc/config/fur_names.json:777
 msgid "White"
 msgstr "Blanco"
 
-#: apc/config/fur_names.json:702
+#: apc/config/fur_names.json:780
 msgid "White Brown"
-msgstr "Blanco Marrón"
+msgstr "Blanco Y Pardo"
 
-#: apc/config/fur_names.json:705
+#: apc/config/fur_names.json:783
+msgid "White Brown 2"
+msgstr "Blanco Y Pardo 2"
+
+#: apc/config/fur_names.json:786
 msgid "White Hybrid"
-msgstr "Híbrido blanco"
+msgstr "Híbrido Blanco"
 
-#: apc/config/fur_names.json:708
+#: apc/config/fur_names.json:789
 msgid "White Morph"
-msgstr "Morfo blanco"
+msgstr "Morfo Blanco"
 
-#: apc/config/fur_names.json:711
+#: apc/config/fur_names.json:792
 msgid "White Stripeless"
-msgstr "Blanco sin rayas"
+msgstr "Blanco Sin Rayas"
 
-#: apc/config/fur_names.json:714
+#: apc/config/fur_names.json:795
 msgid "Fabled Ash"
-msgstr "Ceniza legendaria"
+msgstr "Ceniza Legendaria"
 
-#: apc/config/fur_names.json:717
+#: apc/config/fur_names.json:798
 msgid "Fabled Stipple"
-msgstr "Punteado legendario"
+msgstr "Punteado Legendario"
 
-#: apc/config/fur_names.json:720
+#: apc/config/fur_names.json:801
 msgid "Fabled Smolder"
-msgstr "Ardiente legendario"
+msgstr "Ascuas Legendarias"
 
-#: apc/config/fur_names.json:723
+#: apc/config/fur_names.json:804
 msgid "Fabled Cinder"
-msgstr "Ceniza legendaria"
+msgstr "Carbonilla Legendaria"
 
-#: apc/config/fur_names.json:726
+#: apc/config/fur_names.json:807
 msgid "Fabled Stitch"
-msgstr "Puntada legendaria"
+msgstr "Retal Legendario"
 
-#: apc/config/fur_names.json:729
+#: apc/config/fur_names.json:810
 msgid "Fabled Scorch"
-msgstr "Chamuscado legendario"
+msgstr "Quemadura Legendaria"
 
-#: apc/config/fur_names.json:732
+#: apc/config/fur_names.json:813
 msgid "Fabled Butterscotch"
-msgstr "Caramelo legendario"
+msgstr "Caramelo Legendario"
 
-#: apc/config/fur_names.json:735
+#: apc/config/fur_names.json:816
 msgid "Fabled Chalk"
-msgstr "Tiza legendaria"
+msgstr "Tiza Legendaria"
 
-#: apc/config/fur_names.json:738
+#: apc/config/fur_names.json:819
 msgid "Fabled Brindle"
-msgstr "Atigrado legendario"
+msgstr "Atigrado Legendario"
 
-#: apc/config/fur_names.json:741
+#: apc/config/fur_names.json:822
 msgid "Winter"
 msgstr "Invierno"
 
-#: apc/config/fur_names.json:744
+#: apc/config/fur_names.json:825
 msgid "X Markings"
-msgstr "Marcas X"
+msgstr "Marcas En X"
 
-#: apc/config/fur_names.json:747
+#: apc/config/fur_names.json:828
 msgid "Yellow"
 msgstr "Amarillo"
 
 #: apc/config/reserve_details.json:3
 msgid "Hirschfelden Hunting Reserve"
-msgstr "Reserva de caza de Hirschfelden"
+msgstr "Coto De Caza De Hirschfelden"
 
 #: apc/config/reserve_details.json:18
 msgid "Layton Lake District"
-msgstr "Distrito de los lagos de Layton"
+msgstr "Distrito Del Lago De Layton"
 
 #: apc/config/reserve_details.json:33
 msgid "Medved-Taiga National Park"
-msgstr "Parque Nacional De Medveg-Taiga"
+msgstr "Parque Nacional de la Taiga Medved"
 
 #: apc/config/reserve_details.json:47
 msgid "Vurhonga Savanna"
-msgstr "Sabana De Vurhonga"
+msgstr "Sabana de Vurhonga"
 
 #: apc/config/reserve_details.json:63
 msgid "Parque Fernando"
@@ -2153,80 +2253,67 @@ msgstr "Parque Fernando"
 
 #: apc/config/reserve_details.json:77
 msgid "Yukon Valley Nature Reserve"
-msgstr "Reserva natural del valle del Yukón"
+msgstr "Reserva natural del Valle del Yukón"
 
 #: apc/config/reserve_details.json:91
 msgid "Cuatro Colinas Game Reserve"
-msgstr "Reserva de Cuatro Colinas"
+msgstr "Reserva De Cuatro Colinas"
 
 #: apc/config/reserve_details.json:108
 msgid "Silver Ridge Peaks"
-msgstr "Picos De Silver Ridge"
+msgstr "Silver Ridge Peaks"
 
 #: apc/config/reserve_details.json:127
 msgid "Te Awaroa National Park"
-msgstr "Parque Nacional De Te Awaroa"
+msgstr "Parque nacional Te Awaroa"
 
 #: apc/config/reserve_details.json:144
 msgid "Rancho del Arroyo"
-msgstr "Rancho Del Arroyo"
+msgstr "Rancho del Arroyo"
 
 #: apc/config/reserve_details.json:160
 msgid "Mississippi Acres Preserve"
-msgstr "Reserva De Acres De Mississippi"
+msgstr "Reserva de Mississippi Acres"
 
 #: apc/config/reserve_details.json:179
 msgid "Revontuli Coast"
-msgstr "La Costa Revontuli"
+msgstr "Costa de Revontuli"
 
 #: apc/config/reserve_details.json:204
 msgid "New England Mountains"
-msgstr "Las Montañas De Nueva Inglaterra"
+msgstr "New England Mountains"
 
 #: apc/config/reserve_details.json:225
-msgid "Emerald Coast"
-msgstr "Costa Esmeralda"
+msgid "Emerald Coast Australia"
+msgstr "Emerald Coast, Australia"
 
 #: apc/config/reserve_details.json:245
-msgid "Sundarpatan Nepal Hunting Reserve"
-msgstr "Reserva de caza de Sundarpatan, Nepal"
+msgid "Sundarpatan Hunting Reserve"
+msgstr "Reserva de caza de Sundarpatan"
 
 #: apc/config/reserve_details.json:264
 msgid "Salzwiesen Park"
-msgstr "Parque Salzwiesen"
+msgstr "Parque De Salzwiesen"
 
 #: apc/config/reserve_details.json:285
 msgid "Askiy Ridge Hunting Preserve"
-msgstr "Askiy Ridge Hunting Preserve"
+msgstr "Reserva de caza de Askiy Ridge"
 
 #: apc/config/reserve_details.json:310
-msgid "Tórr nan Sìthean Hunting Reserve"
-msgstr "Reserva de caza de Tórr nan Sìthean"
+msgid "Tòrr nan Sìthean Hunting Estate"
+msgstr "Finca de caza de Tòrr nan Sìthean"
 
 #: apc/config/reserve_details.json:334
-msgid "Intisuyu Peru Hunting Reserve"
-msgstr "Reserva de Caza Intisuyu Perú"
+msgid "Intisuyu Hunting Reserve"
+msgstr "Reserva de caza de Intisuyu"
 
-#~ msgid "Updated animals on multiple reserves. Use"
-#~ msgstr "Animales actualizados en múltiples reservas. Usar"
+#: apc/config/reserve_details.json:354
+msgid "Goodnight Ranch"
+msgstr "Goodnight Ranch"
 
-#~ msgid "to load the modded files for each reserve:"
-#~ msgstr "Para cargar los archivos modificados para cada reserva:"
-
-#~ msgid "Glasses markings"
-#~ msgstr "Marcas de gafas"
-
-#~ msgid "Messy markings"
-#~ msgstr "marcas desordenadas"
-
-#~ msgid "Minimalistic markings"
-#~ msgstr "Marcas minimalistas"
-
-#~ msgid "No markings"
-#~ msgstr "Sin marcas"
-
-#~ msgid "Oldscar"
-#~ msgstr "viejoscar"
-
-#~ msgid "X markings"
-#~ msgstr "marcas X"
+#~ msgid ""
+#~ "This is a test string for confirming the automatic translation script is "
+#~ "still working"
+#~ msgstr ""
+#~ "Esta es una cadena de prueba para confirmar que el script de traducción "
+#~ "automática sigue funcionando."

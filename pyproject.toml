@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "apc-revived"
-version = "2.4.1"
+version = "2.5.0"
 description = "GUI tool to modify attributes of animals across all reserves in theHunter: Call of the Wild (COTW)"
 authors = [{ name = "Ryan Maxim" }]
 readme = "README.md"
@@ -27,7 +27,7 @@ dev = [
 ]
 translate = [
   "polib",
-  "deep-translator",
+  "googletrans-curl>=4.1.2,<5",
   "tqdm",
 ]
 
@@ -71,6 +71,13 @@ platform.macos.scripts = [
 platform.linux.scripts = [
   "build=sh ./scripts/build.sh",
   "pack=sh ./scripts/pack.sh",
+]
+
+[tool.hatch.build]
+exclude = [
+  "/apc/config/*.blo",
+  "/apc/config/*.bin",
+  "/apc/config/*.stringlookup",
 ]
 
 [tool.hatch.build.targets.wheel]

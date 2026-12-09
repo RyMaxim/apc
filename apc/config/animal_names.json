@@ -5,6 +5,9 @@
   "american_mink": {
     "animal_name": "American Mink"
   },
+  "ankole_watusi": {
+    "animal_name": "Ankole-Watusi"
+  },
   "antelope_jackrabbit": {
     "animal_name": "Antelope Jackrabbit"
   },
@@ -24,7 +27,7 @@
     "animal_name": "Bengal Tiger"
   },
   "bighorn_sheep": {
-    "animal_name": "Bighorn Sheep"
+    "animal_name": "Rocky Mountain Bighorn Sheep"
   },
   "black_bear": {
     "animal_name": "Black Bear"
@@ -99,7 +102,7 @@
     "animal_name": "European Rabbit"
   },
   "eurasian_brown_bear": {
-    "animal_name": "Eurasian Brown Bear"
+    "animal_name": "Brown Bear"
   },
   "eurasian_lynx": {
     "animal_name": "Eurasian Lynx"
@@ -153,7 +156,7 @@
     "animal_name": "Gredos Ibex"
   },
   "green_wing_teal": {
-    "animal_name": "Green Winged Teal"
+    "animal_name": "Green-Winged Teal"
   },
   "greylag_goose": {
     "animal_name": "Greylag Goose"
@@ -177,7 +180,7 @@
     "animal_name": "Iberian Wolf"
   },
   "jackrabbit": {
-    "animal_name": "White-tailed Jackrabbit"
+    "animal_name": "White-Tailed Jackrabbit"
   },
   "jaguar": {
     "animal_name": "Jaguar"
@@ -236,6 +239,9 @@
   "ocelot": {
     "animal_name": "Ocelot"
   },
+  "pere_davids_deer": {
+    "animal_name": "Père David's Deer"
+  },
   "pheasant": {
     "animal_name": "Ring-Necked Pheasant"
   },
@@ -264,7 +270,7 @@
     "animal_name": "Red Grouse"
   },
   "reindeer": {
-    "animal_name": "Reindeer"
+    "animal_name": "Mountain Reindeer"
   },
   "rio_grande_turkey": {
     "animal_name": "Rio Grande Turkey"
@@ -289,6 +295,9 @@
   },
   "sambar": {
     "animal_name": "Sambar"
+  },
+  "scimitar_horned_oryx": {
+    "animal_name": "Scimitar-Horned Oryx"
   },
   "scrub_hare": {
     "animal_name": "Scrub Hare"
@@ -324,7 +333,7 @@
     "animal_name": "Stubble Quail"
   },
   "tahr": {
-    "animal_name": "Tahr"
+    "animal_name": "Himalayan Tahr"
   },
   "taruca": {
     "animal_name": "Taruca"
@@ -339,7 +348,7 @@
     "animal_name": "Tundra Bean Goose"
   },
   "vicuna": {
-    "animal_name": "Vicuna"
+    "animal_name": "Vicuña"
   },
   "warthog": {
     "animal_name": "Warthog"

@@ -2,14 +2,15 @@
 # -*- mode: python ; coding: utf-8 -*-
 
 import os
+from glob import glob
 
 REPO_ROOT = os.path.abspath(os.getcwd())
 SCRIPT_PATH = os.path.join(REPO_ROOT, "apcgui.py")
 
 datas = [
-    (os.path.join(REPO_ROOT, "apc/config"), "config"),
     (os.path.join(REPO_ROOT, "apc/locale"), "locale"),
 ]
+datas += [(path, "config") for path in glob(os.path.join(REPO_ROOT, "apc", "config", "*.json"))]
 
 
 a = Analysis(

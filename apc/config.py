@@ -341,7 +341,7 @@ def setup_translations() -> None:
 setup_translations()
 
 def update_language(locale: str) -> None:
-  global use_languages
+  global use_languages, t
   use_languages = [locale]
   t = gettext.translation("apc", localedir=LOCALE_PATH, languages=use_languages)
   global translate
@@ -526,7 +526,8 @@ def get_reserve_species_renames(reserve_key: str) -> dict:
 
 def get_species_name(species_key: str, star: bool = False) -> str:
   is_unique = species_unique_to_reserve(species_key)
-  return F"{translate(ANIMAL_NAMES[species_key]['animal_name'])}{' ⭐' if is_unique and star else ''}"
+  translated = translate(ANIMAL_NAMES[species_key]['animal_name'])
+  return F"{translated}{' ⭐' if is_unique and star else ''}"
 
 def get_fur_name(key: str) -> str:
   if fur := FUR_NAMES.get(key):
@@ -586,6 +587,10 @@ def get_species_furs(species_key: str, gender: str, great_one: bool = None) -> l
     return get_furs(species_key, gender, great_one=great_one)
 
 def get_species_fur_names(species_key: str, gender: str, great_one: bool = None) -> dict[str, list[str]]:
+  if gender == "both":
+    male = get_species_fur_names(species_key, "male", great_one)
+    female = get_species_fur_names(species_key, "female", great_one)
+    return {"keys": male["keys"] + female["keys"], "names": male["names"] + female["names"]}
   species_furs = get_species_furs(species_key, gender, great_one)
   return {"keys": [x for x in species_furs], "names": [get_fur_name(x) for x in species_furs]}
 
@@ -718,7 +723,7 @@ def get_population_name(filename: str):
   for _reserve, details in RESERVES.items():
     reserve_filename = f"animal_population_{details['index']}"
     if reserve_filename == filename:
-      return translate(details["reserve_name"])
+      return get_reserve_name(_reserve)
   return None
 
 def species_unique_to_reserve(species_key: str) -> bool:

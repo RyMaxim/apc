@@ -12,7 +12,7 @@
     "fur_name": "Albino 2"
   },
   "albino_boss": {
-    "fur_name": "Albino - Boss"
+    "fur_name": "Albino 2"
   },
   "bald_calico": {
     "fur_name": "Bald Calico"
@@ -26,11 +26,17 @@
   "beige": {
     "fur_name": "Beige"
   },
+  "belted_brown": {
+    "fur_name": "Belted Brown"
+  },
   "bicolor": {
     "fur_name": "Bicolor"
   },
   "black": {
     "fur_name": "Black"
+  },
+  "black_and_white": {
+    "fur_name": "Black And White"
   },
   "black_brown": {
     "fur_name": "Black Brown"
@@ -48,19 +54,19 @@
     "fur_name": "Black White"
   },
   "blackgold": {
-    "fur_name": "Blackgold"
+    "fur_name": "Black Gold"
   },
   "blonde": {
     "fur_name": "Blonde"
   },
   "blondfaced": {
-    "fur_name": "Blondfaced"
+    "fur_name": "Blond Faced"
   },
   "blue": {
     "fur_name": "Blue"
   },
   "blue_grey": {
-    "fur_name": "Blue Grey"
+    "fur_name": "Blue Gray"
   },
   "blue_morph": {
     "fur_name": "Blue Morph"
@@ -70,6 +76,12 @@
   },
   "bright": {
     "fur_name": "Bright"
+  },
+  "brindle": {
+    "fur_name": "Brindle"
+  },
+  "brindle_piebald": {
+    "fur_name": "Brindle Piebald"
   },
   "bronze": {
     "fur_name": "Bronze"
@@ -97,6 +109,9 @@
   },
   "buff": {
     "fur_name": "Buff"
+  },
+  "calico": {
+    "fur_name": "Calico"
   },
   "caramel": {
     "fur_name": "Caramel"
@@ -174,7 +189,10 @@
     "fur_name": "Fabled Eclipse"
   },
   "eggwhite": {
-    "fur_name": "Eggwhite"
+    "fur_name": "Egg White"
+  },
+  "eldiabloblanco": {
+    "fur_name": "Albino 2"
   },
   "erythristic": {
     "fur_name": "Erythristic"
@@ -193,6 +211,12 @@
   },
   "fantasma": {
     "fur_name": "Fantasma"
+  },
+  "fiery_feral_goat": {
+    "fur_name": "Fiery Feral Goat"
+  },
+  "fiery_tahr": {
+    "fur_name": "Fiery Tahr"
   },
   "fine": {
     "fur_name": "Fine"
@@ -216,13 +240,16 @@
     "fur_name": "Ginger"
   },
   "gingersplit": {
-    "fur_name": "Gingersplit"
+    "fur_name": "Ginger Split"
   },
   "glassesmarkings": {
     "fur_name": "Glasses Markings"
   },
   "gold": {
     "fur_name": "Gold"
+  },
+  "golden": {
+    "fur_name": "Golden"
   },
   "gravehide": {
     "fur_name": "Fabled Gravehide"
@@ -252,7 +279,7 @@
     "fur_name": "Fabled Silver"
   },
   "great_one_fallow_deer_b": {
-    "fur_name": "Fabled Piebald"
+    "fur_name": "Fabled Painted"
   },
   "great_one_fallow_deer_c": {
     "fur_name": "Fabled Hooded"
@@ -267,7 +294,7 @@
     "fur_name": "Fabled Spruce"
   },
   "great_one_moose_b": {
-    "fur_name": "Fabled Two Tone"
+    "fur_name": "Fabled Two-Tone"
   },
   "great_one_moose_c": {
     "fur_name": "Fabled Birch"
@@ -276,7 +303,7 @@
     "fur_name": "Fabled Ashen"
   },
   "great_one_moose_e": {
-    "fur_name": "Fabled Spotted"
+    "fur_name": "Fabled Speckled"
   },
   "great_one_moose_f": {
     "fur_name": "Fabled Oak"
@@ -330,7 +357,7 @@
     "fur_name": "Fabled Blood Moon"
   },
   "great_one_red_fox_candy_cane": {
-    "fur_name": "Fabled Candycane"
+    "fur_name": "Fabled Candy Cane"
   },
   "great_one_red_fox_cherry_blossom": {
     "fur_name": "Fabled Cherry Blossom"
@@ -353,11 +380,29 @@
   "great_one_red_fox_scarlet_nightshade": {
     "fur_name": "Fabled Scarlet Nightshade"
   },
+  "great_one_scimitar_caliche": {
+    "fur_name": "Fabled Caliche"
+  },
+  "great_one_scimitar_haboob": {
+    "fur_name": "Fabled Haboob"
+  },
+  "great_one_scimitar_sandweaver": {
+    "fur_name": "Fabled Sandweaver"
+  },
+  "great_one_scimitar_sirocco": {
+    "fur_name": "Fabled Sirocco"
+  },
+  "great_one_scimitar_thunderstone": {
+    "fur_name": "Fabled Thunderstone"
+  },
+  "great_one_scimitar_wadi": {
+    "fur_name": "Fabled Wadi"
+  },
   "great_one_tahr_gold": {
     "fur_name": "Fabled Gold"
   },
   "great_one_tahr_grey": {
-    "fur_name": "Fabled Grey"
+    "fur_name": "Fabled Gray"
   },
   "great_one_tahr_half": {
     "fur_name": "Fabled Half"
@@ -393,7 +438,7 @@
     "fur_name": "Hybrid"
   },
   "hybrid_1": {
-    "fur_name": "Hybrid 1"
+    "fur_name": "Hybrid"
   },
   "hybrid_2": {
     "fur_name": "Hybrid 2"
@@ -415,6 +460,9 @@
   },
   "jet_brown": {
     "fur_name": "Jet Brown"
+  },
+  "king_marked_tiger": {
+    "fur_name": "King-Marked Tiger"
   },
   "leucistic": {
     "fur_name": "Leucistic"
@@ -446,11 +494,17 @@
   "light_grey": {
     "fur_name": "Light Grey"
   },
+  "light_red": {
+    "fur_name": "Light Red"
+  },
   "lightbuff": {
-    "fur_name": "Lightbuff"
+    "fur_name": "Light Buff"
   },
   "lightgreyleucistic": {
     "fur_name": "Light Grey Leucistic"
+  },
+  "mahogany": {
+    "fur_name": "Mahogany"
   },
   "maroon": {
     "fur_name": "Maroon"
@@ -504,7 +558,7 @@
     "fur_name": "Ogro"
   },
   "oldscar": {
-    "fur_name": "Old Scar"
+    "fur_name": "Pseudo-Melanistic 2"
   },
   "olive": {
     "fur_name": "Olive"
@@ -531,10 +585,10 @@
     "fur_name": "Piebald 5"
   },
   "piebald_blonde": {
-    "fur_name": "Piebald Blonde"
+    "fur_name": "Blonde Piebald"
   },
   "piebald_grey": {
-    "fur_name": "Piebald Grey"
+    "fur_name": "Grey Piedbald"
   },
   "pink": {
     "fur_name": "Pink"
@@ -612,7 +666,7 @@
     "fur_name": "Silver"
   },
   "slate_grey": {
-    "fur_name": "Slate Grey"
+    "fur_name": "Slate Gray"
   },
   "smoke": {
     "fur_name": "Smoke"
@@ -622,6 +676,15 @@
   },
   "sombra": {
     "fur_name": "Sombra"
+  },
+  "speckled_black": {
+    "fur_name": "Speckled Black"
+  },
+  "speckled_brown": {
+    "fur_name": "Speckled Brown"
+  },
+  "speckled_mahogany": {
+    "fur_name": "Speckled Mahogany"
   },
   "spirit": {
     "fur_name": "Spirit"
@@ -633,10 +696,19 @@
     "fur_name": "Spotted 2"
   },
   "spotted_dark": {
-    "fur_name": "Spotted Dark"
+    "fur_name": "Dark Spotted"
+  },
+  "spotted_gold": {
+    "fur_name": "Spotted Gold"
   },
   "spotted_red": {
-    "fur_name": "Spotted Red"
+    "fur_name": "Red Spotted"
+  },
+  "spotted_tawny": {
+    "fur_name": "Spotted Tawny"
+  },
+  "spotted_white": {
+    "fur_name": "Spotted White"
   },
   "standard": {
     "fur_name": "Standard"
@@ -650,6 +722,12 @@
   "straw": {
     "fur_name": "Straw"
   },
+  "sweetheart_red_deer": {
+    "fur_name": "Sweetheart Red Deer"
+  },
+  "sweetheart_whitetail_deer": {
+    "fur_name": "Sweetheart Whitetail Deer"
+  },
   "tan": {
     "fur_name": "Tan"
   },
@@ -660,7 +738,7 @@
     "fur_name": "Tawny"
   },
   "tone": {
-    "fur_name": "Two Tone"
+    "fur_name": "Two Tones"
   },
   "twinsoul": {
     "fur_name": "Fabled Twinsoul"
@@ -700,6 +778,9 @@
   },
   "white_brown": {
     "fur_name": "White Brown"
+  },
+  "white_brown_2": {
+    "fur_name": "White Brown 2"
   },
   "white_hybrid": {
     "fur_name": "White Hybrid"

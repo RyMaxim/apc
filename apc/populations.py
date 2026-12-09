@@ -21,6 +21,17 @@ from deca.ff_adf import Adf, AdfValue
 class NoAnimalsException(Exception):
   pass
 
+class EmptyPopulationError(Exception):
+  """A population file contains no animals on the reserve."""
+
+def validate_population(reserve_key: str, reserve_adf: Adf) -> None:
+  """Reject blank population files while allowing empty individual species."""
+  for population in _get_populations(reserve_adf):
+    for group in population.value["Groups"].value:
+      if group.value["Animals"].value:
+        return
+  raise EmptyPopulationError(f"No animals found in population data for {reserve_key}.")
+
 def _get_species_population(reserve_key: str, reserve_adf: Adf, species_key: str) -> AdfValue:
   reserve = config.RESERVES[reserve_key]
   species_index = reserve["species"].index(species_key)
@@ -69,11 +80,14 @@ def find_animals(species_key: str, modded = False, good = False, top: bool = Fal
     if valid_species_for_reserve(species_key, reserve_key):
       try:
         reserve_details = adf.load_reserve(reserve_key, modded)
+        validate_population(reserve_key, reserve_details.adf)
         reserve_animals = describe_animals(reserve_key, species_key, reserve_details.adf, good=good)
         animals.extend(reserve_animals)
       except adf.FileNotFound as ex:
         save_path = config.MOD_DIR_PATH if modded else config.get_save_path()
         logger.error(f"{config.FILE_NOT_FOUND}: {save_path / config.get_population_file_name(reserve_key)}")
+      except EmptyPopulationError:
+        logger.warning("Skipping reserve %s: population data contains no animals", reserve_key)
     if progress_bar:
       progress_bar.update((i+1)*progress_per_reserve)
   animals = sorted(animals, key = lambda x : x[4], reverse=True)
@@ -81,7 +95,11 @@ def find_animals(species_key: str, modded = False, good = False, top: bool = Fal
 
 def describe_animals(reserve_key: str, species_key: str, reserve_adf: Adf, good = False, top: bool = False, precision: int = 2) -> list[list[list]]:
   populations = _get_populations(reserve_adf)
-  population = populations[get_reserve(reserve_key)["species"].index(species_key)]
+  species_index = get_reserve(reserve_key)["species"].index(species_key)
+  if species_index >= len(populations):
+    logger.warning("No population data for %s on %s", species_key, reserve_key)
+    return []
+  population = populations[species_index]
   groups = population.value["Groups"].value
   rows = []
 

@@ -322,11 +322,12 @@ def _load_reserve(window: sg.Window, reserve_key: str, is_modded: bool = False, 
       _show_message(f"{config.LOADING_ANIMALS}{modded_text}: {loaded_reserve.reserve_key}  [{loaded_reserve.filename}]")
       _progress(50)
     loaded_reserve.parse()
+    populations.validate_population(reserve_key, loaded_reserve.parsed_adf.adf)
     if show_progress:
       _progress(75)
-  except adf.FileNotFound as ex:
+  except (adf.FileNotFound, populations.EmptyPopulationError) as ex:
     _show_error(ex, delay=False)
-    if str(ex).startswith(config.FILE_NOT_FOUND):
+    if isinstance(ex, populations.EmptyPopulationError) or str(ex).startswith(config.FILE_NOT_FOUND):
       error_title = f"{config.FILE_NOT_FOUND}: {config.get_population_file_name(reserve_key)}"
       error_message = f"{config.MAP_DATA_NOT_FOUND}: {config.get_reserve_name(reserve_key)} [{config.get_population_file_name(reserve_key)}]\n\n{config.MAP_DATA_NOT_FOUND_INSTRUCTIONS}"
       _show_popup(error_message, error_title, config.OK)

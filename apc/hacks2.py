@@ -233,6 +233,9 @@ def format_animals(animal_list: list[RtpcAnimal]) -> dict:
         formatted_data["gender"].pop(gender, None)
         logger.warning(f"{animal.name} :: {gender} has invalid scoring data")
         continue
+      if gender.startswith("great_one_") and gender not in formatted_data["gender"]:
+        logger.warning(f"{animal.name} :: {gender} has scoring data but no furs")
+        continue
       formatted_data["gender"][gender].update(scoring_data)
     if animal.truracs:
       formatted_data["truracs"] = True
@@ -295,6 +298,7 @@ def format_fur_keys(merged_furs: dict, animal_name: str):
       # Go through each list of duplicates and attempt to parse other attributes for a valid/unique fur name
       if len(indexes) > 1:
         logger.debug(f"Duplicate Furs!   Animal: {animal_name}   Gender: {gender}   Fur: {key}   Indexes: {indexes}")
+        unresolved = []
         for i in indexes:
           fur = furs[i]
           if manual_key_map := map_fur_key(fur, animal_name, gender):
@@ -311,7 +315,14 @@ def format_fur_keys(merged_furs: dict, animal_name: str):
               continue
             logger.info(f"Parsed variant {variant} for {animal_name} :: {gender} :: '{fur['key']}' :: Index {fur['index']}")
           else:
-            logger.error(f"Unable to parse fur variant for {animal_name} :: {gender} :: '{fur['key']}' :: Index {fur['index']}")
+            unresolved.append(fur)
+        # A single unnamed variant can use the unnumbered key when the other
+        # variants resolved to distinct keys. Never silently accept collisions.
+        assigned = [furs[i]["key"] for i in indexes if furs[i] not in unresolved]
+        if len(unresolved) == 1 and key not in assigned:
+          unresolved.clear()
+        for fur in unresolved:
+          logger.error(f"Unable to parse fur variant for {animal_name} :: {gender} :: '{fur['key']}' :: Index {fur['index']}")
 
 def get_fur_variant(fur: dict, animal_name: str, gender: str) -> str:
     if "diffuse_texture" in fur:
@@ -361,29 +372,20 @@ def map_fur_key(fur: dict, animal_name: str, gender: str) -> str:
   # Match on animal_name and "index" value (sane as b'variation_xx' value)
 
   fur_map = {
-    "eastern_grey_kangaroo": {
-      0: "grey",
-    },
     "eurasian_brown_bear": {
       5: "albino_boss",
-      7: "albino",
     },
     "fallow_deer": {
       0: "piebald_2",
-      1: "dark",
-      2: "spotted",
       10: "dark_2",
       12: "spotted_2",
       18: "piebald",
     },
     "feral_goat": {
-      5: "dark_brown",
-      8: "mixed",
-      10: "white_brown",
+      5: "white_brown",
+      10: "white_brown_2",
     },
     "feral_pig": {
-      2: "black_spots",
-      9: "dark_brown",
       4: "dark_brown_2",
     },
     "goldeneye": {
@@ -391,18 +393,10 @@ def map_fur_key(fur: dict, animal_name: str, gender: str) -> str:
       5: "hybrid_1",
     },
     "iberian_mouflon": {
-      3: "brown",
       4: "brown_2",
     },
     "mule_deer": {
       4: "piebald_2",
-      5: "piebald",
-    },
-    "northern_red_muntjac": {
-      0: "red",
-    },
-    "rock_ptarmigan": {
-      1: "mottled",
     },
     "springbok": {
       1: "black_brown_2",
@@ -1102,8 +1096,8 @@ def map_aps(reserve_name: str, species_key: str) -> str:
 
 if __name__ == "__main__":
   update_global_animal_data()
-  # parse_reserve_species(21)
-  # analyze_reserve(config.get_save_path() / "animal_population_21")
+  parse_reserve_species(22)
+  # analyze_reserve(config.get_save_path() / "animal_population_22")
   # Run APS and select "/apc/mods" folder before you can seed animals
   # seed_reserve_animal_details("peru", skip_update_fur=False, skip_levels=False)
   # seed_all_reserves()

@@ -8,16 +8,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-09-17 17:14-0400\n"
+"POT-Creation-Date: 2026-12-09 15:18-0500\n"
 "PO-Revision-Date: 2023-04-17 17:13+0800\n"
 "Last-Translator: \n"
-"Language: zh_CN\n"
 "Language-Team: zh_Hans_CN <LL@li.org>\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: apc/config.py:43
 msgid "Animal Population Changer"
@@ -79,7 +79,7 @@ msgstr "编号"
 msgid "Fur"
 msgstr "毛皮"
 
-#: apc/config.py:73 apc/config.py:458 apc/config/fur_names.json:672
+#: apc/config.py:73 apc/config.py:458 apc/config/fur_names.json:750
 msgid "Unknown"
 msgstr "未知"
 
@@ -87,15 +87,15 @@ msgstr "未知"
 msgid "None"
 msgstr "没有任何"
 
-#: apc/config.py:77 apc/config/fur_names.json:75
+#: apc/config.py:77 apc/config/fur_names.json:87
 msgid "Bronze"
 msgstr "青铜色"
 
-#: apc/config.py:79 apc/config/fur_names.json:612
+#: apc/config.py:79 apc/config/fur_names.json:666
 msgid "Silver"
-msgstr "银"
+msgstr "银色"
 
-#: apc/config.py:81 apc/config/fur_names.json:225
+#: apc/config.py:81 apc/config/fur_names.json:249
 msgid "Gold"
 msgstr "金色"
 
@@ -253,8 +253,8 @@ msgstr "生成"
 
 #: apc/config.py:159
 msgid ""
-"The sliders set the percentage of eligible animals to modify. Changes "
-"affect all species on the reserve."
+"The sliders set the percentage of eligible animals to modify. Changes affect"
+" all species on the reserve."
 msgstr "滑块设置了合格动物的百分比进行修改。变化会影响储备上的所有物种。"
 
 #: apc/config.py:161
@@ -331,8 +331,8 @@ msgstr "找不到地图数据"
 
 #: apc/config.py:199
 msgid ""
-"Open the game, load the map once, then save and quit. After that, reopen "
-"the mod tool and try again."
+"Open the game, load the map once, then save and quit. After that, reopen the"
+" mod tool and try again."
 msgstr "打开游戏，加载地图一次，然后保存并退出。之后，重新打开mod工具并重试。"
 
 #: apc/config.py:201
@@ -585,8 +585,8 @@ msgstr "动物加载"
 
 #: apc/config.py:327
 msgid ""
-"Selected animals from multiple reserves. Modifications will overwrite the"
-" following files:"
+"Selected animals from multiple reserves. Modifications will overwrite the "
+"following files:"
 msgstr "来自多个狩猎区的选择动物。修改将覆盖以下文件："
 
 #: apc/config.py:329
@@ -649,18 +649,6 @@ msgstr "神秘"
 msgid "Legendary"
 msgstr "传说"
 
-#: apc/config.py:529
-msgid "animal_name"
-msgstr "动物名称"
-
-#: apc/config.py:533
-msgid "fur_name"
-msgstr "毛皮颜色"
-
-#: apc/config.py:598 apc/config.py:721
-msgid "reserve_name"
-msgstr "狩猎区名称"
-
 #: apc/config/animal_names.json:3
 msgid "American Alligator"
 msgstr "美洲短吻鳄"
@@ -670,510 +658,522 @@ msgid "American Mink"
 msgstr "美洲水貂"
 
 #: apc/config/animal_names.json:9
+msgid "Ankole-Watusi"
+msgstr "安科拉长角牛"
+
+#: apc/config/animal_names.json:12
 msgid "Antelope Jackrabbit"
 msgstr "羚羊兔"
 
-#: apc/config/animal_names.json:12
+#: apc/config/animal_names.json:15
 msgid "Axis Deer"
 msgstr "斑轴鹿"
 
-#: apc/config/animal_names.json:15
-msgid "Banteng"
-msgstr "野牛"
-
 #: apc/config/animal_names.json:18
+msgid "Banteng"
+msgstr "爪哇野牛"
+
+#: apc/config/animal_names.json:21
 msgid "Barasingha"
 msgstr "沼鹿"
 
-#: apc/config/animal_names.json:21
-msgid "Beceite Ibex"
-msgstr "贝赛特山羊"
-
 #: apc/config/animal_names.json:24
+msgid "Beceite Ibex"
+msgstr "贝塞特山羊"
+
+#: apc/config/animal_names.json:27
 msgid "Bengal Tiger"
 msgstr "孟加拉虎"
 
-#: apc/config/animal_names.json:27
-msgid "Bighorn Sheep"
-msgstr "大角羊"
-
 #: apc/config/animal_names.json:30
+msgid "Rocky Mountain Bighorn Sheep"
+msgstr "落基山大角羊"
+
+#: apc/config/animal_names.json:33
 msgid "Black Bear"
 msgstr "美洲黑熊"
 
-#: apc/config/animal_names.json:33
+#: apc/config/animal_names.json:36
 msgid "Black Caiman"
 msgstr "黑凯门鳄"
 
-#: apc/config/animal_names.json:36
+#: apc/config/animal_names.json:39
 msgid "Black Grouse"
 msgstr "黑琴鸡"
 
-#: apc/config/animal_names.json:39
+#: apc/config/animal_names.json:42
 msgid "Blackbuck"
 msgstr "黑羚"
 
-#: apc/config/animal_names.json:42
+#: apc/config/animal_names.json:45
 msgid "Blacktail Deer"
 msgstr "黑尾鹿"
 
-#: apc/config/animal_names.json:45
+#: apc/config/animal_names.json:48
 msgid "Blue Sheep"
 msgstr "岩羊"
 
-#: apc/config/animal_names.json:48
+#: apc/config/animal_names.json:51
 msgid "Blue Wildebeest"
 msgstr "蓝角马"
 
-#: apc/config/animal_names.json:51
+#: apc/config/animal_names.json:54
 msgid "Bobcat"
 msgstr "山猫"
 
-#: apc/config/animal_names.json:54
+#: apc/config/animal_names.json:57
 msgid "Canada Goose"
 msgstr "黑额黑雁"
 
-#: apc/config/animal_names.json:57
+#: apc/config/animal_names.json:60
 msgid "Cape Buffalo"
 msgstr "好望角水牛"
 
-#: apc/config/animal_names.json:60
+#: apc/config/animal_names.json:63
 msgid "Capybara"
 msgstr "水豚"
 
-#: apc/config/animal_names.json:63
+#: apc/config/animal_names.json:66
 msgid "Grant Caribou"
 msgstr "格兰特驯鹿"
 
-#: apc/config/animal_names.json:66
+#: apc/config/animal_names.json:69
 msgid "Chamois"
 msgstr "臆羚"
 
-#: apc/config/animal_names.json:69
+#: apc/config/animal_names.json:72
 msgid "Cinnamon Teal"
 msgstr "桂红水鸭"
 
-#: apc/config/animal_names.json:72
-msgid "Collared Peccary"
-msgstr "領西貒"
-
 #: apc/config/animal_names.json:75
+msgid "Collared Peccary"
+msgstr "领西貒"
+
+#: apc/config/animal_names.json:78
 msgid "Coyote"
 msgstr "郊狼"
 
-#: apc/config/animal_names.json:78
+#: apc/config/animal_names.json:81
 msgid "Desert Bighorn Sheep"
 msgstr "沙漠大角羊"
 
-#: apc/config/animal_names.json:81
+#: apc/config/animal_names.json:84
 msgid "Dusky Grouse"
 msgstr "蓝镰翅鸡"
 
-#: apc/config/animal_names.json:84
-msgid "Eastern Cottontail Rabbit"
-msgstr "东部白尾灰免"
-
 #: apc/config/animal_names.json:87
-msgid "Eastern Gray Kangaroo"
-msgstr "东方灰色袋鼠"
+msgid "Eastern Cottontail Rabbit"
+msgstr "东部白尾灰兔"
 
 #: apc/config/animal_names.json:90
+msgid "Eastern Gray Kangaroo"
+msgstr "东部灰袋鼠"
+
+#: apc/config/animal_names.json:93
 msgid "Eastern Wild Turkey"
 msgstr "东部野生火鸡"
 
-#: apc/config/animal_names.json:93
+#: apc/config/animal_names.json:96
 msgid "European Bison"
 msgstr "欧洲野牛"
 
-#: apc/config/animal_names.json:96
-msgid "European Hare"
-msgstr "欧洲野兔"
-
 #: apc/config/animal_names.json:99
-msgid "European Rabbit"
-msgstr "欧洲兔子"
+msgid "European Hare"
+msgstr "欧洲薮兔"
 
 #: apc/config/animal_names.json:102
-msgid "Eurasian Brown Bear"
-msgstr "棕熊"
+msgid "European Rabbit"
+msgstr "欧洲野兔"
 
 #: apc/config/animal_names.json:105
+msgid "Brown Bear"
+msgstr "棕熊"
+
+#: apc/config/animal_names.json:108
 msgid "Eurasian Lynx"
 msgstr "欧亚猞猁"
 
-#: apc/config/animal_names.json:108
-msgid "Eurasian Pine Marten"
-msgstr "松貂"
-
 #: apc/config/animal_names.json:111
+msgid "Eurasian Pine Marten"
+msgstr "欧亚松貂"
+
+#: apc/config/animal_names.json:114
 msgid "Eurasian Teal"
 msgstr "绿翅鸭"
 
-#: apc/config/animal_names.json:114
+#: apc/config/animal_names.json:117
 msgid "Eurasian Wigeon"
 msgstr "赤颈鸭"
 
-#: apc/config/animal_names.json:117
-msgid "Eurasian Woodcock"
-msgstr "丘鹬"
-
 #: apc/config/animal_names.json:120
+msgid "Eurasian Woodcock"
+msgstr "欧亚丘鹬"
+
+#: apc/config/animal_names.json:123
 msgid "European Badger"
 msgstr "欧洲獾"
 
-#: apc/config/animal_names.json:123
+#: apc/config/animal_names.json:126
 msgid "Fallow Deer"
 msgstr "黄鹿"
 
-#: apc/config/animal_names.json:126
+#: apc/config/animal_names.json:129
 msgid "Feral Goat"
 msgstr "野山羊"
 
-#: apc/config/animal_names.json:129
-msgid "Feral Pig"
-msgstr "野猪（山猪）"
-
 #: apc/config/animal_names.json:132
+msgid "Feral Pig"
+msgstr "山猪"
+
+#: apc/config/animal_names.json:135
 msgid "Ferruginous Duck"
 msgstr "白眼潜鸭"
 
-#: apc/config/animal_names.json:135
-msgid "Gadwall"
-msgstr "赤颈鸭"
-
 #: apc/config/animal_names.json:138
+msgid "Gadwall"
+msgstr "赤膀鸭"
+
+#: apc/config/animal_names.json:141
 msgid "Gemsbok"
 msgstr "南非剑羚"
 
-#: apc/config/animal_names.json:141
+#: apc/config/animal_names.json:144
 msgid "Goldeneye"
 msgstr "鹊鸭"
 
-#: apc/config/animal_names.json:144
+#: apc/config/animal_names.json:147
 msgid "Gray Fox"
 msgstr "灰狐"
 
-#: apc/config/animal_names.json:147
+#: apc/config/animal_names.json:150
 msgid "Gray Wolf"
 msgstr "灰狼"
 
-#: apc/config/animal_names.json:150
+#: apc/config/animal_names.json:153
 msgid "Greater Grison"
 msgstr "大草原鼬"
 
-#: apc/config/animal_names.json:153
+#: apc/config/animal_names.json:156
 msgid "Gredos Ibex"
 msgstr "格雷多斯山羊"
 
-#: apc/config/animal_names.json:156
-msgid "Green Winged Teal"
-msgstr "美洲绿翅鸭"
-
 #: apc/config/animal_names.json:159
+msgid "Green-Winged Teal"
+msgstr "美洲小水鸭"
+
+#: apc/config/animal_names.json:162
 msgid "Greylag Goose"
 msgstr "灰雁"
 
-#: apc/config/animal_names.json:162
+#: apc/config/animal_names.json:165
 msgid "Grizzly Bear"
 msgstr "灰熊"
 
-#: apc/config/animal_names.json:165
+#: apc/config/animal_names.json:168
 msgid "Harlequin Duck"
 msgstr "丑鸭"
 
-#: apc/config/animal_names.json:168
+#: apc/config/animal_names.json:171
 msgid "Hazel Grouse"
 msgstr "花尾榛鸡"
 
-#: apc/config/animal_names.json:171
+#: apc/config/animal_names.json:174
 msgid "Hog Deer"
 msgstr "豚鹿"
 
-#: apc/config/animal_names.json:174
+#: apc/config/animal_names.json:177
 msgid "Iberian Mouflon"
 msgstr "伊比利亚摩弗伦羊"
 
-#: apc/config/animal_names.json:177
+#: apc/config/animal_names.json:180
 msgid "Iberian Wolf"
 msgstr "伊比利亚狼"
 
-#: apc/config/animal_names.json:180
-msgid "White-tailed Jackrabbit"
+#: apc/config/animal_names.json:183
+msgid "White-Tailed Jackrabbit"
 msgstr "白尾兔"
 
-#: apc/config/animal_names.json:183
+#: apc/config/animal_names.json:186
 msgid "Jaguar"
 msgstr "美洲豹"
 
-#: apc/config/animal_names.json:186
+#: apc/config/animal_names.json:189
 msgid "Javan Rusa"
 msgstr "鬣鹿"
 
-#: apc/config/animal_names.json:189
+#: apc/config/animal_names.json:192
 msgid "Lesser Kudu"
 msgstr "小旋角羚"
 
-#: apc/config/animal_names.json:192
+#: apc/config/animal_names.json:195
 msgid "Lion"
 msgstr "狮子"
 
-#: apc/config/animal_names.json:195
+#: apc/config/animal_names.json:198
 msgid "Magpie Goose"
 msgstr "鹊雁"
 
-#: apc/config/animal_names.json:198
+#: apc/config/animal_names.json:201
 msgid "Mallard"
 msgstr "绿头鸭"
 
-#: apc/config/animal_names.json:201
+#: apc/config/animal_names.json:204
 msgid "Manitoban Elk"
 msgstr "马尼托巴麋鹿"
 
-#: apc/config/animal_names.json:204
+#: apc/config/animal_names.json:207
 msgid "Mexican Bobcat"
 msgstr "墨西哥山猫"
 
-#: apc/config/animal_names.json:207
+#: apc/config/animal_names.json:210
 msgid "Moose"
 msgstr "驼鹿"
 
-#: apc/config/animal_names.json:210
+#: apc/config/animal_names.json:213
 msgid "Mountain Goat"
 msgstr "北美野山羊"
 
-#: apc/config/animal_names.json:213
+#: apc/config/animal_names.json:216
 msgid "Mountain Hare"
 msgstr "雪兔"
 
-#: apc/config/animal_names.json:216
+#: apc/config/animal_names.json:219
 msgid "Mountain Lion"
 msgstr "美洲狮"
 
-#: apc/config/animal_names.json:219
+#: apc/config/animal_names.json:222
 msgid "Mule Deer"
 msgstr "骡鹿"
 
-#: apc/config/animal_names.json:222
+#: apc/config/animal_names.json:225
 msgid "Nilgai"
 msgstr "蓝牛羚"
 
-#: apc/config/animal_names.json:225
-msgid "North American Beaver"
-msgstr "北美海狸"
-
 #: apc/config/animal_names.json:228
+msgid "North American Beaver"
+msgstr "北美河狸"
+
+#: apc/config/animal_names.json:231
 msgid "Bobwhite Quail"
 msgstr "山齿鹑"
 
-#: apc/config/animal_names.json:231
+#: apc/config/animal_names.json:234
 msgid "Northern Pintail"
 msgstr "针尾鸭"
 
-#: apc/config/animal_names.json:234
-msgid "Northern Red Muntjac"
-msgstr "赤麂"
-
 #: apc/config/animal_names.json:237
+msgid "Northern Red Muntjac"
+msgstr "北方赤麂"
+
+#: apc/config/animal_names.json:240
 msgid "Ocelot"
 msgstr "虎猫"
 
-#: apc/config/animal_names.json:240
+#: apc/config/animal_names.json:243
+msgid "Père David's Deer"
+msgstr "麋鹿"
+
+#: apc/config/animal_names.json:246
 msgid "Ring-Necked Pheasant"
 msgstr "环颈雉鸡"
 
-#: apc/config/animal_names.json:243
+#: apc/config/animal_names.json:249
 msgid "Plains Bison"
 msgstr "美洲平原野牛"
 
-#: apc/config/animal_names.json:246
+#: apc/config/animal_names.json:252
 msgid "Pronghorn"
 msgstr "叉角羚"
 
-#: apc/config/animal_names.json:249
+#: apc/config/animal_names.json:255
 msgid "Puma"
 msgstr "美洲狮"
 
-#: apc/config/animal_names.json:252
+#: apc/config/animal_names.json:258
 msgid "Common Raccoon"
-msgstr "普通浣熊"
+msgstr "北美浣熊"
 
-#: apc/config/animal_names.json:255
+#: apc/config/animal_names.json:261
 msgid "Raccoon Dog"
 msgstr "貉"
 
-#: apc/config/animal_names.json:258
+#: apc/config/animal_names.json:264
 msgid "Red Deer"
 msgstr "赤鹿"
 
-#: apc/config/animal_names.json:261
+#: apc/config/animal_names.json:267
 msgid "Red Fox"
 msgstr "赤狐"
 
-#: apc/config/animal_names.json:264
+#: apc/config/animal_names.json:270
 msgid "Red Grouse"
 msgstr "红松鸡"
 
-#: apc/config/animal_names.json:267
-msgid "Reindeer"
-msgstr "驯鹿"
+#: apc/config/animal_names.json:273
+msgid "Mountain Reindeer"
+msgstr "山地驯鹿"
 
-#: apc/config/animal_names.json:270
+#: apc/config/animal_names.json:276
 msgid "Rio Grande Turkey"
 msgstr "格兰德火鸡"
 
-#: apc/config/animal_names.json:273
+#: apc/config/animal_names.json:279
 msgid "Rock Ptarmigan"
 msgstr "岩雷鸟"
 
-#: apc/config/animal_names.json:276
+#: apc/config/animal_names.json:282
 msgid "Rocky Mountain Elk"
 msgstr "落基山麋鹿"
 
-#: apc/config/animal_names.json:279
+#: apc/config/animal_names.json:285
 msgid "Roe Deer"
 msgstr "狍鹿"
 
-#: apc/config/animal_names.json:282
+#: apc/config/animal_names.json:288
 msgid "Ronda Ibex"
 msgstr "朗达山羊"
 
-#: apc/config/animal_names.json:285
+#: apc/config/animal_names.json:291
 msgid "Roosevelt Elk"
 msgstr "罗斯福麋鹿"
 
-#: apc/config/animal_names.json:288
-msgid "Saltwater Crocodile"
-msgstr "湾鳄"
-
-#: apc/config/animal_names.json:291
-msgid "Sambar"
-msgstr "水鹿"
-
 #: apc/config/animal_names.json:294
-msgid "Scrub Hare"
-msgstr "藪兔"
+msgid "Saltwater Crocodile"
+msgstr "咸水鳄"
 
 #: apc/config/animal_names.json:297
+msgid "Sambar"
+msgstr "黑鹿"
+
+#: apc/config/animal_names.json:300
+msgid "Scimitar-Horned Oryx"
+msgstr "弯角剑羚"
+
+#: apc/config/animal_names.json:303
+msgid "Scrub Hare"
+msgstr "薮兔"
+
+#: apc/config/animal_names.json:306
 msgid "Siberian Musk Deer"
 msgstr "西伯利亚原麝"
 
-#: apc/config/animal_names.json:300
+#: apc/config/animal_names.json:309
 msgid "Side-Striped Jackal"
 msgstr "侧纹胡狼"
 
-#: apc/config/animal_names.json:303
+#: apc/config/animal_names.json:312
 msgid "Sika Deer"
 msgstr "梅花鹿"
 
-#: apc/config/animal_names.json:306
+#: apc/config/animal_names.json:315
 msgid "Snow Goose"
 msgstr "雪雁"
 
-#: apc/config/animal_names.json:309
+#: apc/config/animal_names.json:318
 msgid "Snow Leopard"
 msgstr "雪豹"
 
-#: apc/config/animal_names.json:312
+#: apc/config/animal_names.json:321
 msgid "South American Tapir"
 msgstr "南美貘"
 
-#: apc/config/animal_names.json:315
+#: apc/config/animal_names.json:324
 msgid "Southeastern Spanish Ibex"
 msgstr "西班牙东南部山羊"
 
-#: apc/config/animal_names.json:318
+#: apc/config/animal_names.json:327
 msgid "Spectacled Bear"
 msgstr "眼镜熊"
 
-#: apc/config/animal_names.json:321
+#: apc/config/animal_names.json:330
 msgid "Springbok"
 msgstr "跳羚"
 
-#: apc/config/animal_names.json:324
+#: apc/config/animal_names.json:333
 msgid "Stubble Quail"
 msgstr "澳洲鹌鹑"
 
-#: apc/config/animal_names.json:327
-msgid "Tahr"
-msgstr "塔尔羊"
+#: apc/config/animal_names.json:336
+msgid "Himalayan Tahr"
+msgstr "喜马拉雅塔尔羊"
 
-#: apc/config/animal_names.json:330
+#: apc/config/animal_names.json:339
 msgid "Taruca"
 msgstr "马驼鹿"
 
-#: apc/config/animal_names.json:333
+#: apc/config/animal_names.json:342
 msgid "Tibetan Fox"
 msgstr "藏狐"
 
-#: apc/config/animal_names.json:336
+#: apc/config/animal_names.json:345
 msgid "Tufted Duck"
 msgstr "凤头潜鸭"
 
-#: apc/config/animal_names.json:339
+#: apc/config/animal_names.json:348
 msgid "Tundra Bean Goose"
 msgstr "冻原豆雁"
 
-#: apc/config/animal_names.json:342
-msgid "Vicuna"
+#: apc/config/animal_names.json:351
+msgid "Vicuña"
 msgstr "骆马"
 
-#: apc/config/animal_names.json:345
+#: apc/config/animal_names.json:354
 msgid "Warthog"
 msgstr "疣猪"
 
-#: apc/config/animal_names.json:348
+#: apc/config/animal_names.json:357
 msgid "Water Buffalo"
 msgstr "水牛"
 
-#: apc/config/animal_names.json:351
+#: apc/config/animal_names.json:360
 msgid "Western Capercaillie"
 msgstr "西方松鸡"
 
-#: apc/config/animal_names.json:354
+#: apc/config/animal_names.json:363
 msgid "Western Mountain Coati"
 msgstr "西部长鼻浣熊"
 
-#: apc/config/animal_names.json:357
+#: apc/config/animal_names.json:366
 msgid "Whitetail Deer"
 msgstr "白尾鹿"
 
-#: apc/config/animal_names.json:360
+#: apc/config/animal_names.json:369
 msgid "Wild Boar"
 msgstr "野猪"
 
-#: apc/config/animal_names.json:363
+#: apc/config/animal_names.json:372
 msgid "Wild Haggis"
-msgstr "野生羊杂碎"
+msgstr "野生哈吉斯"
 
-#: apc/config/animal_names.json:366
+#: apc/config/animal_names.json:375
 msgid "Wild Hog"
 msgstr "野猪"
 
-#: apc/config/animal_names.json:369
+#: apc/config/animal_names.json:378
 msgid "Merriam Turkey"
 msgstr "大平原火鸡"
 
-#: apc/config/animal_names.json:372
+#: apc/config/animal_names.json:381
 msgid "Wild Yak"
 msgstr "野牦牛"
 
-#: apc/config/animal_names.json:375
+#: apc/config/animal_names.json:384
 msgid "Willow Ptarmigan"
 msgstr "柳雷鸟"
 
-#: apc/config/animal_names.json:378
+#: apc/config/animal_names.json:387
 msgid "Wood Bison"
 msgstr "森林野牛"
 
-#: apc/config/animal_names.json:381
+#: apc/config/animal_names.json:390
 msgid "Wood Duck"
 msgstr "林鸳鸯"
 
-#: apc/config/animal_names.json:384
+#: apc/config/animal_names.json:393
 msgid "Woodland Caribou"
 msgstr "林地驯鹿"
 
-#: apc/config/animal_names.json:387
+#: apc/config/animal_names.json:396
 msgid "Woolly Hare"
 msgstr "高原兔"
 
@@ -1183,27 +1183,24 @@ msgstr "繁复的斑纹"
 
 #: apc/config/fur_names.json:6
 msgid "Acromelanistic"
-msgstr "黑足"
+msgstr "黑足狼"
 
 #: apc/config/fur_names.json:9
 msgid "Albino"
 msgstr "白化"
 
-#: apc/config/fur_names.json:12
+#: apc/config/fur_names.json:12 apc/config/fur_names.json:15
+#: apc/config/fur_names.json:195
 msgid "Albino 2"
-msgstr "白化病 2"
+msgstr "白化 2"
 
-#: apc/config/fur_names.json:15
-msgid "Albino - Boss"
-msgstr "白化病 - 老板"
-
-#: apc/config/fur_names.json:18 apc/config/fur_names.json:681
+#: apc/config/fur_names.json:18 apc/config/fur_names.json:759
 msgid "Bald Calico"
-msgstr "秃头印花布"
+msgstr "秃斑三花"
 
-#: apc/config/fur_names.json:21 apc/config/fur_names.json:678
+#: apc/config/fur_names.json:21 apc/config/fur_names.json:756
 msgid "Bald Spotted"
-msgstr "秃头斑点"
+msgstr "秃斑"
 
 #: apc/config/fur_names.json:24
 msgid "Fabled Battlethorn"
@@ -1211,916 +1208,1019 @@ msgstr "珍稀战棘"
 
 #: apc/config/fur_names.json:27
 msgid "Beige"
-msgstr "米黄色"
+msgstr "米色"
 
 #: apc/config/fur_names.json:30
+msgid "Belted Brown"
+msgstr "条纹深棕"
+
+#: apc/config/fur_names.json:33
 msgid "Bicolor"
 msgstr "双色"
 
-#: apc/config/fur_names.json:33
+#: apc/config/fur_names.json:36
 msgid "Black"
 msgstr "黑色"
 
-#: apc/config/fur_names.json:36
-msgid "Black Brown"
-msgstr "黑棕色"
-
 #: apc/config/fur_names.json:39
-msgid "Black Brown 2"
-msgstr "黑棕色2"
+msgid "Black And White"
+msgstr "黑白色"
 
 #: apc/config/fur_names.json:42
-msgid "Black Spots"
-msgstr "黑色斑点色"
+msgid "Black Brown"
+msgstr "深褐色"
 
 #: apc/config/fur_names.json:45
-msgid "Black Spots 2"
-msgstr "黑点2"
+msgid "Black Brown 2"
+msgstr "深褐色 2"
 
 #: apc/config/fur_names.json:48
+msgid "Black Spots"
+msgstr "黑色斑点"
+
+#: apc/config/fur_names.json:51
+msgid "Black Spots 2"
+msgstr "黑色斑点 2"
+
+#: apc/config/fur_names.json:54
 msgid "Black White"
 msgstr "黑白色"
 
-#: apc/config/fur_names.json:51
-msgid "Blackgold"
-msgstr "黑金色"
-
-#: apc/config/fur_names.json:54
-msgid "Blonde"
-msgstr "金黄色"
-
 #: apc/config/fur_names.json:57
-msgid "Blondfaced"
-msgstr "金发脸"
+msgid "Black Gold"
+msgstr "黑金"
 
 #: apc/config/fur_names.json:60
+msgid "Blonde"
+msgstr "亚麻色"
+
+#: apc/config/fur_names.json:63
+msgid "Blond Faced"
+msgstr "浅色面部"
+
+#: apc/config/fur_names.json:66
 msgid "Blue"
 msgstr "蓝色"
 
-#: apc/config/fur_names.json:63
-msgid "Blue Grey"
+#: apc/config/fur_names.json:69
+msgid "Blue Gray"
 msgstr "蓝灰色"
 
-#: apc/config/fur_names.json:66
-msgid "Blue Morph"
-msgstr "蓝色变体"
-
-#: apc/config/fur_names.json:69
-msgid "Bold"
-msgstr "大胆的"
-
 #: apc/config/fur_names.json:72
-msgid "Bright"
-msgstr "鲜艳色"
+msgid "Blue Morph"
+msgstr "蓝化"
+
+#: apc/config/fur_names.json:75
+msgid "Bold"
+msgstr "大胆"
 
 #: apc/config/fur_names.json:78
-msgid "Brown"
-msgstr "棕色"
+msgid "Bright"
+msgstr "明亮"
 
 #: apc/config/fur_names.json:81
-msgid "Brown 2"
-msgstr "棕色2"
+msgid "Brindle"
+msgstr "条纹"
 
 #: apc/config/fur_names.json:84
-msgid "Brown 3"
-msgstr "棕色3"
-
-#: apc/config/fur_names.json:87
-msgid "Brown Grey"
-msgstr "棕灰色"
+msgid "Brindle Piebald"
+msgstr "条纹花斑"
 
 #: apc/config/fur_names.json:90
-msgid "Brown Hybrid"
-msgstr "棕色杂交"
+msgid "Brown"
+msgstr "褐色"
 
 #: apc/config/fur_names.json:93
-msgid "Brown Hybrid 2"
-msgstr "棕色杂种2"
+msgid "Brown 2"
+msgstr "褐色 2"
 
 #: apc/config/fur_names.json:96
+msgid "Brown 3"
+msgstr "褐色 3"
+
+#: apc/config/fur_names.json:99
+msgid "Brown Grey"
+msgstr "灰褐色"
+
+#: apc/config/fur_names.json:102
+msgid "Brown Hybrid"
+msgstr "棕色混种"
+
+#: apc/config/fur_names.json:105
+msgid "Brown Hybrid 2"
+msgstr "棕色混种 2"
+
+#: apc/config/fur_names.json:108
 msgid "Brown Maned"
 msgstr "棕色鬃毛"
 
-#: apc/config/fur_names.json:99
+#: apc/config/fur_names.json:111
 msgid "Buff"
-msgstr "浅黄色"
+msgstr "黄色"
 
-#: apc/config/fur_names.json:102
+#: apc/config/fur_names.json:114
+msgid "Calico"
+msgstr "三色花斑"
+
+#: apc/config/fur_names.json:117
 msgid "Caramel"
-msgstr "焦糖"
+msgstr "焦糖色"
 
-#: apc/config/fur_names.json:105
+#: apc/config/fur_names.json:120
 msgid "Chestnut"
 msgstr "栗色"
 
-#: apc/config/fur_names.json:108
+#: apc/config/fur_names.json:123
 msgid "Chocolate"
-msgstr "巧克力"
+msgstr "巧克力色"
 
-#: apc/config/fur_names.json:111
+#: apc/config/fur_names.json:126
 msgid "Cinnamon"
 msgstr "肉桂色"
 
-#: apc/config/fur_names.json:114
-msgid "Fabled Cirrus"
-msgstr "传奇卷云"
-
-#: apc/config/fur_names.json:117
-msgid "Cream"
-msgstr "奶油色"
-
-#: apc/config/fur_names.json:120 apc/config/fur_names.json:684
-msgid "Crested Blond"
-msgstr "凤头金发女郎"
-
-#: apc/config/fur_names.json:123 apc/config/fur_names.json:687
-msgid "Crested Brown"
-msgstr "凤头棕"
-
-#: apc/config/fur_names.json:126
-msgid "Crowned"
-msgstr "冠状的"
-
 #: apc/config/fur_names.json:129
+msgid "Fabled Cirrus"
+msgstr "珍稀卷云"
+
+#: apc/config/fur_names.json:132
+msgid "Cream"
+msgstr "米黄色"
+
+#: apc/config/fur_names.json:135 apc/config/fur_names.json:762
+msgid "Crested Blond"
+msgstr "冠毛浅金"
+
+#: apc/config/fur_names.json:138 apc/config/fur_names.json:765
+msgid "Crested Brown"
+msgstr "冠毛深棕"
+
+#: apc/config/fur_names.json:141
+msgid "Crowned"
+msgstr "白顶"
+
+#: apc/config/fur_names.json:144
 msgid "Dark"
 msgstr "深色"
 
-#: apc/config/fur_names.json:132
+#: apc/config/fur_names.json:147
 msgid "Dark 2"
-msgstr "黑暗2"
+msgstr "深色 2"
 
-#: apc/config/fur_names.json:135
+#: apc/config/fur_names.json:150
 msgid "Dark Brown"
-msgstr "深棕色"
+msgstr "深褐色"
 
-#: apc/config/fur_names.json:138
+#: apc/config/fur_names.json:153
 msgid "Dark Brown 2"
-msgstr "深棕色2"
+msgstr "深褐色 2"
 
-#: apc/config/fur_names.json:141
+#: apc/config/fur_names.json:156
 msgid "Dark Green"
 msgstr "深绿色"
 
-#: apc/config/fur_names.json:144
+#: apc/config/fur_names.json:159
 msgid "Dark Green 2"
-msgstr "深绿2"
+msgstr "深绿色 2"
 
-#: apc/config/fur_names.json:147
+#: apc/config/fur_names.json:162
 msgid "Dark Grey"
-msgstr "深灰色"
+msgstr "深灰"
 
-#: apc/config/fur_names.json:150
+#: apc/config/fur_names.json:165
 msgid "Dark Red"
-msgstr "深红色"
+msgstr "深红"
 
-#: apc/config/fur_names.json:153
+#: apc/config/fur_names.json:168
 msgid "Dark Red Brown"
-msgstr "深红棕色"
+msgstr "棕红色"
 
-#: apc/config/fur_names.json:156
+#: apc/config/fur_names.json:171
 msgid "Fabled Dawnbreak"
 msgstr "珍稀破晓"
 
-#: apc/config/fur_names.json:159
-msgid "Dilute"
-msgstr "淡化色"
-
-#: apc/config/fur_names.json:162
-msgid "Dilute Silver"
-msgstr "稀银"
-
-#: apc/config/fur_names.json:165
-msgid "Dusky"
-msgstr "暗灰色"
-
-#: apc/config/fur_names.json:168
-msgid "Dusky Gradient"
-msgstr "昏暗渐变"
-
-#: apc/config/fur_names.json:171
-msgid "Eclipse"
-msgstr "日食色"
-
 #: apc/config/fur_names.json:174
-msgid "Fabled Eclipse"
-msgstr "传奇日蚀"
+msgid "Dilute"
+msgstr "稀释"
 
 #: apc/config/fur_names.json:177
-msgid "Eggwhite"
-msgstr "蛋白色"
+msgid "Dilute Silver"
+msgstr "浅银色"
 
 #: apc/config/fur_names.json:180
-msgid "Erythristic"
-msgstr "亲戚"
+msgid "Dusky"
+msgstr "暗黑色"
 
 #: apc/config/fur_names.json:183
-msgid "Erythristic Chocolate"
-msgstr "红巧克力"
+msgid "Dusky Gradient"
+msgstr "黝黑渐层"
 
 #: apc/config/fur_names.json:186
-msgid "Erythristic Golden"
-msgstr "红金"
+msgid "Eclipse"
+msgstr "晦暗"
 
 #: apc/config/fur_names.json:189
-msgid "Erythristic Isabelline"
-msgstr "红斑伊莎贝琳"
+msgid "Fabled Eclipse"
+msgstr "珍稀日蚀"
 
 #: apc/config/fur_names.json:192
-msgid "Erythristic Red"
-msgstr "红"
+msgid "Egg White"
+msgstr "蛋白"
 
-#: apc/config/fur_names.json:195
+#: apc/config/fur_names.json:198
+msgid "Erythristic"
+msgstr "红化"
+
+#: apc/config/fur_names.json:201
+msgid "Erythristic Chocolate"
+msgstr "红化巧克力色"
+
+#: apc/config/fur_names.json:204
+msgid "Erythristic Golden"
+msgstr "红化金"
+
+#: apc/config/fur_names.json:207
+msgid "Erythristic Isabelline"
+msgstr "红化灰黄色"
+
+#: apc/config/fur_names.json:210
+msgid "Erythristic Red"
+msgstr "红化赤色"
+
+#: apc/config/fur_names.json:213
 msgid "Fantasma"
 msgstr "幻想"
 
-#: apc/config/fur_names.json:198
-msgid "Fine"
-msgstr "美好的"
+#: apc/config/fur_names.json:216
+msgid "Fiery Feral Goat"
+msgstr "炽焰野山羊"
 
-#: apc/config/fur_names.json:201
+#: apc/config/fur_names.json:219
+msgid "Fiery Tahr"
+msgstr "炽焰塔尔羊"
+
+#: apc/config/fur_names.json:222
+msgid "Fine"
+msgstr "光滑"
+
+#: apc/config/fur_names.json:225
 msgid "Fabled Frostbite"
 msgstr "珍稀霜痕"
 
-#: apc/config/fur_names.json:204 apc/config/fur_names.json:690
+#: apc/config/fur_names.json:228 apc/config/fur_names.json:768
 msgid "Furry Charred Cinnamon"
-msgstr "毛茸茸的烧焦肉桂"
+msgstr "焦褐蓬毛"
 
-#: apc/config/fur_names.json:207 apc/config/fur_names.json:693
+#: apc/config/fur_names.json:231 apc/config/fur_names.json:771
 msgid "Furry Tawny"
-msgstr "毛茸茸的黄褐色"
+msgstr "茶褐绒"
 
-#: apc/config/fur_names.json:210
+#: apc/config/fur_names.json:234
 msgid "Ghost"
 msgstr "鬼"
 
-#: apc/config/fur_names.json:213
+#: apc/config/fur_names.json:237
 msgid "Fabled Giltdusk"
-msgstr "传说中的镀金黄昏"
+msgstr "珍稀鎏金暮色"
 
-#: apc/config/fur_names.json:216
+#: apc/config/fur_names.json:240
 msgid "Ginger"
 msgstr "姜黄色"
 
-#: apc/config/fur_names.json:219
-msgid "Gingersplit"
-msgstr "gingersplit"
+#: apc/config/fur_names.json:243
+msgid "Ginger Split"
+msgstr "姜黄条纹"
 
-#: apc/config/fur_names.json:222
+#: apc/config/fur_names.json:246
 msgid "Glasses Markings"
-msgstr "眼镜标记"
+msgstr "眼镜形斑纹"
 
-#: apc/config/fur_names.json:228
+#: apc/config/fur_names.json:252
+msgid "Golden"
+msgstr "金色"
+
+#: apc/config/fur_names.json:255
 msgid "Fabled Gravehide"
 msgstr "珍稀墓隐"
 
-#: apc/config/fur_names.json:231
+#: apc/config/fur_names.json:258
 msgid "Grey Brown"
-msgstr "灰棕色"
+msgstr "灰褐色"
 
-#: apc/config/fur_names.json:234
+#: apc/config/fur_names.json:261
 msgid "Fabled Chestnut"
-msgstr "珍惜栗色"
+msgstr "珍稀栗色斑"
 
-#: apc/config/fur_names.json:237
+#: apc/config/fur_names.json:264
 msgid "Fabled Cream"
-msgstr "珍惜米黄色"
+msgstr "珍稀米黄斑"
 
-#: apc/config/fur_names.json:240
+#: apc/config/fur_names.json:267
 msgid "Fabled Glacier"
-msgstr "珍惜冰川色"
+msgstr "珍稀冰川纹"
 
-#: apc/config/fur_names.json:243
+#: apc/config/fur_names.json:270
 msgid "Fabled Glacier 2"
-msgstr "传说中的冰川 2"
+msgstr "珍稀冰川纹 2"
 
-#: apc/config/fur_names.json:246
+#: apc/config/fur_names.json:273
 msgid "Fabled Spirit"
-msgstr "珍惜灵性色"
+msgstr "珍稀灵性斑"
 
-#: apc/config/fur_names.json:249 apc/config/fur_names.json:279
-#: apc/config/fur_names.json:327
+#: apc/config/fur_names.json:276 apc/config/fur_names.json:354
 msgid "Fabled Spotted"
-msgstr "珍惜斑点"
+msgstr "珍稀斑点"
 
-#: apc/config/fur_names.json:252
+#: apc/config/fur_names.json:279
 msgid "Fabled Silver"
 msgstr "珍稀银斑"
 
-#: apc/config/fur_names.json:255 apc/config/fur_names.json:378
-msgid "Fabled Piebald"
+#: apc/config/fur_names.json:282
+msgid "Fabled Painted"
 msgstr "珍稀花斑"
 
-#: apc/config/fur_names.json:258
+#: apc/config/fur_names.json:285
 msgid "Fabled Hooded"
 msgstr "珍稀棕斑"
 
-#: apc/config/fur_names.json:261
+#: apc/config/fur_names.json:288
 msgid "Fabled Golden"
 msgstr "珍稀金斑"
 
-#: apc/config/fur_names.json:264
+#: apc/config/fur_names.json:291
 msgid "Fabled Mocha"
 msgstr "珍稀摩卡"
 
-#: apc/config/fur_names.json:267
+#: apc/config/fur_names.json:294
 msgid "Fabled Spruce"
 msgstr "珍稀云杉纹"
 
-#: apc/config/fur_names.json:270
-msgid "Fabled Two Tone"
-msgstr "珍稀两色"
+#: apc/config/fur_names.json:297
+msgid "Fabled Two-Tone"
+msgstr "珍稀两色斑"
 
-#: apc/config/fur_names.json:273
+#: apc/config/fur_names.json:300
 msgid "Fabled Birch"
-msgstr "珍稀桦树纹"
+msgstr "珍稀桦木纹"
 
-#: apc/config/fur_names.json:276
+#: apc/config/fur_names.json:303
 msgid "Fabled Ashen"
 msgstr "珍稀灰白斑"
 
-#: apc/config/fur_names.json:282
+#: apc/config/fur_names.json:306
+msgid "Fabled Speckled"
+msgstr "珍稀斑纹"
+
+#: apc/config/fur_names.json:309
 msgid "Fabled Oak"
 msgstr "珍稀栎树纹"
 
-#: apc/config/fur_names.json:285
+#: apc/config/fur_names.json:312
 msgid "Fabled Dripple Drizzle"
 msgstr "珍稀细雨纹"
 
-#: apc/config/fur_names.json:288
+#: apc/config/fur_names.json:315
 msgid "Fabled Cobweb Enigma"
 msgstr "珍稀蛛丝之谜纹"
 
-#: apc/config/fur_names.json:291
+#: apc/config/fur_names.json:318
 msgid "Fabled Dusky Drift"
 msgstr "珍稀暗黑漂流纹"
 
-#: apc/config/fur_names.json:294
+#: apc/config/fur_names.json:321
 msgid "Fabled Milky Way"
 msgstr "珍稀银河纹"
 
-#: apc/config/fur_names.json:297
+#: apc/config/fur_names.json:324
 msgid "Fabled Petal Puff"
 msgstr "珍稀花瓣泡芙纹"
 
-#: apc/config/fur_names.json:300
+#: apc/config/fur_names.json:327
 msgid "Fabled Cinnamon Stripes"
 msgstr "珍稀肉桂条纹"
 
-#: apc/config/fur_names.json:303
+#: apc/config/fur_names.json:330
 msgid "Fabled Citrine"
 msgstr "珍稀黄水晶纹"
 
-#: apc/config/fur_names.json:306
+#: apc/config/fur_names.json:333
 msgid "Fabled Emerald"
 msgstr "珍稀翡翠纹"
 
-#: apc/config/fur_names.json:309
+#: apc/config/fur_names.json:336
 msgid "Fabled Garnet"
 msgstr "珍稀石榴石纹"
 
-#: apc/config/fur_names.json:312
+#: apc/config/fur_names.json:339
 msgid "Fabled Morganite"
 msgstr "珍稀铯绿柱石纹"
 
-#: apc/config/fur_names.json:315
+#: apc/config/fur_names.json:342
 msgid "Fabled Obsidian"
-msgstr "珍稀黑曜石纹"
+msgstr "珍稀黑曜纹"
 
-#: apc/config/fur_names.json:318
+#: apc/config/fur_names.json:345
 msgid "Fabled Pearl"
 msgstr "珍稀珍珠纹"
 
-#: apc/config/fur_names.json:321
+#: apc/config/fur_names.json:348
 msgid "Fabled Ruby"
 msgstr "珍稀红宝石纹"
 
-#: apc/config/fur_names.json:324
+#: apc/config/fur_names.json:351
 msgid "Fabled Sapphire"
 msgstr "珍稀蓝宝石纹"
 
-#: apc/config/fur_names.json:330
+#: apc/config/fur_names.json:357
 msgid "Fabled Blood Moon"
-msgstr "珍惜血月纹"
+msgstr "珍稀血月纹"
 
-#: apc/config/fur_names.json:333
-msgid "Fabled Candycane"
+#: apc/config/fur_names.json:360
+msgid "Fabled Candy Cane"
 msgstr "珍稀糖杖纹"
 
-#: apc/config/fur_names.json:336
+#: apc/config/fur_names.json:363
 msgid "Fabled Cherry Blossom"
 msgstr "珍稀樱花纹"
 
-#: apc/config/fur_names.json:339
+#: apc/config/fur_names.json:366
 msgid "Fabled Licorice"
 msgstr "珍稀甘草纹"
 
-#: apc/config/fur_names.json:342
+#: apc/config/fur_names.json:369
 msgid "Fabled Midnight Poppy"
 msgstr "珍稀夜罂粟纹"
 
-#: apc/config/fur_names.json:345
+#: apc/config/fur_names.json:372
 msgid "Fabled Mystic Snowdrop"
 msgstr "珍稀神秘雪花纹"
 
-#: apc/config/fur_names.json:348
+#: apc/config/fur_names.json:375
 msgid "Fabled Peppermint"
 msgstr "珍稀薄荷纹"
 
-#: apc/config/fur_names.json:351
+#: apc/config/fur_names.json:378
 msgid "Fabled Rosebud Frost"
 msgstr "珍稀玫瑰花蕾霜样纹"
 
-#: apc/config/fur_names.json:354
+#: apc/config/fur_names.json:381
 msgid "Fabled Scarlet Nightshade"
 msgstr "珍稀猩红茄属纹"
 
-#: apc/config/fur_names.json:357
+#: apc/config/fur_names.json:384
+msgid "Fabled Caliche"
+msgstr "珍稀钙积层"
+
+#: apc/config/fur_names.json:387
+msgid "Fabled Haboob"
+msgstr "珍稀哈布沙暴"
+
+#: apc/config/fur_names.json:390
+msgid "Fabled Sandweaver"
+msgstr "珍稀织沙者"
+
+#: apc/config/fur_names.json:393
+msgid "Fabled Sirocco"
+msgstr "珍稀西罗科风"
+
+#: apc/config/fur_names.json:396
+msgid "Fabled Thunderstone"
+msgstr "珍稀雷电石"
+
+#: apc/config/fur_names.json:399
+msgid "Fabled Wadi"
+msgstr "珍稀干溪谷"
+
+#: apc/config/fur_names.json:402
 msgid "Fabled Gold"
 msgstr "珍稀金斑"
 
-#: apc/config/fur_names.json:360
-msgid "Fabled Grey"
+#: apc/config/fur_names.json:405
+msgid "Fabled Gray"
 msgstr "珍稀灰斑"
 
-#: apc/config/fur_names.json:363
+#: apc/config/fur_names.json:408
 msgid "Fabled Half"
 msgstr "珍稀对半纹"
 
-#: apc/config/fur_names.json:366
+#: apc/config/fur_names.json:411
 msgid "Fabled Latte"
 msgstr "珍稀拿铁斑"
 
-#: apc/config/fur_names.json:369
+#: apc/config/fur_names.json:414
 msgid "Fabled Scars"
 msgstr "珍稀疤纹"
 
-#: apc/config/fur_names.json:372
+#: apc/config/fur_names.json:417
 msgid "Fabled Skull"
 msgstr "珍稀头骨纹"
 
-#: apc/config/fur_names.json:375
+#: apc/config/fur_names.json:420
 msgid "Fabled Snow"
 msgstr "珍稀雪纹"
 
-#: apc/config/fur_names.json:381
+#: apc/config/fur_names.json:423
+msgid "Fabled Piebald"
+msgstr "珍稀黑白斑"
+
+#: apc/config/fur_names.json:426
 msgid "Grey"
-msgstr "灰色的"
+msgstr "灰色"
 
-#: apc/config/fur_names.json:384
+#: apc/config/fur_names.json:429
 msgid "Grey 2"
-msgstr "灰色2"
+msgstr "灰色 2"
 
-#: apc/config/fur_names.json:387
+#: apc/config/fur_names.json:432
 msgid "Fabled Hollow"
 msgstr "珍稀空谷"
 
-#: apc/config/fur_names.json:390
-msgid "Honeytones"
-msgstr "蜂蜜色调"
-
-#: apc/config/fur_names.json:393
-msgid "Hybrid"
-msgstr "杂交色"
-
-#: apc/config/fur_names.json:396
-msgid "Hybrid 1"
-msgstr "杂种1"
-
-#: apc/config/fur_names.json:399
-msgid "Hybrid 2"
-msgstr "混合2"
-
-#: apc/config/fur_names.json:402
-msgid "Hybrid Blue"
-msgstr "蓝色杂交"
-
-#: apc/config/fur_names.json:405
-msgid "Hybrid Green"
-msgstr "绿色杂交"
-
-#: apc/config/fur_names.json:408
-msgid "Intermediate Morph"
-msgstr "中间变形"
-
-#: apc/config/fur_names.json:411
-msgid "Fabled Ivorybark"
-msgstr "传说中的象牙树"
-
-#: apc/config/fur_names.json:414
-msgid "Jet Black"
-msgstr "乌黑"
-
-#: apc/config/fur_names.json:417
-msgid "Jet Brown"
-msgstr "杰特布朗"
-
-#: apc/config/fur_names.json:420
-msgid "Leucistic"
-msgstr "白色"
-
-#: apc/config/fur_names.json:423
-msgid "Leucistic 2"
-msgstr "白化 2"
-
-#: apc/config/fur_names.json:426
-msgid "Leucistic 3"
-msgstr "Leucistic 3"
-
-#: apc/config/fur_names.json:429
-msgid "Leucistic 4"
-msgstr "Leucistic 4"
-
-#: apc/config/fur_names.json:432
-msgid "Leucistic 5"
-msgstr "Leucistic 5"
-
 #: apc/config/fur_names.json:435
+msgid "Honeytones"
+msgstr "蜂蜜色"
+
+#: apc/config/fur_names.json:438 apc/config/fur_names.json:441
+msgid "Hybrid"
+msgstr "混种"
+
+#: apc/config/fur_names.json:444
+msgid "Hybrid 2"
+msgstr "混种 2"
+
+#: apc/config/fur_names.json:447
+msgid "Hybrid Blue"
+msgstr "蓝色混种"
+
+#: apc/config/fur_names.json:450
+msgid "Hybrid Green"
+msgstr "绿色混种"
+
+#: apc/config/fur_names.json:453
+msgid "Intermediate Morph"
+msgstr "中间变色"
+
+#: apc/config/fur_names.json:456
+msgid "Fabled Ivorybark"
+msgstr "珍稀象牙树皮色"
+
+#: apc/config/fur_names.json:459
+msgid "Jet Black"
+msgstr "墨黑色"
+
+#: apc/config/fur_names.json:462
+msgid "Jet Brown"
+msgstr "棕色"
+
+#: apc/config/fur_names.json:465
+msgid "King-Marked Tiger"
+msgstr "王纹虎"
+
+#: apc/config/fur_names.json:468
+msgid "Leucistic"
+msgstr "白色亚种"
+
+#: apc/config/fur_names.json:471
+msgid "Leucistic 2"
+msgstr "白色亚种 2"
+
+#: apc/config/fur_names.json:474
+msgid "Leucistic 3"
+msgstr "白色亚种 3"
+
+#: apc/config/fur_names.json:477
+msgid "Leucistic 4"
+msgstr "白色亚种 4"
+
+#: apc/config/fur_names.json:480
+msgid "Leucistic 5"
+msgstr "白色亚种 5"
+
+#: apc/config/fur_names.json:483
 msgid "Light Bronze"
 msgstr "浅青铜色"
 
-#: apc/config/fur_names.json:438
+#: apc/config/fur_names.json:486
 msgid "Light Brown"
-msgstr "浅棕色"
+msgstr "浅褐色"
 
-#: apc/config/fur_names.json:441
+#: apc/config/fur_names.json:489
 msgid "Light Brown 2"
 msgstr "浅棕色2"
 
-#: apc/config/fur_names.json:444
+#: apc/config/fur_names.json:492
 msgid "Light Green"
 msgstr "浅绿色"
 
-#: apc/config/fur_names.json:447
+#: apc/config/fur_names.json:495
 msgid "Light Grey"
 msgstr "浅灰色"
 
-#: apc/config/fur_names.json:450
-msgid "Lightbuff"
-msgstr "浅米黄色"
+#: apc/config/fur_names.json:498
+msgid "Light Red"
+msgstr "浅红色"
 
-#: apc/config/fur_names.json:453
+#: apc/config/fur_names.json:501
+msgid "Light Buff"
+msgstr "浅黄色"
+
+#: apc/config/fur_names.json:504
 msgid "Light Grey Leucistic"
-msgstr "浅灰色 白化"
+msgstr "浅灰色亚种"
 
-#: apc/config/fur_names.json:456
+#: apc/config/fur_names.json:507
+msgid "Mahogany"
+msgstr "深红褐色"
+
+#: apc/config/fur_names.json:510
 msgid "Maroon"
 msgstr "栗色"
 
-#: apc/config/fur_names.json:459
+#: apc/config/fur_names.json:513
 msgid "Melanistic"
 msgstr "黑化"
 
-#: apc/config/fur_names.json:462
+#: apc/config/fur_names.json:516
 msgid "Melanistic 2"
-msgstr "黑色素2"
+msgstr "黑化 2"
 
-#: apc/config/fur_names.json:465
+#: apc/config/fur_names.json:519
 msgid "Melanistic Charcoal"
 msgstr "炭色黑狼"
 
-#: apc/config/fur_names.json:468
+#: apc/config/fur_names.json:522
 msgid "Messy Markings"
-msgstr "杂乱的标记"
+msgstr "杂乱的斑纹"
 
-#: apc/config/fur_names.json:471
+#: apc/config/fur_names.json:525
 msgid "Minimalistic Markings"
-msgstr "简约标记"
+msgstr "极简的斑纹"
 
-#: apc/config/fur_names.json:474
+#: apc/config/fur_names.json:528
 msgid "Mixed"
 msgstr "混合色"
 
-#: apc/config/fur_names.json:477
+#: apc/config/fur_names.json:531
 msgid "Mixed 2"
-msgstr "混合2"
+msgstr "混合色 2"
 
-#: apc/config/fur_names.json:480
+#: apc/config/fur_names.json:534
 msgid "Molting"
-msgstr "换毛色"
+msgstr "杂色中"
 
-#: apc/config/fur_names.json:483
+#: apc/config/fur_names.json:537
 msgid "Molting 2"
-msgstr "摩尔2"
+msgstr "杂色中 2"
 
-#: apc/config/fur_names.json:486
+#: apc/config/fur_names.json:540
 msgid "Mosaic"
-msgstr "马赛克"
+msgstr "马赛克纹"
 
-#: apc/config/fur_names.json:489
+#: apc/config/fur_names.json:543
 msgid "Mottled"
-msgstr "斑驳色"
+msgstr "杂色"
 
-#: apc/config/fur_names.json:492
+#: apc/config/fur_names.json:546
 msgid "Mottled 2"
-msgstr "mottled 2"
+msgstr "杂色 2"
 
-#: apc/config/fur_names.json:495
+#: apc/config/fur_names.json:549
 msgid "No Markings"
-msgstr "无标记"
+msgstr "无斑纹"
 
-#: apc/config/fur_names.json:498
+#: apc/config/fur_names.json:552
 msgid "Mocha"
-msgstr "摩卡"
+msgstr "咖啡色"
 
-#: apc/config/fur_names.json:501
+#: apc/config/fur_names.json:555
 msgid "Ochre"
-msgstr "赭色"
+msgstr "黄褐色"
 
-#: apc/config/fur_names.json:504
+#: apc/config/fur_names.json:558
 msgid "Ogro"
-msgstr "欧格罗"
+msgstr "食人魔"
 
-#: apc/config/fur_names.json:507
-msgid "Old Scar"
-msgstr "旧疤痕"
+#: apc/config/fur_names.json:561 apc/config/fur_names.json:606
+msgid "Pseudo-Melanistic 2"
+msgstr "黑化 2"
 
-#: apc/config/fur_names.json:510
+#: apc/config/fur_names.json:564
 msgid "Olive"
-msgstr "橄榄色"
+msgstr "橄榄"
 
-#: apc/config/fur_names.json:513
+#: apc/config/fur_names.json:567
 msgid "Orange"
 msgstr "橙色"
 
-#: apc/config/fur_names.json:516
+#: apc/config/fur_names.json:570
 msgid "Pale"
-msgstr "苍白色"
+msgstr "浅色"
 
-#: apc/config/fur_names.json:519
+#: apc/config/fur_names.json:573
 msgid "Piebald"
-msgstr "花斑色"
+msgstr "带花斑"
 
-#: apc/config/fur_names.json:522
+#: apc/config/fur_names.json:576
 msgid "Piebald 2"
-msgstr "花斑 2"
+msgstr "带花斑 2"
 
-#: apc/config/fur_names.json:525
+#: apc/config/fur_names.json:579
 msgid "Piebald 3"
-msgstr "Piebald 3"
+msgstr "带花斑 3"
 
-#: apc/config/fur_names.json:528
+#: apc/config/fur_names.json:582
 msgid "Piebald 4"
-msgstr "Piebald 4"
+msgstr "带花斑 4"
 
-#: apc/config/fur_names.json:531
+#: apc/config/fur_names.json:585
 msgid "Piebald 5"
-msgstr "Piebald 5"
+msgstr "带花斑 5"
 
-#: apc/config/fur_names.json:534
-msgid "Piebald Blonde"
-msgstr "Piebald金发"
+#: apc/config/fur_names.json:588
+msgid "Blonde Piebald"
+msgstr "亚麻色，带花斑"
 
-#: apc/config/fur_names.json:537
-msgid "Piebald Grey"
-msgstr "斑块灰色"
+#: apc/config/fur_names.json:591
+msgid "Grey Piedbald"
+msgstr "灰色，带花斑"
 
-#: apc/config/fur_names.json:540
+#: apc/config/fur_names.json:594
 msgid "Pink"
 msgstr "粉色"
 
-#: apc/config/fur_names.json:543
+#: apc/config/fur_names.json:597
 msgid "Fabled Porcelain"
-msgstr "传说瓷器"
+msgstr "珍稀瓷釉色"
 
-#: apc/config/fur_names.json:546
+#: apc/config/fur_names.json:600
 msgid "Pristine"
-msgstr "纯净色"
+msgstr "原始"
 
-#: apc/config/fur_names.json:549
+#: apc/config/fur_names.json:603
 msgid "Pseudo-Melanistic"
-msgstr "伪黑色素"
+msgstr "黑化"
 
-#: apc/config/fur_names.json:552
-msgid "Pseudo-Melanistic 2"
-msgstr "伪黑色素2"
-
-#: apc/config/fur_names.json:555
+#: apc/config/fur_names.json:609
 msgid "Pseudo-Melanistic White"
-msgstr "伪黑白色"
+msgstr "白化"
 
-#: apc/config/fur_names.json:558
+#: apc/config/fur_names.json:612
 msgid "Pseudo-Melanistic White 2"
-msgstr "伪黑白色2"
+msgstr "白化 2"
 
-#: apc/config/fur_names.json:561
+#: apc/config/fur_names.json:615
 msgid "Purple Grey"
-msgstr "紫灰色"
+msgstr "灰紫"
 
-#: apc/config/fur_names.json:564
+#: apc/config/fur_names.json:618
 msgid "Fabled Razorwind"
 msgstr "珍稀刃风"
 
-#: apc/config/fur_names.json:567
+#: apc/config/fur_names.json:621
 msgid "Red"
 msgstr "红色"
 
-#: apc/config/fur_names.json:570
+#: apc/config/fur_names.json:624
 msgid "Red 2"
 msgstr "红色 2"
 
-#: apc/config/fur_names.json:573
+#: apc/config/fur_names.json:627
 msgid "Red Brown"
 msgstr "红棕色"
 
-#: apc/config/fur_names.json:576
+#: apc/config/fur_names.json:630
 msgid "Reddish Brown"
 msgstr "红棕色"
 
-#: apc/config/fur_names.json:579
+#: apc/config/fur_names.json:633
 msgid "Fabled Ghostveil"
 msgstr "珍稀迷踪雾色"
 
-#: apc/config/fur_names.json:582
+#: apc/config/fur_names.json:636
 msgid "Fabled Moonmarked"
 msgstr "珍稀月影斑纹"
 
-#: apc/config/fur_names.json:585
+#: apc/config/fur_names.json:639
 msgid "Fabled Rustveil"
 msgstr "珍稀古铜雾色"
 
-#: apc/config/fur_names.json:588
+#: apc/config/fur_names.json:642
 msgid "Fabled Wildfire"
 msgstr "珍稀烈焰斑纹"
 
-#: apc/config/fur_names.json:591
+#: apc/config/fur_names.json:645
 msgid "Fabled Kindledawn"
 msgstr "珍稀朝霞斑纹"
 
-#: apc/config/fur_names.json:594
+#: apc/config/fur_names.json:648
 msgid "Fabled Mistbound"
 msgstr "珍稀迷雾斑纹"
 
-#: apc/config/fur_names.json:597
+#: apc/config/fur_names.json:651
 msgid "Rosetted"
 msgstr "玫瑰斑纹"
 
-#: apc/config/fur_names.json:600
+#: apc/config/fur_names.json:654
 msgid "Fabled Rosewash"
-msgstr "传说中的玫瑰洗礼"
+msgstr "珍稀绯霞色"
 
-#: apc/config/fur_names.json:603
+#: apc/config/fur_names.json:657
 msgid "Fabled Saffronglow"
-msgstr "传奇藏红花辉光"
+msgstr "珍稀番红花"
 
-#: apc/config/fur_names.json:606
+#: apc/config/fur_names.json:660
 msgid "Sand"
-msgstr "沙"
+msgstr "沙色"
 
-#: apc/config/fur_names.json:609
+#: apc/config/fur_names.json:663
 msgid "Fabled Scarborne"
 msgstr "珍稀疤纹"
 
-#: apc/config/fur_names.json:615
-msgid "Slate Grey"
-msgstr "板岩灰"
+#: apc/config/fur_names.json:669
+msgid "Slate Gray"
+msgstr "灰白色"
 
-#: apc/config/fur_names.json:618
+#: apc/config/fur_names.json:672
 msgid "Smoke"
-msgstr "抽烟"
+msgstr "烟灰色"
 
-#: apc/config/fur_names.json:621
+#: apc/config/fur_names.json:675
 msgid "Snow"
-msgstr "雪"
+msgstr "雪纹"
 
-#: apc/config/fur_names.json:624
+#: apc/config/fur_names.json:678
 msgid "Sombra"
-msgstr "sombra"
+msgstr "影子"
 
-#: apc/config/fur_names.json:627
+#: apc/config/fur_names.json:681
+msgid "Speckled Black"
+msgstr "黑色花斑"
+
+#: apc/config/fur_names.json:684
+msgid "Speckled Brown"
+msgstr "深棕花斑"
+
+#: apc/config/fur_names.json:687
+msgid "Speckled Mahogany"
+msgstr "深红褐色花斑"
+
+#: apc/config/fur_names.json:690
 msgid "Spirit"
-msgstr "幽灵色"
+msgstr "灵性"
 
-#: apc/config/fur_names.json:630
+#: apc/config/fur_names.json:693
 msgid "Spotted"
-msgstr "有斑点的"
+msgstr "斑点"
 
-#: apc/config/fur_names.json:633
+#: apc/config/fur_names.json:696
 msgid "Spotted 2"
-msgstr "发现2"
+msgstr "斑点 2"
 
-#: apc/config/fur_names.json:636
-msgid "Spotted Dark"
-msgstr "深色斑点色"
+#: apc/config/fur_names.json:699
+msgid "Dark Spotted"
+msgstr "深色斑点"
 
-#: apc/config/fur_names.json:639
-msgid "Spotted Red"
-msgstr "红色斑点色"
+#: apc/config/fur_names.json:702
+msgid "Spotted Gold"
+msgstr "金色斑点"
 
-#: apc/config/fur_names.json:642
+#: apc/config/fur_names.json:705
+msgid "Red Spotted"
+msgstr "赤色斑点"
+
+#: apc/config/fur_names.json:708
+msgid "Spotted Tawny"
+msgstr "茶色斑点"
+
+#: apc/config/fur_names.json:711
+msgid "Spotted White"
+msgstr "白色斑点"
+
+#: apc/config/fur_names.json:714
 msgid "Standard"
 msgstr "标准"
 
-#: apc/config/fur_names.json:645
+#: apc/config/fur_names.json:717
 msgid "Fabled Starthistle"
-msgstr "传奇星蓟"
+msgstr "珍稀星蓟"
 
-#: apc/config/fur_names.json:648
+#: apc/config/fur_names.json:720
 msgid "Fabled Stormcloak"
-msgstr "传奇风暴斗篷"
+msgstr "珍稀披风暴"
 
-#: apc/config/fur_names.json:651
+#: apc/config/fur_names.json:723
 msgid "Straw"
-msgstr "稻草"
+msgstr "秸秆色"
 
-#: apc/config/fur_names.json:654
+#: apc/config/fur_names.json:726
+msgid "Sweetheart Red Deer"
+msgstr "心形纹赤鹿"
+
+#: apc/config/fur_names.json:729
+msgid "Sweetheart Whitetail Deer"
+msgstr "心形纹白尾鹿"
+
+#: apc/config/fur_names.json:732
 msgid "Tan"
+msgstr "棕褐色"
+
+#: apc/config/fur_names.json:735
+msgid "Fabled Tapestry"
+msgstr "珍稀织锦色"
+
+#: apc/config/fur_names.json:738
+msgid "Tawny"
 msgstr "茶色"
 
-#: apc/config/fur_names.json:657
-msgid "Fabled Tapestry"
-msgstr "传说中的挂毯"
+#: apc/config/fur_names.json:741
+msgid "Two Tones"
+msgstr "两色"
 
-#: apc/config/fur_names.json:660
-msgid "Tawny"
-msgstr "黄褐色"
-
-#: apc/config/fur_names.json:663
-msgid "Two Tone"
-msgstr "双色调"
-
-#: apc/config/fur_names.json:666
+#: apc/config/fur_names.json:744
 msgid "Fabled Twinsoul"
 msgstr "珍稀双魂"
 
-#: apc/config/fur_names.json:669
+#: apc/config/fur_names.json:747
 msgid "Fabled Umbrafade"
-msgstr "传说中的阴影"
+msgstr "珍稀暗影色"
 
-#: apc/config/fur_names.json:675
+#: apc/config/fur_names.json:753
 msgid "Fabled Vanguard"
 msgstr "珍稀先锋"
 
-#: apc/config/fur_names.json:696
+#: apc/config/fur_names.json:774
 msgid "Fabled Vellum"
-msgstr "传说中的牛皮​​纸"
+msgstr "珍稀羊皮色"
 
-#: apc/config/fur_names.json:699
+#: apc/config/fur_names.json:777
 msgid "White"
 msgstr "白色"
 
-#: apc/config/fur_names.json:702
+#: apc/config/fur_names.json:780
 msgid "White Brown"
 msgstr "白棕色"
 
-#: apc/config/fur_names.json:705
+#: apc/config/fur_names.json:783
+msgid "White Brown 2"
+msgstr "白棕色 2"
+
+#: apc/config/fur_names.json:786
 msgid "White Hybrid"
-msgstr "白色杂种"
+msgstr "白色混种"
 
-#: apc/config/fur_names.json:708
+#: apc/config/fur_names.json:789
 msgid "White Morph"
-msgstr "白色变体"
+msgstr "白化"
 
-#: apc/config/fur_names.json:711
+#: apc/config/fur_names.json:792
 msgid "White Stripeless"
-msgstr "白色无条纹"
+msgstr "无白色条纹"
 
-#: apc/config/fur_names.json:714
+#: apc/config/fur_names.json:795
 msgid "Fabled Ash"
-msgstr "传说中的灰烬"
+msgstr "珍稀烟灰色"
 
-#: apc/config/fur_names.json:717
+#: apc/config/fur_names.json:798
 msgid "Fabled Stipple"
-msgstr "传说中的点画"
+msgstr "珍稀斑点"
 
-#: apc/config/fur_names.json:720
+#: apc/config/fur_names.json:801
 msgid "Fabled Smolder"
-msgstr "传说中的阴燃"
+msgstr "珍稀暗红色"
 
-#: apc/config/fur_names.json:723
+#: apc/config/fur_names.json:804
 msgid "Fabled Cinder"
-msgstr "传说中的煤渣"
+msgstr "珍稀红褐色"
 
-#: apc/config/fur_names.json:726
+#: apc/config/fur_names.json:807
 msgid "Fabled Stitch"
-msgstr "传说中的缝合"
+msgstr "珍稀三花"
 
-#: apc/config/fur_names.json:729
+#: apc/config/fur_names.json:810
 msgid "Fabled Scorch"
-msgstr "传说中的焦土"
+msgstr "珍稀黑棕色"
 
-#: apc/config/fur_names.json:732
+#: apc/config/fur_names.json:813
 msgid "Fabled Butterscotch"
-msgstr "传说中的奶油糖果"
+msgstr "珍稀焦糖色"
 
-#: apc/config/fur_names.json:735
+#: apc/config/fur_names.json:816
 msgid "Fabled Chalk"
-msgstr "传说中的粉笔"
+msgstr "珍稀黑白色"
 
-#: apc/config/fur_names.json:738
+#: apc/config/fur_names.json:819
 msgid "Fabled Brindle"
-msgstr "传说中的斑纹"
+msgstr "珍稀条纹"
 
-#: apc/config/fur_names.json:741
+#: apc/config/fur_names.json:822
 msgid "Winter"
-msgstr "冬季色"
+msgstr "冬季"
 
-#: apc/config/fur_names.json:744
+#: apc/config/fur_names.json:825
 msgid "X Markings"
-msgstr "X 标记"
+msgstr "X形斑纹"
 
-#: apc/config/fur_names.json:747
+#: apc/config/fur_names.json:828
 msgid "Yellow"
-msgstr "黄色的"
+msgstr "黄色"
 
 #: apc/config/reserve_details.json:3
 msgid "Hirschfelden Hunting Reserve"
@@ -2144,7 +2244,7 @@ msgstr "费南多自然公园"
 
 #: apc/config/reserve_details.json:77
 msgid "Yukon Valley Nature Reserve"
-msgstr "育空谷自然保护区"
+msgstr "育空河谷自然保护区"
 
 #: apc/config/reserve_details.json:91
 msgid "Cuatro Colinas Game Reserve"
@@ -2175,12 +2275,12 @@ msgid "New England Mountains"
 msgstr "新英格兰山脉"
 
 #: apc/config/reserve_details.json:225
-msgid "Emerald Coast"
-msgstr "翡翠海岸"
+msgid "Emerald Coast Australia"
+msgstr "澳大利亚翡翠海岸"
 
 #: apc/config/reserve_details.json:245
-msgid "Sundarpatan Nepal Hunting Reserve"
-msgstr "尼泊尔桑达尔帕坦狩猎保护区"
+msgid "Sundarpatan Hunting Reserve"
+msgstr "桑达帕坦狩猎保护区"
 
 #: apc/config/reserve_details.json:264
 msgid "Salzwiesen Park"
@@ -2191,33 +2291,18 @@ msgid "Askiy Ridge Hunting Preserve"
 msgstr "阿斯基岭狩猎保护区"
 
 #: apc/config/reserve_details.json:310
-msgid "Tórr nan Sìthean Hunting Reserve"
+msgid "Tòrr nan Sìthean Hunting Estate"
 msgstr "精灵之丘狩猎庄园"
 
 #: apc/config/reserve_details.json:334
-msgid "Intisuyu Peru Hunting Reserve"
-msgstr "秘鲁因蒂苏尤狩猎保护区"
+msgid "Intisuyu Hunting Reserve"
+msgstr "因蒂苏尤狩猎保护区"
 
-#~ msgid "Updated animals on multiple reserves. Use"
-#~ msgstr "在多个狩猎区上更新动物。使用"
+#: apc/config/reserve_details.json:354
+msgid "Goodnight Ranch"
+msgstr "古德奈特牧场"
 
-#~ msgid "to load the modded files for each reserve:"
-#~ msgstr "为每个狩猎区加载改装文件："
-
-#~ msgid "Glasses markings"
-#~ msgstr "眼镜型斑纹"
-
-#~ msgid "Messy markings"
-#~ msgstr "杂乱的斑纹"
-
-#~ msgid "Minimalistic markings"
-#~ msgstr "极简的斑纹"
-
-#~ msgid "No markings"
-#~ msgstr "无标记"
-
-#~ msgid "Oldscar"
-#~ msgstr "旧疤"
-
-#~ msgid "X markings"
-#~ msgstr "X型斑纹"
+#~ msgid ""
+#~ "This is a test string for confirming the automatic translation script is "
+#~ "still working"
+#~ msgstr "这是一个测试字符串，用于确认自动翻译脚本仍然有效"

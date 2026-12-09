@@ -7,17 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-09-17 17:14-0400\n"
+"POT-Creation-Date: 2026-12-09 15:18-0500\n"
 "PO-Revision-Date: 2023-04-02 23:55-0500\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language: ru_RU\n"
 "Language-Team: ru_RU <LL@li.org>\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Language: ru_RU\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: apc/config.py:43
 msgid "Animal Population Changer"
@@ -79,7 +78,7 @@ msgstr "Спаун"
 msgid "Fur"
 msgstr "Мех"
 
-#: apc/config.py:73 apc/config.py:458 apc/config/fur_names.json:672
+#: apc/config.py:73 apc/config.py:458 apc/config/fur_names.json:750
 msgid "Unknown"
 msgstr "Неизвестный"
 
@@ -87,15 +86,15 @@ msgstr "Неизвестный"
 msgid "None"
 msgstr "Никто"
 
-#: apc/config.py:77 apc/config/fur_names.json:75
+#: apc/config.py:77 apc/config/fur_names.json:87
 msgid "Bronze"
 msgstr "Бронза"
 
-#: apc/config.py:79 apc/config/fur_names.json:612
+#: apc/config.py:79 apc/config/fur_names.json:666
 msgid "Silver"
-msgstr "Серебро"
+msgstr "Серебристый"
 
-#: apc/config.py:81 apc/config/fur_names.json:225
+#: apc/config.py:81 apc/config/fur_names.json:249
 msgid "Gold"
 msgstr "Золотистый"
 
@@ -253,8 +252,8 @@ msgstr "Веселье"
 
 #: apc/config.py:159
 msgid ""
-"The sliders set the percentage of eligible animals to modify. Changes "
-"affect all species on the reserve."
+"The sliders set the percentage of eligible animals to modify. Changes affect"
+" all species on the reserve."
 msgstr ""
 "Ползунки устанавливают процент подходящих животных для модификации. "
 "Изменения влияют на все виды на заповеднике."
@@ -333,11 +332,11 @@ msgstr "Данные карты не найдены"
 
 #: apc/config.py:199
 msgid ""
-"Open the game, load the map once, then save and quit. After that, reopen "
-"the mod tool and try again."
+"Open the game, load the map once, then save and quit. After that, reopen the"
+" mod tool and try again."
 msgstr ""
-"Откройте игру, загрузите карту один раз, затем сохранитесь и выйдите. "
-"После этого снова откройте инструмент мода и повторите попытку."
+"Откройте игру, загрузите карту один раз, затем сохранитесь и выйдите. После "
+"этого снова откройте инструмент мода и повторите попытку."
 
 #: apc/config.py:201
 msgid "Configure Game Path"
@@ -373,7 +372,8 @@ msgstr "Сохранен игровой путь"
 
 #: apc/config.py:217
 msgid "Are you sure you want to overwrite your game file with the modded one?"
-msgstr "Вы уверены, что хотите перезаписать свой игровой файл модифицированным?"
+msgstr ""
+"Вы уверены, что хотите перезаписать свой игровой файл модифицированным?"
 
 #: apc/config.py:219
 msgid "Don't worry, a backup copy will be made."
@@ -589,8 +589,8 @@ msgstr "Животные загружены"
 
 #: apc/config.py:327
 msgid ""
-"Selected animals from multiple reserves. Modifications will overwrite the"
-" following files:"
+"Selected animals from multiple reserves. Modifications will overwrite the "
+"following files:"
 msgstr ""
 "Выбранные животные из нескольких резервов. Модификации перезаписывают "
 "следующие файлы:"
@@ -613,7 +613,8 @@ msgstr "Обновлены животные в нескольких запове
 
 #: apc/config.py:337
 msgid "to load the modded files for each reserve into your saves folder"
-msgstr "загрузить модифицированные файлы для каждого резерва в папку сохранений"
+msgstr ""
+"загрузить модифицированные файлы для каждого резерва в папку сохранений"
 
 #: apc/config.py:339
 msgid "Don't remind me again"
@@ -655,537 +656,537 @@ msgstr "Мифический"
 msgid "Legendary"
 msgstr "Легендарный"
 
-#: apc/config.py:529
-msgid "animal_name"
-msgstr "имя_животного"
-
-#: apc/config.py:533
-msgid "fur_name"
-msgstr "Мех"
-
-#: apc/config.py:598 apc/config.py:721
-msgid "reserve_name"
-msgstr "Заказник"
-
 #: apc/config/animal_names.json:3
 msgid "American Alligator"
-msgstr "Америанский алигатор"
+msgstr "Американский Аллигатор"
 
 #: apc/config/animal_names.json:6
 msgid "American Mink"
-msgstr "Американская норка"
+msgstr "Американская Норка"
 
 #: apc/config/animal_names.json:9
-msgid "Antelope Jackrabbit"
-msgstr "Антилоповый заяц"
+msgid "Ankole-Watusi"
+msgstr "Ватусси"
 
 #: apc/config/animal_names.json:12
+msgid "Antelope Jackrabbit"
+msgstr "Антилоповый Заяц"
+
+#: apc/config/animal_names.json:15
 msgid "Axis Deer"
 msgstr "Аксис"
 
-#: apc/config/animal_names.json:15
+#: apc/config/animal_names.json:18
 msgid "Banteng"
 msgstr "Бантенг"
 
-#: apc/config/animal_names.json:18
+#: apc/config/animal_names.json:21
 msgid "Barasingha"
 msgstr "Барасинга"
 
-#: apc/config/animal_names.json:21
-msgid "Beceite Ibex"
-msgstr "Бесейтский г. козёл"
-
 #: apc/config/animal_names.json:24
-msgid "Bengal Tiger"
-msgstr "Бенгальский тигр"
+msgid "Beceite Ibex"
+msgstr "Бесейтский Горный Козел"
 
 #: apc/config/animal_names.json:27
-msgid "Bighorn Sheep"
-msgstr "Толсторог"
+msgid "Bengal Tiger"
+msgstr "Бенгальский Тигр"
 
 #: apc/config/animal_names.json:30
-msgid "Black Bear"
-msgstr "Черный медведь"
+msgid "Rocky Mountain Bighorn Sheep"
+msgstr "Толсторог Скалистых Гор"
 
 #: apc/config/animal_names.json:33
-msgid "Black Caiman"
-msgstr "Черный Кайман"
+msgid "Black Bear"
+msgstr "Черный Медведь"
 
 #: apc/config/animal_names.json:36
-msgid "Black Grouse"
-msgstr "Тетерев-косач"
+msgid "Black Caiman"
+msgstr "Чёрный Кайман"
 
 #: apc/config/animal_names.json:39
+msgid "Black Grouse"
+msgstr "Тетерев-Косач"
+
+#: apc/config/animal_names.json:42
 msgid "Blackbuck"
 msgstr "Гарна"
 
-#: apc/config/animal_names.json:42
-msgid "Blacktail Deer"
-msgstr "Чернохвостый олень"
-
 #: apc/config/animal_names.json:45
-msgid "Blue Sheep"
-msgstr "Голубая овца"
+msgid "Blacktail Deer"
+msgstr "Колумбийский Олень"
 
 #: apc/config/animal_names.json:48
-msgid "Blue Wildebeest"
-msgstr "Голубой гну"
+msgid "Blue Sheep"
+msgstr "Голубой Баран"
 
 #: apc/config/animal_names.json:51
-msgid "Bobcat"
-msgstr "Рысь"
+msgid "Blue Wildebeest"
+msgstr "Голубой Гну"
 
 #: apc/config/animal_names.json:54
-msgid "Canada Goose"
-msgstr "Канадская казарка"
+msgid "Bobcat"
+msgstr "Рыжая Рысь"
 
 #: apc/config/animal_names.json:57
-msgid "Cape Buffalo"
-msgstr "Европейский буйвол"
+msgid "Canada Goose"
+msgstr "Канадская Казарка"
 
 #: apc/config/animal_names.json:60
+msgid "Cape Buffalo"
+msgstr "Африканский Буйвол"
+
+#: apc/config/animal_names.json:63
 msgid "Capybara"
 msgstr "Капибара"
 
-#: apc/config/animal_names.json:63
-msgid "Grant Caribou"
-msgstr "Грант Карибу"
-
 #: apc/config/animal_names.json:66
+msgid "Grant Caribou"
+msgstr "Карибу Гранта"
+
+#: apc/config/animal_names.json:69
 msgid "Chamois"
 msgstr "Серна"
 
-#: apc/config/animal_names.json:69
-msgid "Cinnamon Teal"
-msgstr "Коричневый чирок"
-
 #: apc/config/animal_names.json:72
-msgid "Collared Peccary"
-msgstr "Ошейниковый пекари"
+msgid "Cinnamon Teal"
+msgstr "Коричневый Чирок"
 
 #: apc/config/animal_names.json:75
+msgid "Collared Peccary"
+msgstr "Ошейниковый Пекари"
+
+#: apc/config/animal_names.json:78
 msgid "Coyote"
 msgstr "Койот"
 
-#: apc/config/animal_names.json:78
-msgid "Desert Bighorn Sheep"
-msgstr "Пустынный снежный баран"
-
 #: apc/config/animal_names.json:81
-msgid "Dusky Grouse"
-msgstr "Сумерки Груб"
+msgid "Desert Bighorn Sheep"
+msgstr "Пустынный Толсторог"
 
 #: apc/config/animal_names.json:84
-msgid "Eastern Cottontail Rabbit"
-msgstr "Флоридский кролик"
+msgid "Dusky Grouse"
+msgstr "Голубой Тетерев"
 
 #: apc/config/animal_names.json:87
-msgid "Eastern Gray Kangaroo"
-msgstr "Восточный серый кенгуру"
+msgid "Eastern Cottontail Rabbit"
+msgstr "Флоридский Кролик"
 
 #: apc/config/animal_names.json:90
-msgid "Eastern Wild Turkey"
-msgstr "Восточная дикая индейка"
+msgid "Eastern Gray Kangaroo"
+msgstr "Гигантский Кенгуру"
 
 #: apc/config/animal_names.json:93
-msgid "European Bison"
-msgstr "Европейский бизон"
+msgid "Eastern Wild Turkey"
+msgstr "Восточная Дикая Индейка"
 
 #: apc/config/animal_names.json:96
-msgid "European Hare"
-msgstr "Европейский заяц"
+msgid "European Bison"
+msgstr "Европейский Зубр"
 
 #: apc/config/animal_names.json:99
-msgid "European Rabbit"
-msgstr "Европейский кролик"
+msgid "European Hare"
+msgstr "Европейский Заяц"
 
 #: apc/config/animal_names.json:102
-msgid "Eurasian Brown Bear"
-msgstr "Бурый медведь"
+msgid "European Rabbit"
+msgstr "Европейский Кролик"
 
 #: apc/config/animal_names.json:105
-msgid "Eurasian Lynx"
-msgstr "Рысь обыкновенная"
+msgid "Brown Bear"
+msgstr "Бурый Медведь"
 
 #: apc/config/animal_names.json:108
-msgid "Eurasian Pine Marten"
-msgstr "Евразийская сосновая куница"
+msgid "Eurasian Lynx"
+msgstr "Рысь Обыкновенная"
 
 #: apc/config/animal_names.json:111
-msgid "Eurasian Teal"
-msgstr "Чирок-свистунок"
+msgid "Eurasian Pine Marten"
+msgstr "Лесная Куница"
 
 #: apc/config/animal_names.json:114
+msgid "Eurasian Teal"
+msgstr "Чирок-Свистунок"
+
+#: apc/config/animal_names.json:117
 msgid "Eurasian Wigeon"
 msgstr "Свиязь"
 
-#: apc/config/animal_names.json:117
-msgid "Eurasian Woodcock"
-msgstr "Евразийский вальдшнеп"
-
 #: apc/config/animal_names.json:120
-msgid "European Badger"
-msgstr "Европейский барсук"
+msgid "Eurasian Woodcock"
+msgstr "Вальдшнеп"
 
 #: apc/config/animal_names.json:123
+msgid "European Badger"
+msgstr "Барсук"
+
+#: apc/config/animal_names.json:126
 msgid "Fallow Deer"
 msgstr "Лань"
 
-#: apc/config/animal_names.json:126
-msgid "Feral Goat"
-msgstr "Дикая коза"
-
 #: apc/config/animal_names.json:129
-msgid "Feral Pig"
-msgstr "Дикая свинья"
+msgid "Feral Goat"
+msgstr "Дикая Коза"
 
 #: apc/config/animal_names.json:132
-msgid "Ferruginous Duck"
-msgstr "Железная утка"
+msgid "Feral Pig"
+msgstr "Дикая Свинья"
 
 #: apc/config/animal_names.json:135
-msgid "Gadwall"
-msgstr "Серая утка"
+msgid "Ferruginous Duck"
+msgstr "Белоглазый Нырок"
 
 #: apc/config/animal_names.json:138
+msgid "Gadwall"
+msgstr "Серая Утка"
+
+#: apc/config/animal_names.json:141
 msgid "Gemsbok"
 msgstr "Орикс"
 
-#: apc/config/animal_names.json:141
+#: apc/config/animal_names.json:144
 msgid "Goldeneye"
 msgstr "Гоголь"
 
-#: apc/config/animal_names.json:144
-msgid "Gray Fox"
-msgstr "Серая лисица"
-
 #: apc/config/animal_names.json:147
-msgid "Gray Wolf"
-msgstr "Серый волк"
+msgid "Gray Fox"
+msgstr "Серая Лисица"
 
 #: apc/config/animal_names.json:150
-msgid "Greater Grison"
-msgstr "Большой Граубюнден"
+msgid "Gray Wolf"
+msgstr "Серый Волк"
 
 #: apc/config/animal_names.json:153
-msgid "Gredos Ibex"
-msgstr "Гредосский г. козел"
+msgid "Greater Grison"
+msgstr "Гризон"
 
 #: apc/config/animal_names.json:156
-msgid "Green Winged Teal"
-msgstr "Зеленый крылатый чирет"
+msgid "Gredos Ibex"
+msgstr "Гредосский Горный Козел"
 
 #: apc/config/animal_names.json:159
-msgid "Greylag Goose"
-msgstr "Серый гусь"
+msgid "Green-Winged Teal"
+msgstr "Зеленокрылый Чирок"
 
 #: apc/config/animal_names.json:162
-msgid "Grizzly Bear"
-msgstr "Медведь гризли"
+msgid "Greylag Goose"
+msgstr "Серый Гусь"
 
 #: apc/config/animal_names.json:165
+msgid "Grizzly Bear"
+msgstr "Медведь Гризли"
+
+#: apc/config/animal_names.json:168
 msgid "Harlequin Duck"
 msgstr "Каменушка"
 
-#: apc/config/animal_names.json:168
+#: apc/config/animal_names.json:171
 msgid "Hazel Grouse"
 msgstr "Рябчик"
 
-#: apc/config/animal_names.json:171
-msgid "Hog Deer"
-msgstr "Свинья Олень"
-
 #: apc/config/animal_names.json:174
-msgid "Iberian Mouflon"
-msgstr "Иберийский муфлон"
+msgid "Hog Deer"
+msgstr "Свиной Олень"
 
 #: apc/config/animal_names.json:177
-msgid "Iberian Wolf"
-msgstr "Иберийский волк"
+msgid "Iberian Mouflon"
+msgstr "Пиренейский Муфлон"
 
 #: apc/config/animal_names.json:180
-msgid "White-tailed Jackrabbit"
-msgstr "Белый хвост Джекраббит"
+msgid "Iberian Wolf"
+msgstr "Пиренейский Волк"
 
 #: apc/config/animal_names.json:183
+msgid "White-Tailed Jackrabbit"
+msgstr "Белохвостый Заяц"
+
+#: apc/config/animal_names.json:186
 msgid "Jaguar"
 msgstr "Ягуар"
 
-#: apc/config/animal_names.json:186
-msgid "Javan Rusa"
-msgstr "Джаван Руса"
-
 #: apc/config/animal_names.json:189
+msgid "Javan Rusa"
+msgstr "Гривистый Замбар"
+
+#: apc/config/animal_names.json:192
 msgid "Lesser Kudu"
 msgstr "Малый Куду"
 
-#: apc/config/animal_names.json:192
+#: apc/config/animal_names.json:195
 msgid "Lion"
 msgstr "Лев"
 
-#: apc/config/animal_names.json:195
-msgid "Magpie Goose"
-msgstr "Сорока Гусь"
-
 #: apc/config/animal_names.json:198
+msgid "Magpie Goose"
+msgstr "Полулапчатый Гусь"
+
+#: apc/config/animal_names.json:201
 msgid "Mallard"
 msgstr "Кряква"
 
-#: apc/config/animal_names.json:201
-msgid "Manitoban Elk"
-msgstr "Манитобан Элк"
-
 #: apc/config/animal_names.json:204
-msgid "Mexican Bobcat"
-msgstr "Мексиканская рысь"
+msgid "Manitoban Elk"
+msgstr "Манитобский Вапити"
 
 #: apc/config/animal_names.json:207
+msgid "Mexican Bobcat"
+msgstr "Мексиканская Рысь"
+
+#: apc/config/animal_names.json:210
 msgid "Moose"
 msgstr "Лось"
 
-#: apc/config/animal_names.json:210
-msgid "Mountain Goat"
-msgstr "Снежная коза"
-
 #: apc/config/animal_names.json:213
-msgid "Mountain Hare"
-msgstr "Заяц-беляк"
+msgid "Mountain Goat"
+msgstr "Снежная Коза"
 
 #: apc/config/animal_names.json:216
+msgid "Mountain Hare"
+msgstr "Заяц-Беляк"
+
+#: apc/config/animal_names.json:219
 msgid "Mountain Lion"
 msgstr "Пума"
 
-#: apc/config/animal_names.json:219
-msgid "Mule Deer"
-msgstr "Колумбийский олень"
-
 #: apc/config/animal_names.json:222
+msgid "Mule Deer"
+msgstr "Чернохвостый Олень"
+
+#: apc/config/animal_names.json:225
 msgid "Nilgai"
 msgstr "Нильгау"
 
-#: apc/config/animal_names.json:225
-msgid "North American Beaver"
-msgstr "Североамериканский бобр"
-
 #: apc/config/animal_names.json:228
-msgid "Bobwhite Quail"
-msgstr "Bobwhite Quail"
+msgid "North American Beaver"
+msgstr "Канадский Бобр"
 
 #: apc/config/animal_names.json:231
-msgid "Northern Pintail"
-msgstr "Северный пинтах"
+msgid "Bobwhite Quail"
+msgstr "Виргинская Куропатка"
 
 #: apc/config/animal_names.json:234
-msgid "Northern Red Muntjac"
-msgstr "Северный красный мунтжак"
+msgid "Northern Pintail"
+msgstr "Шилохвость"
 
 #: apc/config/animal_names.json:237
+msgid "Northern Red Muntjac"
+msgstr "Северный Красный Мунтжак"
+
+#: apc/config/animal_names.json:240
 msgid "Ocelot"
 msgstr "Оцелот"
 
-#: apc/config/animal_names.json:240
-msgid "Ring-Necked Pheasant"
-msgstr "Фазан с кольцами"
-
 #: apc/config/animal_names.json:243
-msgid "Plains Bison"
-msgstr "Степной бизон"
+msgid "Père David's Deer"
+msgstr "Олень Давида"
 
 #: apc/config/animal_names.json:246
-msgid "Pronghorn"
-msgstr "Пронхорн"
+msgid "Ring-Necked Pheasant"
+msgstr "Ожереловый Фазан"
 
 #: apc/config/animal_names.json:249
+msgid "Plains Bison"
+msgstr "Степной Бизон"
+
+#: apc/config/animal_names.json:252
+msgid "Pronghorn"
+msgstr "Вилорог"
+
+#: apc/config/animal_names.json:255
 msgid "Puma"
 msgstr "Пума"
 
-#: apc/config/animal_names.json:252
-msgid "Common Raccoon"
-msgstr "Обычный енот"
-
-#: apc/config/animal_names.json:255
-msgid "Raccoon Dog"
-msgstr "Енотовидная собака"
-
 #: apc/config/animal_names.json:258
-msgid "Red Deer"
-msgstr "Благородный олень"
+msgid "Common Raccoon"
+msgstr "Енот-Полоскун"
 
 #: apc/config/animal_names.json:261
-msgid "Red Fox"
-msgstr "Рыжая лисица"
+msgid "Raccoon Dog"
+msgstr "Енотовидная Собака"
 
 #: apc/config/animal_names.json:264
-msgid "Red Grouse"
-msgstr "Красный тетерев"
+msgid "Red Deer"
+msgstr "Благородный Олень"
 
 #: apc/config/animal_names.json:267
-msgid "Reindeer"
-msgstr "Северный олень"
+msgid "Red Fox"
+msgstr "Лисица"
 
 #: apc/config/animal_names.json:270
+msgid "Red Grouse"
+msgstr "Шотландская Куропатка"
+
+#: apc/config/animal_names.json:273
+msgid "Mountain Reindeer"
+msgstr "Горный Северный Олень"
+
+#: apc/config/animal_names.json:276
 msgid "Rio Grande Turkey"
 msgstr "Индейка Рио-Гранде"
 
-#: apc/config/animal_names.json:273
-msgid "Rock Ptarmigan"
-msgstr "Тундряная куропатка"
-
-#: apc/config/animal_names.json:276
-msgid "Rocky Mountain Elk"
-msgstr "Скалистые горы лосей"
-
 #: apc/config/animal_names.json:279
+msgid "Rock Ptarmigan"
+msgstr "Тундряная Куропатка"
+
+#: apc/config/animal_names.json:282
+msgid "Rocky Mountain Elk"
+msgstr "Вапити Скалистых Гор"
+
+#: apc/config/animal_names.json:285
 msgid "Roe Deer"
 msgstr "Косуля"
 
-#: apc/config/animal_names.json:282
+#: apc/config/animal_names.json:288
 msgid "Ronda Ibex"
-msgstr "Рондийский г. козел"
+msgstr "Рондийский Горный Козел"
 
-#: apc/config/animal_names.json:285
+#: apc/config/animal_names.json:291
 msgid "Roosevelt Elk"
 msgstr "Олень Рузвельта"
 
-#: apc/config/animal_names.json:288
-msgid "Saltwater Crocodile"
-msgstr "Морской крокодил"
-
-#: apc/config/animal_names.json:291
-msgid "Sambar"
-msgstr "Самбар"
-
 #: apc/config/animal_names.json:294
-msgid "Scrub Hare"
-msgstr "Кустарниковый заяц"
+msgid "Saltwater Crocodile"
+msgstr "Гребнистый Крокодил"
 
 #: apc/config/animal_names.json:297
-msgid "Siberian Musk Deer"
-msgstr "Сибирская кабарга"
+msgid "Sambar"
+msgstr "Индийский Замбар"
 
 #: apc/config/animal_names.json:300
-msgid "Side-Striped Jackal"
-msgstr "Шакал с боковой полосой"
+msgid "Scimitar-Horned Oryx"
+msgstr "Сахарский Орикс"
 
 #: apc/config/animal_names.json:303
-msgid "Sika Deer"
-msgstr "Пятнистый олень"
+msgid "Scrub Hare"
+msgstr "Кустарниковый Заяц"
 
 #: apc/config/animal_names.json:306
-msgid "Snow Goose"
-msgstr "Снежный гусь"
+msgid "Siberian Musk Deer"
+msgstr "Сибирская Кабарга"
 
 #: apc/config/animal_names.json:309
-msgid "Snow Leopard"
-msgstr "Снежный барс"
+msgid "Side-Striped Jackal"
+msgstr "Полосатый Шакал"
 
 #: apc/config/animal_names.json:312
-msgid "South American Tapir"
-msgstr "Южноамериканский тапир"
+msgid "Sika Deer"
+msgstr "Пятнистый Олень"
 
 #: apc/config/animal_names.json:315
-msgid "Southeastern Spanish Ibex"
-msgstr "Юго -восточный испанский Ibex"
+msgid "Snow Goose"
+msgstr "Белый Гусь"
 
 #: apc/config/animal_names.json:318
-msgid "Spectacled Bear"
-msgstr "Очковый медведь"
+msgid "Snow Leopard"
+msgstr "Снежный Барс"
 
 #: apc/config/animal_names.json:321
+msgid "South American Tapir"
+msgstr "Равнинный Тапир"
+
+#: apc/config/animal_names.json:324
+msgid "Southeastern Spanish Ibex"
+msgstr "Юго-Восточный Горный Козел"
+
+#: apc/config/animal_names.json:327
+msgid "Spectacled Bear"
+msgstr "Очковый Медведь"
+
+#: apc/config/animal_names.json:330
 msgid "Springbok"
 msgstr "Спрингбок"
 
-#: apc/config/animal_names.json:324
-msgid "Stubble Quail"
-msgstr "Стерневой перепел"
-
-#: apc/config/animal_names.json:327
-msgid "Tahr"
-msgstr "Тар"
-
-#: apc/config/animal_names.json:330
-msgid "Taruca"
-msgstr "Тарука"
-
 #: apc/config/animal_names.json:333
-msgid "Tibetan Fox"
-msgstr "Тибетская лиса"
+msgid "Stubble Quail"
+msgstr "Австралийский Перепел"
 
 #: apc/config/animal_names.json:336
-msgid "Tufted Duck"
-msgstr "Хохлатая чернеть"
+msgid "Himalayan Tahr"
+msgstr "Гималайский Тар"
 
 #: apc/config/animal_names.json:339
-msgid "Tundra Bean Goose"
-msgstr "Тундровый гуменник"
+msgid "Taruca"
+msgstr "Перуанский Олень"
 
 #: apc/config/animal_names.json:342
-msgid "Vicuna"
-msgstr "Викунья"
+msgid "Tibetan Fox"
+msgstr "Тибетская Лиса"
 
 #: apc/config/animal_names.json:345
+msgid "Tufted Duck"
+msgstr "Хохлатая Чернеть"
+
+#: apc/config/animal_names.json:348
+msgid "Tundra Bean Goose"
+msgstr "Тундровый Гуменник"
+
+#: apc/config/animal_names.json:351
+msgid "Vicuña"
+msgstr "Викунья"
+
+#: apc/config/animal_names.json:354
 msgid "Warthog"
 msgstr "Бородавочник"
 
-#: apc/config/animal_names.json:348
+#: apc/config/animal_names.json:357
 msgid "Water Buffalo"
-msgstr "Азиатский буйвол"
+msgstr "Азиатский Буйвол"
 
-#: apc/config/animal_names.json:351
+#: apc/config/animal_names.json:360
 msgid "Western Capercaillie"
 msgstr "Глухарь"
 
-#: apc/config/animal_names.json:354
+#: apc/config/animal_names.json:363
 msgid "Western Mountain Coati"
-msgstr "Западная гора Коати"
+msgstr "Горная Носуха"
 
-#: apc/config/animal_names.json:357
+#: apc/config/animal_names.json:366
 msgid "Whitetail Deer"
-msgstr "Белохвостый олень"
+msgstr "Белохвостый Олень"
 
-#: apc/config/animal_names.json:360
+#: apc/config/animal_names.json:369
 msgid "Wild Boar"
 msgstr "Кабан"
 
-#: apc/config/animal_names.json:363
+#: apc/config/animal_names.json:372
 msgid "Wild Haggis"
 msgstr "Дикий Хаггис"
 
-#: apc/config/animal_names.json:366
-msgid "Wild Hog"
-msgstr "Дикая свинья"
-
-#: apc/config/animal_names.json:369
-msgid "Merriam Turkey"
-msgstr "Мерриам Турция"
-
-#: apc/config/animal_names.json:372
-msgid "Wild Yak"
-msgstr "Дикий Як"
-
 #: apc/config/animal_names.json:375
-msgid "Willow Ptarmigan"
-msgstr "Белая куропатка"
+msgid "Wild Hog"
+msgstr "Дикая Свинья"
 
 #: apc/config/animal_names.json:378
-msgid "Wood Bison"
-msgstr "Деревянный бизон"
+msgid "Merriam Turkey"
+msgstr "Индейка Мерриама"
 
 #: apc/config/animal_names.json:381
-msgid "Wood Duck"
-msgstr "Деревянная утка"
+msgid "Wild Yak"
+msgstr "Як"
 
 #: apc/config/animal_names.json:384
-msgid "Woodland Caribou"
-msgstr "Вудленд Карибу"
+msgid "Willow Ptarmigan"
+msgstr "Белая Куропатка"
 
 #: apc/config/animal_names.json:387
+msgid "Wood Bison"
+msgstr "Лесной Бизон"
+
+#: apc/config/animal_names.json:390
+msgid "Wood Duck"
+msgstr "Каролинская Утка"
+
+#: apc/config/animal_names.json:393
+msgid "Woodland Caribou"
+msgstr "Лесной Карибу"
+
+#: apc/config/animal_names.json:396
 msgid "Woolly Hare"
-msgstr "Шерстистый заяц"
+msgstr "Курчавый Заяц"
 
 #: apc/config/fur_names.json:3
 msgid "Abundant Markings"
-msgstr "Обильная маркировка"
+msgstr "С Большой Отметиной"
 
 #: apc/config/fur_names.json:6
 msgid "Acromelanistic"
@@ -1195,950 +1196,1050 @@ msgstr "Акромеланистический"
 msgid "Albino"
 msgstr "Альбинос"
 
-#: apc/config/fur_names.json:12
+#: apc/config/fur_names.json:12 apc/config/fur_names.json:15
+#: apc/config/fur_names.json:195
 msgid "Albino 2"
 msgstr "Альбинос 2"
 
-#: apc/config/fur_names.json:15
-msgid "Albino - Boss"
-msgstr "Альбино - босс"
-
-#: apc/config/fur_names.json:18 apc/config/fur_names.json:681
+#: apc/config/fur_names.json:18 apc/config/fur_names.json:759
 msgid "Bald Calico"
-msgstr "Лысый ситцевый"
+msgstr "Лысый Калико"
 
-#: apc/config/fur_names.json:21 apc/config/fur_names.json:678
+#: apc/config/fur_names.json:21 apc/config/fur_names.json:756
 msgid "Bald Spotted"
-msgstr "Лысый Пятнистый"
+msgstr "Лысый В Крапинку"
 
 #: apc/config/fur_names.json:24
 msgid "Fabled Battlethorn"
-msgstr "Легендарный боевой шип"
+msgstr "Легендарный, «Шип Войны»"
 
 #: apc/config/fur_names.json:27
 msgid "Beige"
 msgstr "Бежевый"
 
 #: apc/config/fur_names.json:30
+msgid "Belted Brown"
+msgstr "Бурый С Полосой"
+
+#: apc/config/fur_names.json:33
 msgid "Bicolor"
 msgstr "Двухцветный"
 
-#: apc/config/fur_names.json:33
-msgid "Black"
-msgstr "Черный"
-
 #: apc/config/fur_names.json:36
-msgid "Black Brown"
-msgstr "Чёрно-коричневый"
+msgid "Black"
+msgstr "Чёрный"
 
 #: apc/config/fur_names.json:39
-msgid "Black Brown 2"
-msgstr "Черный коричневый 2"
+msgid "Black And White"
+msgstr "Черно-Белый"
 
 #: apc/config/fur_names.json:42
-msgid "Black Spots"
-msgstr "Черные пятна"
+msgid "Black Brown"
+msgstr "Черно-Коричневый"
 
 #: apc/config/fur_names.json:45
-msgid "Black Spots 2"
-msgstr "Черные пятна 2"
+msgid "Black Brown 2"
+msgstr "Черно-Коричневый 2"
 
 #: apc/config/fur_names.json:48
-msgid "Black White"
-msgstr "Чёрно-белый"
+msgid "Black Spots"
+msgstr "Черные Пятна"
 
 #: apc/config/fur_names.json:51
-msgid "Blackgold"
-msgstr "Чёрный с золотом"
+msgid "Black Spots 2"
+msgstr "Черные Пятна 2"
 
 #: apc/config/fur_names.json:54
+msgid "Black White"
+msgstr "Черно-Белый"
+
+#: apc/config/fur_names.json:57
+msgid "Black Gold"
+msgstr "Черное Золото"
+
+#: apc/config/fur_names.json:60
 msgid "Blonde"
 msgstr "Светлый"
 
-#: apc/config/fur_names.json:57
-msgid "Blondfaced"
-msgstr "блондинка"
+#: apc/config/fur_names.json:63
+msgid "Blond Faced"
+msgstr "Светломордый"
 
-#: apc/config/fur_names.json:60
+#: apc/config/fur_names.json:66
 msgid "Blue"
 msgstr "Голубой"
 
-#: apc/config/fur_names.json:63
-msgid "Blue Grey"
-msgstr "Серо-голубой"
-
-#: apc/config/fur_names.json:66
-msgid "Blue Morph"
-msgstr "Синий морф"
-
 #: apc/config/fur_names.json:69
-msgid "Bold"
-msgstr "Смелый"
+msgid "Blue Gray"
+msgstr "Серо-Голубой"
 
 #: apc/config/fur_names.json:72
-msgid "Bright"
-msgstr "Светлый"
+msgid "Blue Morph"
+msgstr "Голубой (Морфа)"
+
+#: apc/config/fur_names.json:75
+msgid "Bold"
+msgstr "Яркие Пятна"
 
 #: apc/config/fur_names.json:78
+msgid "Bright"
+msgstr "Свет"
+
+#: apc/config/fur_names.json:81
+msgid "Brindle"
+msgstr "Тигровый"
+
+#: apc/config/fur_names.json:84
+msgid "Brindle Piebald"
+msgstr "Тигрово-Пегий"
+
+#: apc/config/fur_names.json:90
 msgid "Brown"
 msgstr "Бурый"
 
-#: apc/config/fur_names.json:81
-msgid "Brown 2"
-msgstr "Коричневый 2"
-
-#: apc/config/fur_names.json:84
-msgid "Brown 3"
-msgstr "Браун 3"
-
-#: apc/config/fur_names.json:87
-msgid "Brown Grey"
-msgstr "Коричневый Серый"
-
-#: apc/config/fur_names.json:90
-msgid "Brown Hybrid"
-msgstr "Коричневый"
-
 #: apc/config/fur_names.json:93
-msgid "Brown Hybrid 2"
-msgstr "Коричневый гибрид 2"
+msgid "Brown 2"
+msgstr "Бурый 2"
 
 #: apc/config/fur_names.json:96
-msgid "Brown Maned"
-msgstr "Коричневый Мэн"
+msgid "Brown 3"
+msgstr "Бурый 3"
 
 #: apc/config/fur_names.json:99
+msgid "Brown Grey"
+msgstr "Серо-Коричневый"
+
+#: apc/config/fur_names.json:102
+msgid "Brown Hybrid"
+msgstr "Коричневая"
+
+#: apc/config/fur_names.json:105
+msgid "Brown Hybrid 2"
+msgstr "Коричневая 2"
+
+#: apc/config/fur_names.json:108
+msgid "Brown Maned"
+msgstr "Бурогривый"
+
+#: apc/config/fur_names.json:111
 msgid "Buff"
 msgstr "Бежевый"
 
-#: apc/config/fur_names.json:102
-msgid "Caramel"
-msgstr "карамель"
+#: apc/config/fur_names.json:114
+msgid "Calico"
+msgstr "Калико"
 
-#: apc/config/fur_names.json:105
+#: apc/config/fur_names.json:117
+msgid "Caramel"
+msgstr "Рыжий"
+
+#: apc/config/fur_names.json:120
 msgid "Chestnut"
 msgstr "Каштановый"
 
-#: apc/config/fur_names.json:108
+#: apc/config/fur_names.json:123
 msgid "Chocolate"
-msgstr "Шоколад"
+msgstr "Коричневый"
 
-#: apc/config/fur_names.json:111
+#: apc/config/fur_names.json:126
 msgid "Cinnamon"
 msgstr "Коричный"
 
-#: apc/config/fur_names.json:114
+#: apc/config/fur_names.json:129
 msgid "Fabled Cirrus"
-msgstr "Легендарный перистый"
+msgstr "Легендарный, «Перистые Облака»"
 
-#: apc/config/fur_names.json:117
+#: apc/config/fur_names.json:132
 msgid "Cream"
 msgstr "Песочный"
 
-#: apc/config/fur_names.json:120 apc/config/fur_names.json:684
+#: apc/config/fur_names.json:135 apc/config/fur_names.json:762
 msgid "Crested Blond"
-msgstr "Хохлатый блондин"
+msgstr "Хохлатый Светлый"
 
-#: apc/config/fur_names.json:123 apc/config/fur_names.json:687
+#: apc/config/fur_names.json:138 apc/config/fur_names.json:765
 msgid "Crested Brown"
-msgstr "Хохлатый Браун"
+msgstr "Хохлатый Бурый"
 
-#: apc/config/fur_names.json:126
+#: apc/config/fur_names.json:141
 msgid "Crowned"
 msgstr "Увенчанный"
 
-#: apc/config/fur_names.json:129
+#: apc/config/fur_names.json:144
 msgid "Dark"
 msgstr "Темный"
 
-#: apc/config/fur_names.json:132
+#: apc/config/fur_names.json:147
 msgid "Dark 2"
 msgstr "Темный 2"
 
-#: apc/config/fur_names.json:135
-msgid "Dark Brown"
-msgstr "Тёмно-коричневый"
-
-#: apc/config/fur_names.json:138
-msgid "Dark Brown 2"
-msgstr "Темно -коричневый 2"
-
-#: apc/config/fur_names.json:141
-msgid "Dark Green"
-msgstr "Тёмно-зелёный"
-
-#: apc/config/fur_names.json:144
-msgid "Dark Green 2"
-msgstr "Темно-зеленый 2"
-
-#: apc/config/fur_names.json:147
-msgid "Dark Grey"
-msgstr "Тёмно-серый"
-
 #: apc/config/fur_names.json:150
-msgid "Dark Red"
-msgstr "Тёмно-красный"
+msgid "Dark Brown"
+msgstr "Темно-Коричневый"
 
 #: apc/config/fur_names.json:153
-msgid "Dark Red Brown"
-msgstr "Темно-красно-коричневый"
+msgid "Dark Brown 2"
+msgstr "Темно-Коричневый 2"
 
 #: apc/config/fur_names.json:156
-msgid "Fabled Dawnbreak"
-msgstr "Легендарный рассвет"
+msgid "Dark Green"
+msgstr "Темно-Зеленый"
 
 #: apc/config/fur_names.json:159
+msgid "Dark Green 2"
+msgstr "Темно-Зеленый 2"
+
+#: apc/config/fur_names.json:162
+msgid "Dark Grey"
+msgstr "Темно-Серый"
+
+#: apc/config/fur_names.json:165
+msgid "Dark Red"
+msgstr "Темно-Красный"
+
+#: apc/config/fur_names.json:168
+msgid "Dark Red Brown"
+msgstr "Темный Красно-Коричневый"
+
+#: apc/config/fur_names.json:171
+msgid "Fabled Dawnbreak"
+msgstr "Легендарный, «Рассвет»"
+
+#: apc/config/fur_names.json:174
 msgid "Dilute"
 msgstr "Выцветший"
 
-#: apc/config/fur_names.json:162
+#: apc/config/fur_names.json:177
 msgid "Dilute Silver"
-msgstr "Разбавлять серебро"
+msgstr "Выцветший Серебристый"
 
-#: apc/config/fur_names.json:165
+#: apc/config/fur_names.json:180
 msgid "Dusky"
 msgstr "Темный"
 
-#: apc/config/fur_names.json:168
+#: apc/config/fur_names.json:183
 msgid "Dusky Gradient"
-msgstr "Градиент темного цвета"
+msgstr "Серо-Бурая"
 
-#: apc/config/fur_names.json:171
+#: apc/config/fur_names.json:186
 msgid "Eclipse"
 msgstr "Летний"
 
-#: apc/config/fur_names.json:174
-msgid "Fabled Eclipse"
-msgstr "Легендарное затмение"
-
-#: apc/config/fur_names.json:177
-msgid "Eggwhite"
-msgstr "Белоснежный"
-
-#: apc/config/fur_names.json:180
-msgid "Erythristic"
-msgstr "Эритристический"
-
-#: apc/config/fur_names.json:183
-msgid "Erythristic Chocolate"
-msgstr "Эритристический шоколад"
-
-#: apc/config/fur_names.json:186
-msgid "Erythristic Golden"
-msgstr "Эритристическое золотое"
-
 #: apc/config/fur_names.json:189
-msgid "Erythristic Isabelline"
-msgstr "Эритрист Изабеллин"
+msgid "Fabled Eclipse"
+msgstr "Легендарный, «Затмение»"
 
 #: apc/config/fur_names.json:192
-msgid "Erythristic Red"
-msgstr "Эритристический красный"
-
-#: apc/config/fur_names.json:195
-msgid "Fantasma"
-msgstr "Фантаста"
+msgid "Egg White"
+msgstr "Белоснежный"
 
 #: apc/config/fur_names.json:198
-msgid "Fine"
-msgstr "Отлично"
+msgid "Erythristic"
+msgstr "Эритричный"
 
 #: apc/config/fur_names.json:201
-msgid "Fabled Frostbite"
-msgstr "Легендарное обморожение"
+msgid "Erythristic Chocolate"
+msgstr "Эритричный Коричневый"
 
-#: apc/config/fur_names.json:204 apc/config/fur_names.json:690
-msgid "Furry Charred Cinnamon"
-msgstr "Пушистая обугленная корица"
+#: apc/config/fur_names.json:204
+msgid "Erythristic Golden"
+msgstr "Эритричный Золотистый"
 
-#: apc/config/fur_names.json:207 apc/config/fur_names.json:693
-msgid "Furry Tawny"
-msgstr "Пушистый Тони"
+#: apc/config/fur_names.json:207
+msgid "Erythristic Isabelline"
+msgstr "Эритрический Изабеллин"
 
 #: apc/config/fur_names.json:210
+msgid "Erythristic Red"
+msgstr "Эритрический Бурый"
+
+#: apc/config/fur_names.json:213
+msgid "Fantasma"
+msgstr "Призрак"
+
+#: apc/config/fur_names.json:216
+msgid "Fiery Feral Goat"
+msgstr "Дикая Коза, «Пламя»"
+
+#: apc/config/fur_names.json:219
+msgid "Fiery Tahr"
+msgstr "Тар, «Пламя»"
+
+#: apc/config/fur_names.json:222
+msgid "Fine"
+msgstr "Бледные Пятна"
+
+#: apc/config/fur_names.json:225
+msgid "Fabled Frostbite"
+msgstr "Легендарный Морозный"
+
+#: apc/config/fur_names.json:228 apc/config/fur_names.json:768
+msgid "Furry Charred Cinnamon"
+msgstr "Мохнатый, «Обожженная Корица»"
+
+#: apc/config/fur_names.json:231 apc/config/fur_names.json:771
+msgid "Furry Tawny"
+msgstr "Мохнатый Песочный"
+
+#: apc/config/fur_names.json:234
 msgid "Ghost"
 msgstr "Призрак"
 
-#: apc/config/fur_names.json:213
-msgid "Fabled Giltdusk"
-msgstr "Легендарный позолоченный сумрак"
-
-#: apc/config/fur_names.json:216
-msgid "Ginger"
-msgstr "Имбирь"
-
-#: apc/config/fur_names.json:219
-msgid "Gingersplit"
-msgstr "Gingersplit"
-
-#: apc/config/fur_names.json:222
-msgid "Glasses Markings"
-msgstr "Маркировка очков"
-
-#: apc/config/fur_names.json:228
-msgid "Fabled Gravehide"
-msgstr "Легендарная могильная шкура"
-
-#: apc/config/fur_names.json:231
-msgid "Grey Brown"
-msgstr "Серо-коричневый"
-
-#: apc/config/fur_names.json:234
-msgid "Fabled Chestnut"
-msgstr "Лег. каштановый"
-
 #: apc/config/fur_names.json:237
-msgid "Fabled Cream"
-msgstr "Лег. песочный"
+msgid "Fabled Giltdusk"
+msgstr "Легендарный, «Золотистые Сумерки»"
 
 #: apc/config/fur_names.json:240
-msgid "Fabled Glacier"
-msgstr "Лег. с подпал."
+msgid "Ginger"
+msgstr "Рыжий"
 
 #: apc/config/fur_names.json:243
-msgid "Fabled Glacier 2"
-msgstr "Легендарный ледник 2"
+msgid "Ginger Split"
+msgstr "Полурыжий"
 
 #: apc/config/fur_names.json:246
-msgid "Fabled Spirit"
-msgstr "Лег. выгоревший"
-
-#: apc/config/fur_names.json:249 apc/config/fur_names.json:279
-#: apc/config/fur_names.json:327
-msgid "Fabled Spotted"
-msgstr "Лег. в крапинку"
+msgid "Glasses Markings"
+msgstr "С Отметиной «Очки»"
 
 #: apc/config/fur_names.json:252
-msgid "Fabled Silver"
-msgstr "Легендарное серебро"
+msgid "Golden"
+msgstr "Золотистый"
 
-#: apc/config/fur_names.json:255 apc/config/fur_names.json:378
-msgid "Fabled Piebald"
-msgstr "Легендарный Piebald"
+#: apc/config/fur_names.json:255
+msgid "Fabled Gravehide"
+msgstr "Легендарный Могильный"
 
 #: apc/config/fur_names.json:258
-msgid "Fabled Hooded"
-msgstr "Сказочный капюшон"
+msgid "Grey Brown"
+msgstr "Серо-Коричневый"
 
 #: apc/config/fur_names.json:261
+msgid "Fabled Chestnut"
+msgstr "Легендарный Каштановый"
+
+#: apc/config/fur_names.json:264
+msgid "Fabled Cream"
+msgstr "Легендарный Песочный"
+
+#: apc/config/fur_names.json:267
+msgid "Fabled Glacier"
+msgstr "Легендарный С Подпалинами"
+
+#: apc/config/fur_names.json:270
+msgid "Fabled Glacier 2"
+msgstr "Легендарный С Подпалинами 2"
+
+#: apc/config/fur_names.json:273
+msgid "Fabled Spirit"
+msgstr "Легендарный Выгоревший"
+
+#: apc/config/fur_names.json:276 apc/config/fur_names.json:354
+msgid "Fabled Spotted"
+msgstr "Легендарный В Крапинку"
+
+#: apc/config/fur_names.json:279
+msgid "Fabled Silver"
+msgstr "Легендарный Серебряный"
+
+#: apc/config/fur_names.json:282
+msgid "Fabled Painted"
+msgstr "Легендарный Пятнистый"
+
+#: apc/config/fur_names.json:285
+msgid "Fabled Hooded"
+msgstr "Легендарный С Подпалинами"
+
+#: apc/config/fur_names.json:288
 msgid "Fabled Golden"
 msgstr "Легендарный Золотой"
 
-#: apc/config/fur_names.json:264
-msgid "Fabled Mocha"
-msgstr "Легендарный Мокко"
-
-#: apc/config/fur_names.json:267
-msgid "Fabled Spruce"
-msgstr "Лег. еловый"
-
-#: apc/config/fur_names.json:270
-msgid "Fabled Two Tone"
-msgstr "Лег. двухцветный"
-
-#: apc/config/fur_names.json:273
-msgid "Fabled Birch"
-msgstr "Лег. березовый"
-
-#: apc/config/fur_names.json:276
-msgid "Fabled Ashen"
-msgstr "Лег. пепельный"
-
-#: apc/config/fur_names.json:282
-msgid "Fabled Oak"
-msgstr "Лег. дубовый"
-
-#: apc/config/fur_names.json:285
-msgid "Fabled Dripple Drizzle"
-msgstr "Легендарная капля"
-
-#: apc/config/fur_names.json:288
-msgid "Fabled Cobweb Enigma"
-msgstr "Легендарная павикация загадка"
-
 #: apc/config/fur_names.json:291
-msgid "Fabled Dusky Drift"
-msgstr "Легендарный сумерки дрейф"
+msgid "Fabled Mocha"
+msgstr "Легендарный Шоколадный"
 
 #: apc/config/fur_names.json:294
-msgid "Fabled Milky Way"
-msgstr "Легендарный Млечный путь"
+msgid "Fabled Spruce"
+msgstr "Легендарный, «Ель»"
 
 #: apc/config/fur_names.json:297
-msgid "Fabled Petal Puff"
-msgstr "Легендарная лепестка"
+msgid "Fabled Two-Tone"
+msgstr "Легендарный Двухцветный"
 
 #: apc/config/fur_names.json:300
-msgid "Fabled Cinnamon Stripes"
-msgstr "Легендарные корицы"
+msgid "Fabled Birch"
+msgstr "Легендарный, «Береза»"
 
 #: apc/config/fur_names.json:303
-msgid "Fabled Citrine"
-msgstr "Легендарный цитрин"
+msgid "Fabled Ashen"
+msgstr "Легендарный, «Ясень»"
 
 #: apc/config/fur_names.json:306
-msgid "Fabled Emerald"
-msgstr "Легендарный Изумруд"
+msgid "Fabled Speckled"
+msgstr "Легендарный Пестрый"
 
 #: apc/config/fur_names.json:309
-msgid "Fabled Garnet"
-msgstr "Легендарный гранат"
+msgid "Fabled Oak"
+msgstr "Легендарный, «Дуб»"
 
 #: apc/config/fur_names.json:312
-msgid "Fabled Morganite"
-msgstr "Легендарный Морганит"
+msgid "Fabled Dripple Drizzle"
+msgstr "Легендарный, «Изморось»"
 
 #: apc/config/fur_names.json:315
-msgid "Fabled Obsidian"
-msgstr "Легендарный обсидиан"
+msgid "Fabled Cobweb Enigma"
+msgstr "Легендарный, «Таинственная Паутина»"
 
 #: apc/config/fur_names.json:318
-msgid "Fabled Pearl"
-msgstr "Легендарная жемчужина"
+msgid "Fabled Dusky Drift"
+msgstr "Легендарный, «Темное Напыление»"
 
 #: apc/config/fur_names.json:321
-msgid "Fabled Ruby"
-msgstr "Легендарный рубин"
+msgid "Fabled Milky Way"
+msgstr "Легендарный, «Млечный Путь»"
 
 #: apc/config/fur_names.json:324
-msgid "Fabled Sapphire"
-msgstr "Легендарный сапфир"
+msgid "Fabled Petal Puff"
+msgstr "Легендарный, «Облако Лепестков»"
+
+#: apc/config/fur_names.json:327
+msgid "Fabled Cinnamon Stripes"
+msgstr "Легендарный, «Корица»"
 
 #: apc/config/fur_names.json:330
-msgid "Fabled Blood Moon"
-msgstr "Легендарная кровяная луна"
+msgid "Fabled Citrine"
+msgstr "Легендарный Цитриновый"
 
 #: apc/config/fur_names.json:333
-msgid "Fabled Candycane"
-msgstr "Легендарный Candycane"
+msgid "Fabled Emerald"
+msgstr "Легендарный Изумрудный"
 
 #: apc/config/fur_names.json:336
-msgid "Fabled Cherry Blossom"
-msgstr "Легендарный вишневый цвет"
+msgid "Fabled Garnet"
+msgstr "Легендарный Гранатовый"
 
 #: apc/config/fur_names.json:339
-msgid "Fabled Licorice"
-msgstr "Легендарная солодка"
+msgid "Fabled Morganite"
+msgstr "Легендарный Морганитовый"
 
 #: apc/config/fur_names.json:342
-msgid "Fabled Midnight Poppy"
-msgstr "Легендарный полуночный мак"
+msgid "Fabled Obsidian"
+msgstr "Легендарный Обсидиановый"
 
 #: apc/config/fur_names.json:345
-msgid "Fabled Mystic Snowdrop"
-msgstr "Легендарный мистический снежок"
+msgid "Fabled Pearl"
+msgstr "Легендарный Жемчужный"
 
 #: apc/config/fur_names.json:348
-msgid "Fabled Peppermint"
-msgstr "Легендарная мята"
+msgid "Fabled Ruby"
+msgstr "Легендарный Рубиновый"
 
 #: apc/config/fur_names.json:351
-msgid "Fabled Rosebud Frost"
-msgstr "Легендарный розовый мороз"
-
-#: apc/config/fur_names.json:354
-msgid "Fabled Scarlet Nightshade"
-msgstr "Легендарный алый паслен"
+msgid "Fabled Sapphire"
+msgstr "Легендарный Сапфировый"
 
 #: apc/config/fur_names.json:357
-msgid "Fabled Gold"
-msgstr "Легендарное золото"
+msgid "Fabled Blood Moon"
+msgstr "Легендарный, «Кровавая Луна»"
 
 #: apc/config/fur_names.json:360
-msgid "Fabled Grey"
-msgstr "Легендарный серый"
+msgid "Fabled Candy Cane"
+msgstr "Легендарный, «Красно-Белый Леденец»"
 
 #: apc/config/fur_names.json:363
-msgid "Fabled Half"
-msgstr "Легендарная половина"
+msgid "Fabled Cherry Blossom"
+msgstr "Легендарный, «Цветущая Вишня»"
 
 #: apc/config/fur_names.json:366
-msgid "Fabled Latte"
-msgstr "Легендарный латте"
+msgid "Fabled Licorice"
+msgstr "Легендарный, «Лакрица»"
 
 #: apc/config/fur_names.json:369
-msgid "Fabled Scars"
-msgstr "Легендарные шрамы"
+msgid "Fabled Midnight Poppy"
+msgstr "Легендарный, «Полночный Мак»"
 
 #: apc/config/fur_names.json:372
-msgid "Fabled Skull"
-msgstr "Легендарный череп"
+msgid "Fabled Mystic Snowdrop"
+msgstr "Легендарный, «Таинственный Подснежник»"
 
 #: apc/config/fur_names.json:375
-msgid "Fabled Snow"
-msgstr "Сказочный снег"
+msgid "Fabled Peppermint"
+msgstr "Легендарный, «Перечная Мята»"
+
+#: apc/config/fur_names.json:378
+msgid "Fabled Rosebud Frost"
+msgstr "Легендарный, «Морозная Роза»"
 
 #: apc/config/fur_names.json:381
+msgid "Fabled Scarlet Nightshade"
+msgstr "Легендарный, «Красная Белладонна»"
+
+#: apc/config/fur_names.json:384
+msgid "Fabled Caliche"
+msgstr "Легендарный, «Каличе»"
+
+#: apc/config/fur_names.json:387
+msgid "Fabled Haboob"
+msgstr "Легендарный, «Хабуб»"
+
+#: apc/config/fur_names.json:390
+msgid "Fabled Sandweaver"
+msgstr "Легендарный, «Песчаная Буря»"
+
+#: apc/config/fur_names.json:393
+msgid "Fabled Sirocco"
+msgstr "Легендарный, «Сирокко»"
+
+#: apc/config/fur_names.json:396
+msgid "Fabled Thunderstone"
+msgstr "Легендарный, «Громовой Камень»"
+
+#: apc/config/fur_names.json:399
+msgid "Fabled Wadi"
+msgstr "Легендарный, «Вади»"
+
+#: apc/config/fur_names.json:402
+msgid "Fabled Gold"
+msgstr "Легендарный Золотой"
+
+#: apc/config/fur_names.json:405
+msgid "Fabled Gray"
+msgstr "Легендарный Серый"
+
+#: apc/config/fur_names.json:408
+msgid "Fabled Half"
+msgstr "Легендарный Двухцветный"
+
+#: apc/config/fur_names.json:411
+msgid "Fabled Latte"
+msgstr "Легендарный Коричневый С Белым"
+
+#: apc/config/fur_names.json:414
+msgid "Fabled Scars"
+msgstr "Легендарный Со Шрамами"
+
+#: apc/config/fur_names.json:417
+msgid "Fabled Skull"
+msgstr "Легендарный Со Светлым Черепом"
+
+#: apc/config/fur_names.json:420
+msgid "Fabled Snow"
+msgstr "Легендарный Снежный"
+
+#: apc/config/fur_names.json:423
+msgid "Fabled Piebald"
+msgstr "Легендарный Пегий"
+
+#: apc/config/fur_names.json:426
 msgid "Grey"
 msgstr "Серый"
 
-#: apc/config/fur_names.json:384
+#: apc/config/fur_names.json:429
 msgid "Grey 2"
 msgstr "Серый 2"
 
-#: apc/config/fur_names.json:387
+#: apc/config/fur_names.json:432
 msgid "Fabled Hollow"
-msgstr "Легендарная лощина"
+msgstr "Легендарный, «Бездна»"
 
-#: apc/config/fur_names.json:390
+#: apc/config/fur_names.json:435
 msgid "Honeytones"
 msgstr "Медовый"
 
-#: apc/config/fur_names.json:393
+#: apc/config/fur_names.json:438 apc/config/fur_names.json:441
 msgid "Hybrid"
 msgstr "Гибридный"
 
-#: apc/config/fur_names.json:396
-msgid "Hybrid 1"
-msgstr "Гибрид 1"
-
-#: apc/config/fur_names.json:399
+#: apc/config/fur_names.json:444
 msgid "Hybrid 2"
-msgstr "Гибрид 2"
+msgstr "Гибридный 2"
 
-#: apc/config/fur_names.json:402
+#: apc/config/fur_names.json:447
 msgid "Hybrid Blue"
-msgstr "Гибридный-голубой"
+msgstr "Гибридный Голубой"
 
-#: apc/config/fur_names.json:405
+#: apc/config/fur_names.json:450
 msgid "Hybrid Green"
-msgstr "Гибридный-зелёный"
+msgstr "Гибридный Зеленый"
 
-#: apc/config/fur_names.json:408
+#: apc/config/fur_names.json:453
 msgid "Intermediate Morph"
-msgstr "Промежуточный морф"
+msgstr "Полуморфа"
 
-#: apc/config/fur_names.json:411
+#: apc/config/fur_names.json:456
 msgid "Fabled Ivorybark"
-msgstr "Легендарная кора слоновой кости"
+msgstr "Легендарный, «Дерево И Песок»"
 
-#: apc/config/fur_names.json:414
+#: apc/config/fur_names.json:459
 msgid "Jet Black"
-msgstr "Черный как смоль"
+msgstr "Лоснящийся Черный"
 
-#: apc/config/fur_names.json:417
+#: apc/config/fur_names.json:462
 msgid "Jet Brown"
-msgstr "Джет Браун"
+msgstr "Лоснящийся Коричневый"
 
-#: apc/config/fur_names.json:420
+#: apc/config/fur_names.json:465
+msgid "King-Marked Tiger"
+msgstr "Тигр, «Королевская Метка»"
+
+#: apc/config/fur_names.json:468
 msgid "Leucistic"
-msgstr "В крапинку"
+msgstr "В Крапинку"
 
-#: apc/config/fur_names.json:423
+#: apc/config/fur_names.json:471
 msgid "Leucistic 2"
-msgstr "Лейцистик 2"
+msgstr "В Крапинку 2"
 
-#: apc/config/fur_names.json:426
+#: apc/config/fur_names.json:474
 msgid "Leucistic 3"
-msgstr "Лейцист 3"
+msgstr "В Крапинку 3"
 
-#: apc/config/fur_names.json:429
+#: apc/config/fur_names.json:477
 msgid "Leucistic 4"
-msgstr "Лейцист 4"
+msgstr "В Крапинку 4"
 
-#: apc/config/fur_names.json:432
+#: apc/config/fur_names.json:480
 msgid "Leucistic 5"
-msgstr "Лейцист 5"
+msgstr "В Крапинку 5"
 
-#: apc/config/fur_names.json:435
+#: apc/config/fur_names.json:483
 msgid "Light Bronze"
-msgstr "Светло-бронзовый"
+msgstr "Светло-Бронзовый"
 
-#: apc/config/fur_names.json:438
+#: apc/config/fur_names.json:486
 msgid "Light Brown"
-msgstr "Светло-коричневый"
+msgstr "Светло-Коричневый"
 
-#: apc/config/fur_names.json:441
+#: apc/config/fur_names.json:489
 msgid "Light Brown 2"
 msgstr "Светло -коричневый 2"
 
-#: apc/config/fur_names.json:444
+#: apc/config/fur_names.json:492
 msgid "Light Green"
-msgstr "Светло-зелёный"
+msgstr "Светло-Зеленый"
 
-#: apc/config/fur_names.json:447
+#: apc/config/fur_names.json:495
 msgid "Light Grey"
-msgstr "Светло-серый"
+msgstr "Светло-Серый"
 
-#: apc/config/fur_names.json:450
-msgid "Lightbuff"
-msgstr "Светло-бежевый"
+#: apc/config/fur_names.json:498
+msgid "Light Red"
+msgstr "Бело-Рыжий"
 
-#: apc/config/fur_names.json:453
+#: apc/config/fur_names.json:501
+msgid "Light Buff"
+msgstr "Светло-Бежевый"
+
+#: apc/config/fur_names.json:504
 msgid "Light Grey Leucistic"
-msgstr "Светло-серый лейцистический"
+msgstr "Светло-Серая В Крапинку"
 
-#: apc/config/fur_names.json:456
+#: apc/config/fur_names.json:507
+msgid "Mahogany"
+msgstr "Красновато-Бурый"
+
+#: apc/config/fur_names.json:510
 msgid "Maroon"
-msgstr "Бордовый"
+msgstr "Красный"
 
-#: apc/config/fur_names.json:459
+#: apc/config/fur_names.json:513
 msgid "Melanistic"
 msgstr "Меланизм"
 
-#: apc/config/fur_names.json:462
+#: apc/config/fur_names.json:516
 msgid "Melanistic 2"
-msgstr "Меланистический 2"
+msgstr "Меланизм 2"
 
-#: apc/config/fur_names.json:465
+#: apc/config/fur_names.json:519
 msgid "Melanistic Charcoal"
-msgstr "Меланистический уголь"
+msgstr "Угольный Меланистический"
 
-#: apc/config/fur_names.json:468
+#: apc/config/fur_names.json:522
 msgid "Messy Markings"
-msgstr "Грязная маркировка"
+msgstr "С Пятнистой Отметиной"
 
-#: apc/config/fur_names.json:471
+#: apc/config/fur_names.json:525
 msgid "Minimalistic Markings"
-msgstr "Минималистичная маркировка"
+msgstr "С Маленькой Отметиной"
 
-#: apc/config/fur_names.json:474
+#: apc/config/fur_names.json:528
 msgid "Mixed"
 msgstr "Смешанный"
 
-#: apc/config/fur_names.json:477
+#: apc/config/fur_names.json:531
 msgid "Mixed 2"
 msgstr "Смешанный 2"
 
-#: apc/config/fur_names.json:480
+#: apc/config/fur_names.json:534
 msgid "Molting"
 msgstr "Линяющий"
 
-#: apc/config/fur_names.json:483
+#: apc/config/fur_names.json:537
 msgid "Molting 2"
-msgstr "Лишение 2"
+msgstr "Линяющий 2"
 
-#: apc/config/fur_names.json:486
+#: apc/config/fur_names.json:540
 msgid "Mosaic"
-msgstr "Мозаика"
-
-#: apc/config/fur_names.json:489
-msgid "Mottled"
 msgstr "Пятнистый"
 
-#: apc/config/fur_names.json:492
+#: apc/config/fur_names.json:543
+msgid "Mottled"
+msgstr "Крапчатый"
+
+#: apc/config/fur_names.json:546
 msgid "Mottled 2"
-msgstr "Петиновый 2"
+msgstr "Крапчатый 2"
 
-#: apc/config/fur_names.json:495
+#: apc/config/fur_names.json:549
 msgid "No Markings"
-msgstr "Нет маркировки"
+msgstr "Без Отметин"
 
-#: apc/config/fur_names.json:498
+#: apc/config/fur_names.json:552
 msgid "Mocha"
-msgstr "Мокко"
+msgstr "Кофейный"
 
-#: apc/config/fur_names.json:501
+#: apc/config/fur_names.json:555
 msgid "Ochre"
-msgstr "Коричневато-жёлтый"
+msgstr "Коричневато-Желтый"
 
-#: apc/config/fur_names.json:504
+#: apc/config/fur_names.json:558
 msgid "Ogro"
-msgstr "Огро"
+msgstr "Людоед"
 
-#: apc/config/fur_names.json:507
-msgid "Old Scar"
-msgstr "Старый Шрам"
+#: apc/config/fur_names.json:561 apc/config/fur_names.json:606
+msgid "Pseudo-Melanistic 2"
+msgstr "Псевдомеланистический 2"
 
-#: apc/config/fur_names.json:510
+#: apc/config/fur_names.json:564
 msgid "Olive"
 msgstr "Оливка"
 
-#: apc/config/fur_names.json:513
+#: apc/config/fur_names.json:567
 msgid "Orange"
 msgstr "Оранжевый"
 
-#: apc/config/fur_names.json:516
+#: apc/config/fur_names.json:570
 msgid "Pale"
 msgstr "Светлый"
 
-#: apc/config/fur_names.json:519
+#: apc/config/fur_names.json:573
 msgid "Piebald"
-msgstr "Разношёрстный"
+msgstr "Разношерстный"
 
-#: apc/config/fur_names.json:522
+#: apc/config/fur_names.json:576
 msgid "Piebald 2"
-msgstr "Пегий 2"
+msgstr "Разношерстный 2"
 
-#: apc/config/fur_names.json:525
+#: apc/config/fur_names.json:579
 msgid "Piebald 3"
-msgstr "Piebald 3"
+msgstr "Разношерстный 3"
 
-#: apc/config/fur_names.json:528
+#: apc/config/fur_names.json:582
 msgid "Piebald 4"
-msgstr "Piebald 4"
+msgstr "Разношерстный 4"
 
-#: apc/config/fur_names.json:531
+#: apc/config/fur_names.json:585
 msgid "Piebald 5"
-msgstr "Piebald 5"
+msgstr "Разношерстный 5"
 
-#: apc/config/fur_names.json:534
-msgid "Piebald Blonde"
-msgstr "Шибальд Блондинка"
+#: apc/config/fur_names.json:588
+msgid "Blonde Piebald"
+msgstr "Разношёрстный Русый"
 
-#: apc/config/fur_names.json:537
-msgid "Piebald Grey"
-msgstr "Серый разношёрстный"
+#: apc/config/fur_names.json:591
+msgid "Grey Piedbald"
+msgstr "Серый Разношёрстный"
 
-#: apc/config/fur_names.json:540
+#: apc/config/fur_names.json:594
 msgid "Pink"
 msgstr "Розовый"
 
-#: apc/config/fur_names.json:543
+#: apc/config/fur_names.json:597
 msgid "Fabled Porcelain"
-msgstr "Легендарный фарфор"
+msgstr "Легендарный, «Фарфор»"
 
-#: apc/config/fur_names.json:546
+#: apc/config/fur_names.json:600
 msgid "Pristine"
 msgstr "Чистота"
 
-#: apc/config/fur_names.json:549
+#: apc/config/fur_names.json:603
 msgid "Pseudo-Melanistic"
-msgstr "Псевдомеланистичный"
+msgstr "Псевдомеланистический"
 
-#: apc/config/fur_names.json:552
-msgid "Pseudo-Melanistic 2"
-msgstr "Псевдомеланистичный 2"
-
-#: apc/config/fur_names.json:555
+#: apc/config/fur_names.json:609
 msgid "Pseudo-Melanistic White"
-msgstr "Псевдомеланистичный белый"
+msgstr "Белый Псевдомеланистический"
 
-#: apc/config/fur_names.json:558
+#: apc/config/fur_names.json:612
 msgid "Pseudo-Melanistic White 2"
-msgstr "Псевдомеланистичный белый 2"
+msgstr "Белый Псевдомеланистический 2"
 
-#: apc/config/fur_names.json:561
+#: apc/config/fur_names.json:615
 msgid "Purple Grey"
-msgstr "Фиолетовый Серый"
+msgstr "Фиолетово-Серый"
 
-#: apc/config/fur_names.json:564
+#: apc/config/fur_names.json:618
 msgid "Fabled Razorwind"
-msgstr "Легендарный Бритвенный Ветер"
+msgstr "Легендарный, «Режущий Ветер»"
 
-#: apc/config/fur_names.json:567
+#: apc/config/fur_names.json:621
 msgid "Red"
 msgstr "Рыжий"
 
-#: apc/config/fur_names.json:570
-msgid "Red 2"
-msgstr "Красный 2"
-
-#: apc/config/fur_names.json:573
-msgid "Red Brown"
-msgstr "Красно-коричневый"
-
-#: apc/config/fur_names.json:576
-msgid "Reddish Brown"
-msgstr "Красновато -коричневый"
-
-#: apc/config/fur_names.json:579
-msgid "Fabled Ghostveil"
-msgstr "Легендарная Призрачная Завеса"
-
-#: apc/config/fur_names.json:582
-msgid "Fabled Moonmarked"
-msgstr "Легендарный отмеченный луной"
-
-#: apc/config/fur_names.json:585
-msgid "Fabled Rustveil"
-msgstr "Легендарный Ржавейль"
-
-#: apc/config/fur_names.json:588
-msgid "Fabled Wildfire"
-msgstr "Легендарный лесной пожар"
-
-#: apc/config/fur_names.json:591
-msgid "Fabled Kindledawn"
-msgstr "Легендарный рассвет"
-
-#: apc/config/fur_names.json:594
-msgid "Fabled Mistbound"
-msgstr "Легендарный туман"
-
-#: apc/config/fur_names.json:597
-msgid "Rosetted"
-msgstr "Розеточный"
-
-#: apc/config/fur_names.json:600
-msgid "Fabled Rosewash"
-msgstr "Легендарная розовая смывка"
-
-#: apc/config/fur_names.json:603
-msgid "Fabled Saffronglow"
-msgstr "Легендарное шафрановое сияние"
-
-#: apc/config/fur_names.json:606
-msgid "Sand"
-msgstr "Песок"
-
-#: apc/config/fur_names.json:609
-msgid "Fabled Scarborne"
-msgstr "Легендарный Скарборн"
-
-#: apc/config/fur_names.json:615
-msgid "Slate Grey"
-msgstr "Сланцево-серый"
-
-#: apc/config/fur_names.json:618
-msgid "Smoke"
-msgstr "Дым"
-
-#: apc/config/fur_names.json:621
-msgid "Snow"
-msgstr "Снег"
-
 #: apc/config/fur_names.json:624
-msgid "Sombra"
-msgstr "Сомбра"
+msgid "Red 2"
+msgstr "Рыжий 2"
 
 #: apc/config/fur_names.json:627
+msgid "Red Brown"
+msgstr "Красно-Коричневый"
+
+#: apc/config/fur_names.json:630
+msgid "Reddish Brown"
+msgstr "Красновато-Коричневый"
+
+#: apc/config/fur_names.json:633
+msgid "Fabled Ghostveil"
+msgstr "Легендарный, «Призрак»"
+
+#: apc/config/fur_names.json:636
+msgid "Fabled Moonmarked"
+msgstr "Легендарный, «Лунные Кратеры»"
+
+#: apc/config/fur_names.json:639
+msgid "Fabled Rustveil"
+msgstr "Легендарный, «Ржавчина»"
+
+#: apc/config/fur_names.json:642
+msgid "Fabled Wildfire"
+msgstr "Легендарный, «Дикий Огонь»"
+
+#: apc/config/fur_names.json:645
+msgid "Fabled Kindledawn"
+msgstr "Легендарный, «Рассвет»"
+
+#: apc/config/fur_names.json:648
+msgid "Fabled Mistbound"
+msgstr "Легендарный Дымчатый"
+
+#: apc/config/fur_names.json:651
+msgid "Rosetted"
+msgstr "Мелкие Пятна"
+
+#: apc/config/fur_names.json:654
+msgid "Fabled Rosewash"
+msgstr "Легендарный, «Пыльная Роза»"
+
+#: apc/config/fur_names.json:657
+msgid "Fabled Saffronglow"
+msgstr "Легендарный, «Шафрановое Зарево»"
+
+#: apc/config/fur_names.json:660
+msgid "Sand"
+msgstr "Песочный"
+
+#: apc/config/fur_names.json:663
+msgid "Fabled Scarborne"
+msgstr "Легендарный Со Шрамами"
+
+#: apc/config/fur_names.json:669
+msgid "Slate Gray"
+msgstr "Серо-Коричневый"
+
+#: apc/config/fur_names.json:672
+msgid "Smoke"
+msgstr "Дымчатый"
+
+#: apc/config/fur_names.json:675
+msgid "Snow"
+msgstr "Белый"
+
+#: apc/config/fur_names.json:678
+msgid "Sombra"
+msgstr "Тень"
+
+#: apc/config/fur_names.json:681
+msgid "Speckled Black"
+msgstr "Черный Крапчатый"
+
+#: apc/config/fur_names.json:684
+msgid "Speckled Brown"
+msgstr "Бурый Крапчатый"
+
+#: apc/config/fur_names.json:687
+msgid "Speckled Mahogany"
+msgstr "Красновато-Бурый Крапчатый"
+
+#: apc/config/fur_names.json:690
 msgid "Spirit"
 msgstr "Призрак"
 
-#: apc/config/fur_names.json:630
+#: apc/config/fur_names.json:693
 msgid "Spotted"
-msgstr "В крапинку"
+msgstr "В Крапинку"
 
-#: apc/config/fur_names.json:633
+#: apc/config/fur_names.json:696
 msgid "Spotted 2"
-msgstr "Пятнистый 2"
+msgstr "В Крапинку 2"
 
-#: apc/config/fur_names.json:636
-msgid "Spotted Dark"
-msgstr "Тёмный в крапинку"
+#: apc/config/fur_names.json:699
+msgid "Dark Spotted"
+msgstr "Темный В Крапинку"
 
-#: apc/config/fur_names.json:639
-msgid "Spotted Red"
-msgstr "Красный в крапинку"
+#: apc/config/fur_names.json:702
+msgid "Spotted Gold"
+msgstr "Золотистый В Крапинку"
 
-#: apc/config/fur_names.json:642
+#: apc/config/fur_names.json:705
+msgid "Red Spotted"
+msgstr "Красный В Крапинку"
+
+#: apc/config/fur_names.json:708
+msgid "Spotted Tawny"
+msgstr "Рыжевато-Бурый В Крапинку"
+
+#: apc/config/fur_names.json:711
+msgid "Spotted White"
+msgstr "Белый В Крапинку"
+
+#: apc/config/fur_names.json:714
 msgid "Standard"
 msgstr "Стандартный"
 
-#: apc/config/fur_names.json:645
+#: apc/config/fur_names.json:717
 msgid "Fabled Starthistle"
-msgstr "Легендарный звездчатый чертополох"
+msgstr "Легендарный, «Созвездия»"
 
-#: apc/config/fur_names.json:648
+#: apc/config/fur_names.json:720
 msgid "Fabled Stormcloak"
-msgstr "Легендарный штормовой плащ"
+msgstr "Легендарный, «Грозовой Покров»"
 
-#: apc/config/fur_names.json:651
+#: apc/config/fur_names.json:723
 msgid "Straw"
-msgstr "Солома"
+msgstr "Соломенный"
 
-#: apc/config/fur_names.json:654
+#: apc/config/fur_names.json:726
+msgid "Sweetheart Red Deer"
+msgstr "Благородный Олень, «Сердечко»"
+
+#: apc/config/fur_names.json:729
+msgid "Sweetheart Whitetail Deer"
+msgstr "Белохвостый Олень, «Сердечко»"
+
+#: apc/config/fur_names.json:732
 msgid "Tan"
-msgstr "Рыже-коричневый"
+msgstr "Рыже-Коричневый"
 
-#: apc/config/fur_names.json:657
+#: apc/config/fur_names.json:735
 msgid "Fabled Tapestry"
-msgstr "Легендарный гобелен"
+msgstr "Легендарный, «Мозаика»"
 
-#: apc/config/fur_names.json:660
+#: apc/config/fur_names.json:738
 msgid "Tawny"
-msgstr "Тони"
+msgstr "Рыжевато-Бурый"
 
-#: apc/config/fur_names.json:663
-msgid "Two Tone"
+#: apc/config/fur_names.json:741
+msgid "Two Tones"
 msgstr "Двухцветный"
 
-#: apc/config/fur_names.json:666
+#: apc/config/fur_names.json:744
 msgid "Fabled Twinsoul"
-msgstr "Легендарная близнецовая душа"
+msgstr "Легендарный Раздвоенный"
 
-#: apc/config/fur_names.json:669
+#: apc/config/fur_names.json:747
 msgid "Fabled Umbrafade"
-msgstr "Легендарная тень"
+msgstr "Легендарный, «Тень»"
 
-#: apc/config/fur_names.json:675
+#: apc/config/fur_names.json:753
 msgid "Fabled Vanguard"
-msgstr "Легендарный авангард"
+msgstr "Легендарный, «Страж»"
 
-#: apc/config/fur_names.json:696
+#: apc/config/fur_names.json:774
 msgid "Fabled Vellum"
-msgstr "Легендарный пергамент"
+msgstr "Легендарный, «Пергамент»"
 
-#: apc/config/fur_names.json:699
+#: apc/config/fur_names.json:777
 msgid "White"
 msgstr "Белый"
 
-#: apc/config/fur_names.json:702
+#: apc/config/fur_names.json:780
 msgid "White Brown"
-msgstr "Бело-коричневый"
+msgstr "Бело-Коричневый"
 
-#: apc/config/fur_names.json:705
+#: apc/config/fur_names.json:783
+msgid "White Brown 2"
+msgstr "Бело-Коричневый 2"
+
+#: apc/config/fur_names.json:786
 msgid "White Hybrid"
-msgstr "Белый гибрид"
+msgstr "Гибридный Белый"
 
-#: apc/config/fur_names.json:708
+#: apc/config/fur_names.json:789
 msgid "White Morph"
-msgstr "Белый морф"
+msgstr "Белый (Морфа)"
 
-#: apc/config/fur_names.json:711
+#: apc/config/fur_names.json:792
 msgid "White Stripeless"
-msgstr "Белый без полос"
+msgstr "Белый Без Полосок"
 
-#: apc/config/fur_names.json:714
+#: apc/config/fur_names.json:795
 msgid "Fabled Ash"
-msgstr "Легендарный Эш"
+msgstr "Легендарный Пепельный"
 
-#: apc/config/fur_names.json:717
+#: apc/config/fur_names.json:798
 msgid "Fabled Stipple"
-msgstr "Легендарный Стиппл"
+msgstr "Легендарный Пятнистый"
 
-#: apc/config/fur_names.json:720
+#: apc/config/fur_names.json:801
 msgid "Fabled Smolder"
-msgstr "Легендарный Тлеющий"
+msgstr "Легендарный С Подпалинами"
 
-#: apc/config/fur_names.json:723
+#: apc/config/fur_names.json:804
 msgid "Fabled Cinder"
-msgstr "Легендарный пепел"
+msgstr "Легендарный, «Зола»"
 
-#: apc/config/fur_names.json:726
+#: apc/config/fur_names.json:807
 msgid "Fabled Stitch"
-msgstr "Легендарный стежок"
+msgstr "Легендарный С Заплатами"
 
-#: apc/config/fur_names.json:729
+#: apc/config/fur_names.json:810
 msgid "Fabled Scorch"
-msgstr "Легендарный ожог"
+msgstr "Легендарный Выгоревший"
 
-#: apc/config/fur_names.json:732
+#: apc/config/fur_names.json:813
 msgid "Fabled Butterscotch"
-msgstr "Легендарная ириска"
+msgstr "Легендарный, «Ириска»"
 
-#: apc/config/fur_names.json:735
+#: apc/config/fur_names.json:816
 msgid "Fabled Chalk"
-msgstr "Легендарный мел"
+msgstr "Легендарный, «Мел»"
 
-#: apc/config/fur_names.json:738
+#: apc/config/fur_names.json:819
 msgid "Fabled Brindle"
-msgstr "Легендарный тигровый"
+msgstr "Легендарный Тигровый"
 
-#: apc/config/fur_names.json:741
+#: apc/config/fur_names.json:822
 msgid "Winter"
 msgstr "Зима"
 
-#: apc/config/fur_names.json:744
+#: apc/config/fur_names.json:825
 msgid "X Markings"
-msgstr "X-маркировка"
+msgstr "С Отметиной «Крестик»"
 
-#: apc/config/fur_names.json:747
+#: apc/config/fur_names.json:828
 msgid "Yellow"
 msgstr "Желтый"
 
 #: apc/config/reserve_details.json:3
 msgid "Hirschfelden Hunting Reserve"
-msgstr "Охотничий заповедник Хиршфельден"
+msgstr "Заказник Хиршфельден"
 
 #: apc/config/reserve_details.json:18
 msgid "Layton Lake District"
-msgstr "Округ Лейтон-Лейк"
+msgstr "Озерный Край Лейтон"
 
 #: apc/config/reserve_details.json:33
 msgid "Medved-Taiga National Park"
-msgstr "Медведь-тайга"
+msgstr "Национальный парк «Медвежья тайга»"
 
 #: apc/config/reserve_details.json:47
 msgid "Vurhonga Savanna"
@@ -2146,31 +2247,31 @@ msgstr "Саванна Вурхонга"
 
 #: apc/config/reserve_details.json:63
 msgid "Parque Fernando"
-msgstr "Парк Фернандо"
+msgstr "Парк-Фернандо"
 
 #: apc/config/reserve_details.json:77
 msgid "Yukon Valley Nature Reserve"
-msgstr "Заповедник долины Юкон"
+msgstr "Природный заказник «долина Юкона»"
 
 #: apc/config/reserve_details.json:91
 msgid "Cuatro Colinas Game Reserve"
-msgstr "Куатро Колинас"
+msgstr "Заказник Куатро Колинас"
 
 #: apc/config/reserve_details.json:108
 msgid "Silver Ridge Peaks"
-msgstr "Серебрянные вершины"
+msgstr "Серебряные Вершины"
 
 #: apc/config/reserve_details.json:127
 msgid "Te Awaroa National Park"
-msgstr "Те Авароа"
+msgstr "Национальный парк Те-Авароа"
 
 #: apc/config/reserve_details.json:144
 msgid "Rancho del Arroyo"
-msgstr "Ранчо Дель Арройо"
+msgstr "Ранчо дель Арройо"
 
 #: apc/config/reserve_details.json:160
 msgid "Mississippi Acres Preserve"
-msgstr "Акры Миссисипи"
+msgstr "Заказник «Акры Миссисипи»"
 
 #: apc/config/reserve_details.json:179
 msgid "Revontuli Coast"
@@ -2178,52 +2279,39 @@ msgstr "Побережье Ревонтули"
 
 #: apc/config/reserve_details.json:204
 msgid "New England Mountains"
-msgstr "Горы Новой Англии"
+msgstr "Нью-Ингланд Маунтинс"
 
 #: apc/config/reserve_details.json:225
-msgid "Emerald Coast"
-msgstr "Изумрудный берег"
+msgid "Emerald Coast Australia"
+msgstr "Эмеральд Коуст (Австралия)"
 
 #: apc/config/reserve_details.json:245
-msgid "Sundarpatan Nepal Hunting Reserve"
-msgstr "Охотничий заповедник Сундарпатан Непал"
+msgid "Sundarpatan Hunting Reserve"
+msgstr "Заказник «Сундарпатан»"
 
 #: apc/config/reserve_details.json:264
 msgid "Salzwiesen Park"
-msgstr "Парк Зальцвизен"
+msgstr "Парк «Зальцвизен»"
 
 #: apc/config/reserve_details.json:285
 msgid "Askiy Ridge Hunting Preserve"
-msgstr "Охотниковой заповедник Askiy Ridge"
+msgstr "Заказник «Гряда Аский»"
 
 #: apc/config/reserve_details.json:310
-msgid "Tórr nan Sìthean Hunting Reserve"
-msgstr "Охотничий заповедник Торр-нан-Ситеан"
+msgid "Tòrr nan Sìthean Hunting Estate"
+msgstr "Охотничьи угодья «Тор-нан-Шиан»"
 
 #: apc/config/reserve_details.json:334
-msgid "Intisuyu Peru Hunting Reserve"
-msgstr "Охотничий заповедник Интисую Перу"
+msgid "Intisuyu Hunting Reserve"
+msgstr "Охотничий заказник «Интисую»"
 
-#~ msgid "Updated animals on multiple reserves. Use"
-#~ msgstr "Обновленные животные в нескольких резервах. Использовать"
+#: apc/config/reserve_details.json:354
+msgid "Goodnight Ranch"
+msgstr "Ранчо «Гуднайт»"
 
-#~ msgid "to load the modded files for each reserve:"
-#~ msgstr "Чтобы загрузить модные файлы для каждого резерва:"
-
-#~ msgid "Glasses markings"
-#~ msgstr "Маркировка очков"
-
-#~ msgid "Messy markings"
-#~ msgstr "Грязная маркировка"
-
-#~ msgid "Minimalistic markings"
-#~ msgstr "Минималистичная маркировка"
-
-#~ msgid "No markings"
-#~ msgstr "Нет маркировки"
-
-#~ msgid "Oldscar"
-#~ msgstr "Олдскар"
-
-#~ msgid "X markings"
-#~ msgstr "X-маркировка"
+#~ msgid ""
+#~ "This is a test string for confirming the automatic translation script is "
+#~ "still working"
+#~ msgstr ""
+#~ "Это тестовая строка для подтверждения того, что сценарий автоматического "
+#~ "перевода все еще работает."
