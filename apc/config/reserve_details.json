@@ -159,13 +159,10 @@
   "mississippi": {
     "reserve_name": "Mississippi Acres Preserve",
     "index": 12,
-    "renames": {
-      "feral_pig": "wild_hog"
-    },
     "species": [
-      "feral_pig",
       "raccoon",
       "eastern_cottontail_rabbit",
+      "wild_hog",
       "northern_bobwhite_quail",
       "eastern_wild_turkey",
       "gray_fox",
@@ -358,7 +355,7 @@
       "rio_grande_turkey",
       "prong_horn",
       "pere_davids_deer",
-      "feral_pig",
+      "wild_hog",
       "blackbuck",
       "nilgai",
       "sambar",
